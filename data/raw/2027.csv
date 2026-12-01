@@ -285,16 +285,16 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-11-28,8:00p,Indiana Pacers,107.0,Chicago Bulls,108.0,,,False
 2027,2026-11-28,8:00p,Oklahoma City Thunder,111.0,Milwaukee Bucks,119.0,,,False
 2027,2026-11-28,8:30p,Philadelphia 76ers,93.0,Houston Rockets,131.0,,,False
-2027,2026-11-29,3:30p,Miami Heat,,Cleveland Cavaliers,,,,False
-2027,2026-11-29,4:00p,Los Angeles Lakers,,Memphis Grizzlies,,,,False
-2027,2026-11-29,4:00p,Boston Celtics,,San Antonio Spurs,,,,False
-2027,2026-11-29,5:00p,Phoenix Suns,,Utah Jazz,,,,False
-2027,2026-11-29,6:00p,Orlando Magic,,Detroit Pistons,,,,False
-2027,2026-11-29,6:00p,Atlanta Hawks,,New York Knicks,,,,False
-2027,2026-11-29,6:00p,New Orleans Pelicans,,Portland Trail Blazers,,,,False
-2027,2026-11-29,6:00p,Denver Nuggets,,Toronto Raptors,,,,False
-2027,2026-11-29,8:30p,Los Angeles Clippers,,Golden State Warriors,,,,False
-2027,2026-11-29,9:00p,Minnesota Timberwolves,,Sacramento Kings,,,,False
+2027,2026-11-29,3:30p,Miami Heat,124.0,Cleveland Cavaliers,119.0,,,False
+2027,2026-11-29,4:00p,Los Angeles Lakers,103.0,Memphis Grizzlies,95.0,,,False
+2027,2026-11-29,4:00p,Boston Celtics,105.0,San Antonio Spurs,126.0,,,False
+2027,2026-11-29,5:00p,Phoenix Suns,105.0,Utah Jazz,112.0,,,False
+2027,2026-11-29,6:00p,Orlando Magic,108.0,Detroit Pistons,101.0,,,False
+2027,2026-11-29,6:00p,Atlanta Hawks,132.0,New York Knicks,108.0,,,False
+2027,2026-11-29,6:00p,New Orleans Pelicans,109.0,Portland Trail Blazers,112.0,,,False
+2027,2026-11-29,6:00p,Denver Nuggets,105.0,Toronto Raptors,118.0,,,False
+2027,2026-11-29,8:30p,Los Angeles Clippers,103.0,Golden State Warriors,105.0,,,False
+2027,2026-11-29,9:00p,Minnesota Timberwolves,116.0,Sacramento Kings,98.0,,,False
 2027,2026-11-30,7:00p,Washington Wizards,,Charlotte Hornets,,,,False
 2027,2026-11-30,7:00p,Denver Nuggets,,Detroit Pistons,,,,False
 2027,2026-11-30,7:30p,Oklahoma City Thunder,,Brooklyn Nets,,,,False

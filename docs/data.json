@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:38:03Z",
+ "generated_at": "2026-12-01T04:32:45Z",
  "model_trained_through": "2026-11-17",
  "backtest": {
   "games": 11753,
@@ -8,13 +8,13 @@
   "first_season": "2017-18"
  },
  "track_record": {
-  "games": 92,
-  "correct": 55,
+  "games": 102,
+  "correct": 60,
   "since": "2026-11-15",
   "vs_market": {
-   "games": 92,
-   "model_correct": 55,
-   "market_correct": 53
+   "games": 102,
+   "model_correct": 60,
+   "market_correct": 58
   }
  },
  "market_backtest": {
@@ -27,545 +27,28 @@
  },
  "upcoming": [
   {
-   "date": "2026-11-29",
-   "time": "5:00p",
+   "date": "2026-12-01",
+   "time": "10:00p",
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3699,
+   "p_home": 0.6469,
    "market": {
-    "p_home": 0.3695,
-    "spread": 4.5
-   },
-   "home": {
-    "name": "Utah Jazz",
-    "abbr": "UTA",
-    "record": "3-17",
-    "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -3.9,
-    "avg_margin": -7.8,
-    "rest": 1,
-    "elo": 1328,
-    "b2b": false,
-    "lineup_change": 11.0,
-    "missing": [
-     {
-      "new": false,
-      "player": "Lauri Markkanen",
-      "status": "Out",
-      "injury": "Hand",
-      "value": 14.7
-     },
-     {
-      "new": false,
-      "player": "Jaren Jackson Jr.",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 12.4
-     }
-    ]
-   },
-   "away": {
-    "name": "Phoenix Suns",
-    "abbr": "PHX",
-    "record": "9-9",
-    "last_n": 10,
-    "last_record": "6-4",
-    "last_margin": 2.5,
-    "avg_margin": -1.4,
-    "rest": 1,
-    "elo": 1522,
-    "b2b": false,
-    "lineup_change": -0.4,
-    "missing": [
-     {
-      "new": false,
-      "player": "Mark Williams",
-      "status": "Out",
-      "injury": "Shoulder",
-      "value": 9.5
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5684,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.2503
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": 0.0536
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.032
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0385
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": -0.0083
-     }
-    ],
-    "final": 0.3699,
-    "summary": [
-     "The Suns are rated much stronger than the Jazz (Elo 1522 vs 1328).",
-     "The Suns have had the better season: Suns 9\u20119 (-1.4 pts/game), Jazz 3\u201117 (-7.8).",
-     "Home court is worth about 7 points of win probability to the Jazz on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "6:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.7483,
-   "market": {
-    "p_home": 0.616,
-    "spread": -3.5
-   },
-   "home": {
-    "name": "Detroit Pistons",
-    "abbr": "DET",
-    "record": "12-6",
-    "last_n": 10,
-    "last_record": "6-4",
-    "last_margin": 3.5,
-    "avg_margin": 6.1,
-    "rest": 1,
-    "elo": 1652,
-    "b2b": false,
-    "lineup_change": -4.6,
-    "missing": [
-     {
-      "new": true,
-      "player": "Cade Cunningham",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 15.9
-     },
-     {
-      "new": false,
-      "player": "Jalen Duren",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 11.7
-     },
-     {
-      "new": false,
-      "player": "Duncan Robinson",
-      "status": "Out",
-      "injury": "Quadriceps",
-      "value": 10.5
-     },
-     {
-      "new": false,
-      "player": "Taurean Prince",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 6.4
-     }
-    ]
-   },
-   "away": {
-    "name": "Orlando Magic",
-    "abbr": "ORL",
-    "record": "8-10",
-    "last_n": 10,
-    "last_record": "6-4",
-    "last_margin": 1.7,
-    "avg_margin": -3.3,
-    "rest": 0,
-    "elo": 1505,
-    "b2b": true,
-    "lineup_change": 6.7,
-    "missing": [
-     {
-      "new": false,
-      "player": "Paolo Banchero",
-      "status": "Out",
-      "injury": "Ankle",
-      "value": 14.6
-     },
-     {
-      "new": false,
-      "player": "Kevin Porter Jr.",
-      "status": "Out",
-      "injury": "Not Injury Related",
-      "value": 14.0
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": 0.1497
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0501
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": 0.0219
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0064
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0519
-     }
-    ],
-    "final": 0.7483,
-    "summary": [
-     "The Pistons are rated much stronger than the Magic (Elo 1652 vs 1505).",
-     "The Pistons are without Cade Cunningham.",
-     "The Magic are on the second night of a back-to-back.",
-     "Home court is worth about 7 points of win probability to the Pistons on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "6:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.6896,
-   "market": {
-    "p_home": 0.6571,
-    "spread": -5.5
-   },
-   "home": {
-    "name": "New York Knicks",
-    "abbr": "NYK",
-    "record": "12-7",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 6.2,
-    "avg_margin": 5.9,
-    "rest": 1,
-    "elo": 1696,
-    "b2b": false,
-    "lineup_change": 1.6,
-    "missing": [
-     {
-      "new": true,
-      "player": "Josh Hart",
-      "status": "Out",
-      "injury": "Calf",
-      "value": 6.7
-     },
-     {
-      "new": true,
-      "player": "Andre Drummond",
-      "status": "Out",
-      "injury": "Concussion",
-      "value": 3.9
-     }
-    ]
-   },
-   "away": {
-    "name": "Atlanta Hawks",
-    "abbr": "ATL",
-    "record": "12-6",
-    "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 4.4,
-    "avg_margin": 3.0,
-    "rest": 1,
-    "elo": 1571,
-    "b2b": false,
-    "lineup_change": 3.0,
-    "missing": [
-     {
-      "new": false,
-      "player": "CJ McCollum",
-      "status": "Out",
-      "injury": "Calf",
-      "value": 10.3
-     },
-     {
-      "new": false,
-      "player": "Jock Landale",
-      "status": "Out",
-      "injury": "Toe",
-      "value": 5.4
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5685,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": 0.111
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0062
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0013
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0214
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": -0.0038
-     }
-    ],
-    "final": 0.6896,
-    "summary": [
-     "The Knicks are rated much stronger than the Hawks (Elo 1696 vs 1571).",
-     "The Knicks are without Josh Hart and Andre Drummond.",
-     "Home court is worth about 7 points of win probability to the Knicks on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "6:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.8268,
-   "market": {
-    "p_home": 0.8055,
-    "spread": -11.5
-   },
-   "home": {
-    "name": "Portland Trail Blazers",
-    "abbr": "POR",
-    "record": "13-6",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 8.7,
-    "avg_margin": 7.2,
-    "rest": 1,
-    "elo": 1611,
-    "b2b": false,
-    "lineup_change": 7.7,
-    "missing": [
-     {
-      "new": true,
-      "player": "Damian Lillard",
-      "status": "Out",
-      "injury": "Calf",
-      "value": 12.3
-     },
-     {
-      "new": false,
-      "player": "Shaedon Sharpe",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 8.9
-     }
-    ]
-   },
-   "away": {
-    "name": "New Orleans Pelicans",
-    "abbr": "NOP",
-    "record": "6-14",
-    "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -14.8,
-    "avg_margin": -7.5,
-    "rest": 1,
-    "elo": 1351,
-    "b2b": false,
-    "lineup_change": 2.5,
-    "missing": [
-     {
-      "new": false,
-      "player": "Dejounte Murray",
-      "status": "Out",
-      "injury": "Ankle",
-      "value": 11.4
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5685,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": 0.2027
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": 0.0187
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": 0.0269
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0074
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0025
-     }
-    ],
-    "final": 0.8268,
-    "summary": [
-     "The Trail Blazers are rated much stronger than the Pelicans (Elo 1611 vs 1351).",
-     "The Trail Blazers are without Damian Lillard.",
-     "The Trail Blazers have had the better season: Trail Blazers 13\u20116 (+7.2 pts/game), Pelicans 6\u201114 (-7.5).",
-     "Home court is worth about 7 points of win probability to the Trail Blazers on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "6:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.4376,
-   "market": {
-    "p_home": 0.4347,
-    "spread": 2.5
-   },
-   "home": {
-    "name": "Toronto Raptors",
-    "abbr": "TOR",
-    "record": "7-11",
-    "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -1.3,
-    "avg_margin": 1.2,
-    "rest": 1,
-    "elo": 1489,
-    "b2b": false,
-    "lineup_change": 7.5,
-    "missing": [
-     {
-      "new": false,
-      "player": "Kawhi Leonard",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 19.2
-     },
-     {
-      "new": false,
-      "player": "RJ Barrett",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 14.2
-     }
-    ]
-   },
-   "away": {
-    "name": "Denver Nuggets",
-    "abbr": "DEN",
-    "record": "11-6",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 1.6,
-    "avg_margin": 1.2,
-    "rest": 1,
-    "elo": 1563,
-    "b2b": false,
-    "lineup_change": -3.7,
-    "missing": []
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.2144
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": 0.0552
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0222
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0548
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": -0.0044
-     }
-    ],
-    "final": 0.4376,
-    "summary": [
-     "The Nuggets are rated stronger than the Raptors (Elo 1563 vs 1489).",
-     "The Nuggets have had the better season: Nuggets 11\u20116 (+1.2 pts/game), Raptors 7\u201111 (+1.2).",
-     "Home court is worth about 7 points of win probability to the Raptors on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "8:30p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.6004,
-   "market": {
-    "p_home": 0.583,
+    "p_home": 0.5934,
     "spread": -3.5
    },
    "home": {
     "name": "Golden State Warriors",
     "abbr": "GSW",
-    "record": "10-9",
+    "record": "11-9",
     "last_n": 10,
     "last_record": "4-6",
-    "last_margin": -6.0,
-    "avg_margin": -0.9,
+    "last_margin": -6.5,
+    "avg_margin": -0.8,
     "rest": 1,
-    "elo": 1474,
+    "elo": 1477,
     "b2b": false,
-    "lineup_change": -7.0,
+    "lineup_change": -4.7,
     "missing": [
      {
       "new": false,
@@ -598,833 +81,17 @@
     ]
    },
    "away": {
-    "name": "Los Angeles Clippers",
-    "abbr": "LAC",
-    "record": "4-14",
-    "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -7.6,
-    "avg_margin": -7.1,
-    "rest": 1,
-    "elo": 1412,
-    "b2b": false,
-    "lineup_change": 1.9,
-    "missing": [
-     {
-      "new": false,
-      "player": "Jordan Miller",
-      "status": "Out",
-      "injury": "Shoulder",
-      "value": 8.8
-     },
-     {
-      "new": false,
-      "player": "Bradley Beal",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 8.5
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5685,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": 0.0608
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0442
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": 0.0295
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": -0.01
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": -0.0042
-     }
-    ],
-    "final": 0.6004,
-    "summary": [
-     "The Warriors are rated stronger than the Clippers (Elo 1474 vs 1412).",
-     "The Warriors have had the better season: Warriors 10\u20119 (-0.9 pts/game), Clippers 4\u201114 (-7.1).",
-     "Home court is worth about 7 points of win probability to the Warriors on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "9:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.226,
-   "market": {
-    "p_home": 0.2395,
-    "spread": 9.5
-   },
-   "home": {
-    "name": "Sacramento Kings",
-    "abbr": "SAC",
-    "record": "2-16",
-    "last_n": 10,
-    "last_record": "1-9",
-    "last_margin": -12.0,
-    "avg_margin": -12.9,
-    "rest": 3,
-    "elo": 1302,
-    "b2b": false,
-    "lineup_change": -6.0,
-    "missing": [
-     {
-      "new": false,
-      "player": "Maxime Raynaud",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 13.6
-     },
-     {
-      "new": true,
-      "player": "Zach LaVine",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 12.6
-     }
-    ]
-   },
-   "away": {
-    "name": "Minnesota Timberwolves",
-    "abbr": "MIN",
-    "record": "14-6",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 8.6,
-    "avg_margin": 9.7,
-    "rest": 1,
-    "elo": 1610,
-    "b2b": false,
-    "lineup_change": -2.2,
-    "missing": [
-     {
-      "new": false,
-      "player": "Anthony Edwards",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 13.3
-     },
-     {
-      "new": true,
-      "player": "LaMelo Ball",
-      "status": "Out",
-      "injury": "Ankle",
-      "value": 10.6
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.3001
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0153
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0462
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0112
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0079
-     }
-    ],
-    "final": 0.226,
-    "summary": [
-     "The Timberwolves are rated much stronger than the Kings (Elo 1610 vs 1302).",
-     "The Timberwolves have had the better season: Timberwolves 14\u20116 (+9.7 pts/game), Kings 2\u201116 (-12.9).",
-     "The Kings are without Zach LaVine.",
-     "Home court is worth about 7 points of win probability to the Kings on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.5272,
-   "market": null,
-   "home": {
-    "name": "Sacramento Kings",
-    "abbr": "SAC",
-    "record": "2-16",
-    "last_n": 10,
-    "last_record": "1-9",
-    "last_margin": -12.0,
-    "avg_margin": -12.9,
-    "rest": 0,
-    "elo": 1302,
-    "b2b": true,
-    "lineup_change": 2.4,
-    "missing": [
-     {
-      "new": false,
-      "player": "Maxime Raynaud",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 13.6
-     }
-    ]
-   },
-   "away": {
-    "name": "New Orleans Pelicans",
-    "abbr": "NOP",
-    "record": "6-14",
-    "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -14.8,
-    "avg_margin": -7.5,
-    "rest": 0,
-    "elo": 1351,
-    "b2b": true,
-    "lineup_change": 2.5,
-    "missing": [
-     {
-      "new": false,
-      "player": "Dejounte Murray",
-      "status": "Out",
-      "injury": "Ankle",
-      "value": 11.4
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.0756
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0004
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0199
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0289
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0255
-     }
-    ],
-    "final": 0.5272,
-    "summary": [
-     "The Pelicans are rated stronger than the Kings (Elo 1351 vs 1302).",
-     "Both teams are on the second night of a back-to-back.",
-     "The Pelicans have had the better season: Pelicans 6\u201114 (-7.5 pts/game), Kings 2\u201116 (-12.9).",
-     "Home court is worth about 7 points of win probability to the Kings on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.5811,
-   "market": null,
-   "home": {
-    "name": "Charlotte Hornets",
-    "abbr": "CHA",
-    "record": "4-14",
-    "last_n": 10,
-    "last_record": "1-9",
-    "last_margin": -7.8,
-    "avg_margin": -9.3,
-    "rest": 1,
-    "elo": 1432,
-    "b2b": false,
-    "lineup_change": 5.2,
-    "missing": [
-     {
-      "new": false,
-      "player": "Kon Knueppel",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 9.1
-     }
-    ]
-   },
-   "away": {
-    "name": "Washington Wizards",
-    "abbr": "WAS",
-    "record": "7-13",
-    "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -8.4,
-    "avg_margin": -6.5,
-    "rest": 1,
-    "elo": 1323,
-    "b2b": false,
-    "lineup_change": 8.0,
-    "missing": [
-     {
-      "new": false,
-      "player": "Justin Champagnie",
-      "status": "Out",
-      "injury": "Foot",
-      "value": 9.2
-     },
-     {
-      "new": false,
-      "player": "Jamir Watkins",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 7.8
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.0049
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0147
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0129
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0364
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0086
-     }
-    ],
-    "final": 0.5811,
-    "summary": [
-     "The Wizards have had the better season: Wizards 7\u201113 (-6.5 pts/game), Hornets 4\u201114 (-9.3).",
-     "The Hornets are rated much stronger than the Wizards (Elo 1432 vs 1323).",
-     "Home court is worth about 7 points of win probability to the Hornets on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.6639,
-   "market": null,
-   "home": {
-    "name": "Detroit Pistons",
-    "abbr": "DET",
-    "record": "12-6",
-    "last_n": 10,
-    "last_record": "6-4",
-    "last_margin": 3.5,
-    "avg_margin": 6.1,
-    "rest": 0,
-    "elo": 1652,
-    "b2b": true,
-    "lineup_change": 16.8,
-    "missing": [
-     {
-      "new": false,
-      "player": "Taurean Prince",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 6.4
-     }
-    ]
-   },
-   "away": {
-    "name": "Denver Nuggets",
-    "abbr": "DEN",
-    "record": "11-6",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 1.6,
-    "avg_margin": 1.2,
-    "rest": 0,
-    "elo": 1563,
-    "b2b": true,
-    "lineup_change": -3.7,
-    "missing": []
-   },
-   "explain": {
-    "base": 0.5686,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.0473
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": 0.1042
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": 0.0042
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0231
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0111
-     }
-    ],
-    "final": 0.6639,
-    "summary": [
-     "The Pistons are rated stronger than the Nuggets (Elo 1652 vs 1563).",
-     "Both teams are on the second night of a back-to-back.",
-     "Home court is worth about 7 points of win probability to the Pistons on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:30p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.2009,
-   "market": null,
-   "home": {
-    "name": "Brooklyn Nets",
-    "abbr": "BKN",
-    "record": "5-14",
-    "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -10.7,
-    "avg_margin": -8.4,
-    "rest": 1,
-    "elo": 1317,
-    "b2b": false,
-    "lineup_change": 3.5,
-    "missing": [
-     {
-      "new": false,
-      "player": "Nolan Traore",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 8.7
-     }
-    ]
-   },
-   "away": {
-    "name": "Oklahoma City Thunder",
-    "abbr": "OKC",
-    "record": "10-10",
-    "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -3.8,
-    "avg_margin": 2.1,
-    "rest": 1,
-    "elo": 1598,
-    "b2b": false,
-    "lineup_change": 10.2,
-    "missing": [
-     {
-      "new": false,
-      "player": "Chet Holmgren",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 13.5
-     },
-     {
-      "new": false,
-      "player": "Jalen Williams",
-      "status": "Out",
-      "injury": "Leg",
-      "value": 11.4
-     },
-     {
-      "new": false,
-      "player": "Cason Wallace",
-      "status": "Out",
-      "injury": "Shoulder",
-      "value": 7.7
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5685,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.2931
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0268
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0197
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": -0.0309
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0028
-     }
-    ],
-    "final": 0.2009,
-    "summary": [
-     "The Thunder are rated much stronger than the Nets (Elo 1598 vs 1317).",
-     "The Thunder have had the better season: Thunder 10\u201110 (+2.1 pts/game), Nets 5\u201114 (-8.4).",
-     "Home court is worth about 7 points of win probability to the Nets on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "7:30p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.7041,
-   "market": null,
-   "home": {
-    "name": "Houston Rockets",
-    "abbr": "HOU",
-    "record": "15-5",
-    "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 10.2,
-    "avg_margin": 9.6,
-    "rest": 1,
-    "elo": 1637,
-    "b2b": false,
-    "lineup_change": -1.4,
-    "missing": []
-   },
-   "away": {
-    "name": "Los Angeles Lakers",
-    "abbr": "LAL",
-    "record": "15-4",
-    "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 4.6,
-    "avg_margin": 6.2,
-    "rest": 0,
-    "elo": 1605,
-    "b2b": true,
-    "lineup_change": 6.2,
-    "missing": []
-   },
-   "explain": {
-    "base": 0.5684,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": 0.099
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.036
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0015
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0216
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0527
-     }
-    ],
-    "final": 0.7041,
-    "summary": [
-     "The Rockets are rated slightly stronger than the Lakers (Elo 1637 vs 1605).",
-     "The Lakers are on the second night of a back-to-back.",
-     "The Rockets have been better lately: Rockets 8\u20112, Lakers 8\u20112 in their last 10.",
-     "Home court is worth about 7 points of win probability to the Rockets on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "8:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.4425,
-   "market": null,
-   "home": {
-    "name": "Dallas Mavericks",
-    "abbr": "DAL",
-    "record": "12-7",
-    "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 1.1,
-    "avg_margin": 1.2,
-    "rest": 2,
-    "elo": 1495,
-    "b2b": false,
-    "lineup_change": -1.2,
-    "missing": []
-   },
-   "away": {
-    "name": "Boston Celtics",
-    "abbr": "BOS",
-    "record": "12-7",
-    "last_n": 10,
-    "last_record": "5-5",
-    "last_margin": 8.2,
-    "avg_margin": 8.9,
-    "rest": 0,
-    "elo": 1639,
-    "b2b": true,
-    "lineup_change": 6.1,
-    "missing": []
-   },
-   "explain": {
-    "base": 0.5685,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.0858
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0379
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0043
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": -0.0619
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0639
-     }
-    ],
-    "final": 0.4425,
-    "summary": [
-     "The Celtics are rated much stronger than the Mavericks (Elo 1639 vs 1495).",
-     "The Celtics are on the second night of a back-to-back.",
-     "Home court is worth about 7 points of win probability to the Mavericks on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "8:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.1681,
-   "market": null,
-   "home": {
-    "name": "Milwaukee Bucks",
-    "abbr": "MIL",
-    "record": "3-18",
-    "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -5.5,
-    "avg_margin": -10.4,
-    "rest": 1,
-    "elo": 1320,
-    "b2b": false,
-    "lineup_change": 6.0,
-    "missing": []
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "abbr": "SAS",
-    "record": "16-4",
-    "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 11.4,
-    "avg_margin": 10.8,
-    "rest": 0,
-    "elo": 1717,
-    "b2b": true,
-    "lineup_change": 15.2,
-    "missing": [
-     {
-      "new": false,
-      "player": "Tobias Harris",
-      "status": "Out",
-      "injury": "Calf",
-      "value": 12.1
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5683,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.385
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.027
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0338
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": 0.0145
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": 0.0311
-     }
-    ],
-    "final": 0.1681,
-    "summary": [
-     "The Spurs are rated much stronger than the Bucks (Elo 1717 vs 1320).",
-     "The Spurs have had the better season: Spurs 16\u20114 (+10.8 pts/game), Bucks 3\u201118 (-10.4).",
-     "The Spurs are on the second night of a back-to-back.",
-     "Home court is worth about 7 points of win probability to the Bucks on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.6815,
-   "market": null,
-   "home": {
-    "name": "Golden State Warriors",
-    "abbr": "GSW",
-    "record": "10-9",
-    "last_n": 10,
-    "last_record": "4-6",
-    "last_margin": -6.0,
-    "avg_margin": -0.9,
-    "rest": 1,
-    "elo": 1474,
-    "b2b": false,
-    "lineup_change": -0.4,
-    "missing": [
-     {
-      "new": false,
-      "player": "Stephen Curry",
-      "status": "Out",
-      "injury": "Abdomen",
-      "value": 18.0
-     },
-     {
-      "new": false,
-      "player": "Jimmy Butler III",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 16.8
-     },
-     {
-      "new": false,
-      "player": "Kristaps Porzingis",
-      "status": "Out",
-      "injury": "Illness",
-      "value": 9.9
-     }
-    ]
-   },
-   "away": {
     "name": "Utah Jazz",
     "abbr": "UTA",
-    "record": "3-17",
+    "record": "4-17",
     "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -3.9,
-    "avg_margin": -7.8,
+    "last_record": "3-7",
+    "last_margin": -2.6,
+    "avg_margin": -7.1,
     "rest": 1,
-    "elo": 1328,
+    "elo": 1339,
     "b2b": false,
-    "lineup_change": 11.0,
+    "lineup_change": 10.0,
     "missing": [
      {
       "new": false,
@@ -1443,38 +110,38 @@
     ]
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.1632
+      "delta": 0.1394
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0493
+      "delta": -0.0671
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0316
+      "delta": 0.0322
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0365
+      "delta": -0.0301
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0038
+      "delta": 0.004
      }
     ],
-    "final": 0.6815,
+    "final": 0.6469,
     "summary": [
-     "The Warriors are rated much stronger than the Jazz (Elo 1474 vs 1328).",
-     "The Warriors have had the better season: Warriors 10\u20119 (-0.9 pts/game), Jazz 3\u201117 (-7.8).",
+     "The Warriors are rated much stronger than the Jazz (Elo 1477 vs 1339).",
+     "The Warriors have had the better season: Warriors 11\u20119 (-0.8 pts/game), Jazz 4\u201117 (-7.1).",
      "Home court is worth about 7 points of win probability to the Warriors on its own."
     ]
    }
@@ -1485,21 +152,31 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6256,
-   "market": null,
+   "p_home": 0.5963,
+   "market": {
+    "p_home": 0.5617,
+    "spread": -2.5
+   },
    "home": {
     "name": "Portland Trail Blazers",
     "abbr": "POR",
-    "record": "13-6",
+    "record": "14-6",
     "last_n": 10,
     "last_record": "7-3",
-    "last_margin": 8.7,
-    "avg_margin": 7.2,
+    "last_margin": 7.0,
+    "avg_margin": 7.0,
     "rest": 1,
-    "elo": 1611,
+    "elo": 1612,
     "b2b": false,
-    "lineup_change": 13.9,
+    "lineup_change": 8.5,
     "missing": [
+     {
+      "new": true,
+      "player": "Damian Lillard",
+      "status": "Out",
+      "injury": "Calf",
+      "value": 12.3
+     },
      {
       "new": false,
       "player": "Shaedon Sharpe",
@@ -1512,15 +189,15 @@
    "away": {
     "name": "Minnesota Timberwolves",
     "abbr": "MIN",
-    "record": "14-6",
+    "record": "15-6",
     "last_n": 10,
     "last_record": "7-3",
-    "last_margin": 8.6,
-    "avg_margin": 9.7,
+    "last_margin": 8.9,
+    "avg_margin": 10.0,
     "rest": 1,
-    "elo": 1610,
+    "elo": 1616,
     "b2b": false,
-    "lineup_change": 2.9,
+    "lineup_change": 0.7,
     "missing": [
      {
       "new": false,
@@ -1528,40 +205,49 @@
       "status": "Out",
       "injury": "Knee",
       "value": 13.3
+     },
+     {
+      "new": true,
+      "player": "LaMelo Ball",
+      "status": "Out",
+      "injury": "Ankle",
+      "value": 10.6
      }
     ]
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.0005
+      "delta": -0.0055
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0556
+      "delta": 0.0396
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0026
+      "delta": -0.0029
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0004
+      "delta": -0.0077
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0041
+      "delta": 0.0043
      }
     ],
-    "final": 0.6256,
+    "final": 0.5963,
     "summary": [
+     "The Trail Blazers are without Damian Lillard.",
+     "The Timberwolves are without LaMelo Ball.",
      "Home court is worth about 7 points of win probability to the Trail Blazers on its own."
     ]
    }
@@ -1572,21 +258,32 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7718,
-   "market": null,
+   "p_home": 0.6971,
+   "market": {
+    "p_home": 0.588,
+    "spread": -3.5
+   },
    "home": {
     "name": "Cleveland Cavaliers",
     "abbr": "CLE",
-    "record": "9-10",
+    "record": "9-11",
     "last_n": 10,
     "last_record": "4-6",
-    "last_margin": -3.4,
-    "avg_margin": 0.4,
+    "last_margin": -2.7,
+    "avg_margin": 0.1,
     "rest": 1,
-    "elo": 1550,
+    "elo": 1541,
     "b2b": false,
-    "lineup_change": 12.5,
-    "missing": []
+    "lineup_change": 4.6,
+    "missing": [
+     {
+      "new": false,
+      "player": "Evan Mobley",
+      "status": "Out",
+      "injury": "Toe",
+      "value": 14.1
+     }
+    ]
    },
    "away": {
     "name": "Indiana Pacers",
@@ -1599,50 +296,42 @@
     "rest": 2,
     "elo": 1354,
     "b2b": false,
-    "lineup_change": -1.3,
-    "missing": [
-     {
-      "new": false,
-      "player": "Tyrese Haliburton",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 15.1
-     }
-    ]
+    "lineup_change": 6.9,
+    "missing": []
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.1405
+      "delta": 0.1331
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0555
+      "delta": -0.01
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0128
+      "delta": 0.0134
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0085
+      "delta": -0.0077
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.003
+      "delta": -0.0001
      }
     ],
-    "final": 0.7718,
+    "final": 0.6971,
     "summary": [
-     "The Cavaliers are rated much stronger than the Pacers (Elo 1550 vs 1354).",
-     "The Cavaliers have had the better season: Cavaliers 9\u201110 (+0.4 pts/game), Pacers 6\u201114 (-4.2).",
+     "The Cavaliers are rated much stronger than the Pacers (Elo 1541 vs 1354).",
+     "The Cavaliers have had the better season: Cavaliers 9\u201111 (+0.1 pts/game), Pacers 6\u201114 (-4.2).",
      "Home court is worth about 7 points of win probability to the Cavaliers on its own."
     ]
    }
@@ -1653,8 +342,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6425,
-   "market": null,
+   "p_home": 0.639,
+   "market": {
+    "p_home": 0.6431,
+    "spread": -5.5
+   },
    "home": {
     "name": "Philadelphia 76ers",
     "abbr": "PHI",
@@ -1666,21 +358,29 @@
     "rest": 2,
     "elo": 1568,
     "b2b": false,
-    "lineup_change": 16.1,
-    "missing": []
+    "lineup_change": 7.4,
+    "missing": [
+     {
+      "new": true,
+      "player": "Jaylen Brown",
+      "status": "Out",
+      "injury": "Hamstring",
+      "value": 13.6
+     }
+    ]
    },
    "away": {
     "name": "Memphis Grizzlies",
     "abbr": "MEM",
-    "record": "15-5",
+    "record": "15-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 11.2,
-    "avg_margin": 9.2,
+    "last_margin": 10.9,
+    "avg_margin": 8.3,
     "rest": 1,
-    "elo": 1518,
+    "elo": 1508,
     "b2b": false,
-    "lineup_change": 1.3,
+    "lineup_change": -2.4,
     "missing": [
      {
       "new": false,
@@ -1688,6 +388,13 @@
       "status": "Out",
       "injury": "Ankle",
       "value": 12.5
+     },
+     {
+      "new": true,
+      "player": "Zach Edey",
+      "status": "Out",
+      "injury": "Ankle",
+      "value": 8.6
      },
      {
       "new": false,
@@ -1704,33 +411,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.0391
+      "delta": 0.0515
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0707
+      "delta": 0.0466
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0029
+      "delta": 0.0003
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0297
+      "delta": -0.0289
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0029
+      "delta": 0.0012
      }
     ],
-    "final": 0.6425,
+    "final": 0.639,
     "summary": [
-     "The 76ers are rated stronger than the Grizzlies (Elo 1568 vs 1518).",
-     "The Grizzlies have been better lately: Grizzlies 8\u20112, 76ers 7\u20113 in their last 10.",
+     "The 76ers are without Jaylen Brown.",
+     "The Grizzlies are without Zach Edey.",
+     "The 76ers are rated stronger than the Grizzlies (Elo 1568 vs 1508).",
      "Home court is worth about 7 points of win probability to the 76ers on its own."
     ]
    }
@@ -1741,34 +449,37 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6324,
-   "market": null,
+   "p_home": 0.5898,
+   "market": {
+    "p_home": 0.5427,
+    "spread": -2.5
+   },
    "home": {
     "name": "Miami Heat",
     "abbr": "MIA",
-    "record": "11-7",
+    "record": "12-7",
     "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 5.5,
-    "avg_margin": 0.9,
+    "last_record": "9-1",
+    "last_margin": 8.0,
+    "avg_margin": 1.1,
     "rest": 1,
-    "elo": 1562,
+    "elo": 1572,
     "b2b": false,
-    "lineup_change": 3.4,
+    "lineup_change": 3.9,
     "missing": []
    },
    "away": {
     "name": "Atlanta Hawks",
     "abbr": "ATL",
-    "record": "12-6",
+    "record": "13-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 4.4,
-    "avg_margin": 3.0,
+    "last_margin": 5.3,
+    "avg_margin": 4.1,
     "rest": 1,
-    "elo": 1571,
+    "elo": 1607,
     "b2b": false,
-    "lineup_change": 3.3,
+    "lineup_change": 4.0,
     "missing": [
      {
       "new": false,
@@ -1780,27 +491,27 @@
     ]
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.0651
+      "delta": 0.0335
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0002
+      "delta": -0.0005
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0057
+      "delta": -0.0061
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0043
+      "delta": -0.0056
      },
      {
       "key": "rest",
@@ -1808,8 +519,9 @@
       "delta": 0.0
      }
     ],
-    "final": 0.6324,
+    "final": 0.5898,
     "summary": [
+     "The Hawks are rated slightly stronger than the Heat (Elo 1607 vs 1572).",
      "Home court is worth about 7 points of win probability to the Heat on its own."
     ]
    }
@@ -1820,8 +532,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.2785,
-   "market": null,
+   "p_home": 0.3048,
+   "market": {
+    "p_home": 0.2768,
+    "spread": 7.5
+   },
    "home": {
     "name": "Chicago Bulls",
     "abbr": "CHI",
@@ -1833,8 +548,15 @@
     "rest": 2,
     "elo": 1422,
     "b2b": false,
-    "lineup_change": 6.8,
+    "lineup_change": 2.9,
     "missing": [
+     {
+      "new": false,
+      "player": "Norman Powell",
+      "status": "Out",
+      "injury": "Hamstring",
+      "value": 11.1
+     },
      {
       "new": false,
       "player": "Caleb Wilson",
@@ -1847,16 +569,24 @@
    "away": {
     "name": "New York Knicks",
     "abbr": "NYK",
-    "record": "12-7",
+    "record": "12-8",
     "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 6.2,
-    "avg_margin": 5.9,
+    "last_record": "6-4",
+    "last_margin": 0.6,
+    "avg_margin": 4.5,
     "rest": 1,
-    "elo": 1696,
+    "elo": 1660,
     "b2b": false,
-    "lineup_change": 5.2,
-    "missing": []
+    "lineup_change": 5.0,
+    "missing": [
+     {
+      "new": true,
+      "player": "Andre Drummond",
+      "status": "Out",
+      "injury": "Concussion",
+      "value": 3.9
+     }
+    ]
    },
    "explain": {
     "base": 0.5685,
@@ -1864,33 +594,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.2797
+      "delta": -0.2487
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0068
+      "delta": -0.0094
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0245
+      "delta": -0.0222
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0063
+      "delta": 0.0118
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.001
+      "delta": 0.0048
      }
     ],
-    "final": 0.2785,
+    "final": 0.3048,
     "summary": [
-     "The Knicks are rated much stronger than the Bulls (Elo 1696 vs 1422).",
-     "The Knicks have had the better season: Knicks 12\u20117 (+5.9 pts/game), Bulls 7\u201112 (-5.8).",
+     "The Knicks are rated much stronger than the Bulls (Elo 1660 vs 1422).",
+     "The Knicks have had the better season: Knicks 12\u20118 (+4.5 pts/game), Bulls 7\u201112 (-5.8).",
+     "The Knicks are without Andre Drummond.",
      "Home court is worth about 7 points of win probability to the Bulls on its own."
     ]
    }
@@ -1901,8 +632,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7449,
-   "market": null,
+   "p_home": 0.7367,
+   "market": {
+    "p_home": 0.6969,
+    "spread": -7.5
+   },
    "home": {
     "name": "Houston Rockets",
     "abbr": "HOU",
@@ -1920,15 +654,15 @@
    "away": {
     "name": "Toronto Raptors",
     "abbr": "TOR",
-    "record": "7-11",
+    "record": "8-11",
     "last_n": 10,
     "last_record": "3-7",
-    "last_margin": -1.3,
-    "avg_margin": 1.2,
+    "last_margin": -1.4,
+    "avg_margin": 1.8,
     "rest": 1,
-    "elo": 1489,
+    "elo": 1500,
     "b2b": false,
-    "lineup_change": 7.5,
+    "lineup_change": 5.7,
     "missing": [
      {
       "new": false,
@@ -1952,34 +686,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2472
+      "delta": 0.2339
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0295
+      "delta": -0.0246
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0238
+      "delta": 0.0225
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0242
+      "delta": -0.0249
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0408
+      "delta": -0.0387
      }
     ],
-    "final": 0.7449,
+    "final": 0.7367,
     "summary": [
-     "The Rockets are rated much stronger than the Raptors (Elo 1637 vs 1489).",
+     "The Rockets are rated much stronger than the Raptors (Elo 1637 vs 1500).",
      "The Rockets are on the second night of a back-to-back.",
-     "The Rockets have had the better season: Rockets 15\u20115 (+9.6 pts/game), Raptors 7\u201111 (+1.2).",
+     "The Rockets have had the better season: Rockets 15\u20115 (+9.6 pts/game), Raptors 8\u201111 (+1.8).",
      "Home court is worth about 7 points of win probability to the Rockets on its own."
     ]
    }
@@ -1990,20 +724,23 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7002,
-   "market": null,
+   "p_home": 0.6818,
+   "market": {
+    "p_home": 0.6721,
+    "spread": -6.5
+   },
    "home": {
     "name": "Phoenix Suns",
     "abbr": "PHX",
-    "record": "9-9",
+    "record": "9-10",
     "last_n": 10,
     "last_record": "6-4",
-    "last_margin": 2.5,
-    "avg_margin": -1.4,
+    "last_margin": 4.4,
+    "avg_margin": -1.7,
     "rest": 1,
-    "elo": 1522,
+    "elo": 1511,
     "b2b": false,
-    "lineup_change": -0.4,
+    "lineup_change": -1.2,
     "missing": [
      {
       "new": false,
@@ -2017,15 +754,15 @@
    "away": {
     "name": "Los Angeles Clippers",
     "abbr": "LAC",
-    "record": "4-14",
+    "record": "4-15",
     "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -7.6,
-    "avg_margin": -7.1,
+    "last_record": "2-8",
+    "last_margin": -9.4,
+    "avg_margin": -6.8,
     "rest": 1,
-    "elo": 1412,
+    "elo": 1409,
     "b2b": false,
-    "lineup_change": 1.9,
+    "lineup_change": 2.1,
     "missing": [
      {
       "new": false,
@@ -2044,27 +781,27 @@
     ]
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.1257
+      "delta": 0.1144
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0102
+      "delta": -0.0148
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0238
+      "delta": 0.023
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0076
+      "delta": -0.0093
      },
      {
       "key": "rest",
@@ -2072,10 +809,10 @@
       "delta": 0.0
      }
     ],
-    "final": 0.7002,
+    "final": 0.6818,
     "summary": [
-     "The Suns are rated much stronger than the Clippers (Elo 1522 vs 1412).",
-     "The Suns have had the better season: Suns 9\u20119 (-1.4 pts/game), Clippers 4\u201114 (-7.1).",
+     "The Suns are rated much stronger than the Clippers (Elo 1511 vs 1409).",
+     "The Suns have had the better season: Suns 9\u201110 (-1.7 pts/game), Clippers 4\u201115 (-6.8).",
      "Home court is worth about 7 points of win probability to the Suns on its own."
     ]
    }
@@ -2086,20 +823,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3267,
+   "p_home": 0.3188,
    "market": null,
    "home": {
     "name": "Los Angeles Clippers",
     "abbr": "LAC",
-    "record": "4-14",
+    "record": "4-15",
     "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -7.6,
-    "avg_margin": -7.1,
+    "last_record": "2-8",
+    "last_margin": -9.4,
+    "avg_margin": -6.8,
     "rest": 0,
-    "elo": 1412,
+    "elo": 1409,
     "b2b": true,
-    "lineup_change": 1.9,
+    "lineup_change": 2.1,
     "missing": [
      {
       "new": false,
@@ -2120,15 +857,15 @@
    "away": {
     "name": "Minnesota Timberwolves",
     "abbr": "MIN",
-    "record": "14-6",
+    "record": "15-6",
     "last_n": 10,
     "last_record": "7-3",
-    "last_margin": 8.6,
-    "avg_margin": 9.7,
+    "last_margin": 8.9,
+    "avg_margin": 10.0,
     "rest": 0,
-    "elo": 1610,
+    "elo": 1616,
     "b2b": true,
-    "lineup_change": 2.9,
+    "lineup_change": 5.4,
     "missing": [
      {
       "new": false,
@@ -2140,38 +877,38 @@
     ]
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.2144
+      "delta": -0.2167
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0044
+      "delta": -0.0156
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0458
+      "delta": -0.0468
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0007
+      "delta": 0.0076
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0221
+      "delta": 0.0218
      }
     ],
-    "final": 0.3267,
+    "final": 0.3188,
     "summary": [
-     "The Timberwolves are rated much stronger than the Clippers (Elo 1610 vs 1412).",
-     "The Timberwolves have had the better season: Timberwolves 14\u20116 (+9.7 pts/game), Clippers 4\u201114 (-7.1).",
+     "The Timberwolves are rated much stronger than the Clippers (Elo 1616 vs 1409).",
+     "The Timberwolves have had the better season: Timberwolves 15\u20116 (+10.0 pts/game), Clippers 4\u201115 (-6.8).",
      "Both teams are on the second night of a back-to-back.",
      "Home court is worth about 7 points of win probability to the Clippers on its own."
     ]
@@ -2183,42 +920,34 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7644,
+   "p_home": 0.7652,
    "market": null,
    "home": {
     "name": "Detroit Pistons",
     "abbr": "DET",
-    "record": "12-6",
+    "record": "12-7",
     "last_n": 10,
     "last_record": "6-4",
-    "last_margin": 3.5,
-    "avg_margin": 6.1,
+    "last_margin": 3.3,
+    "avg_margin": 5.4,
     "rest": 1,
-    "elo": 1652,
+    "elo": 1635,
     "b2b": false,
-    "lineup_change": 16.8,
-    "missing": [
-     {
-      "new": false,
-      "player": "Taurean Prince",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 6.4
-     }
-    ]
+    "lineup_change": 17.1,
+    "missing": []
    },
    "away": {
     "name": "Memphis Grizzlies",
     "abbr": "MEM",
-    "record": "15-5",
+    "record": "15-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 11.2,
-    "avg_margin": 9.2,
+    "last_margin": 10.9,
+    "avg_margin": 8.3,
     "rest": 0,
-    "elo": 1518,
+    "elo": 1508,
     "b2b": true,
-    "lineup_change": 1.3,
+    "lineup_change": 0.3,
     "missing": [
      {
       "new": false,
@@ -2237,37 +966,37 @@
     ]
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.0745
+      "delta": 0.0681
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0701
+      "delta": 0.077
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0076
+      "delta": -0.0074
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0017
+      "delta": 0.0021
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0571
+      "delta": 0.057
      }
     ],
-    "final": 0.7644,
+    "final": 0.7652,
     "summary": [
-     "The Pistons are rated much stronger than the Grizzlies (Elo 1652 vs 1518).",
+     "The Pistons are rated much stronger than the Grizzlies (Elo 1635 vs 1508).",
      "The Grizzlies are on the second night of a back-to-back.",
      "Home court is worth about 7 points of win probability to the Pistons on its own."
     ]
@@ -2279,7 +1008,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5202,
+   "p_home": 0.5379,
    "market": null,
    "home": {
     "name": "Philadelphia 76ers",
@@ -2298,15 +1027,15 @@
    "away": {
     "name": "Denver Nuggets",
     "abbr": "DEN",
-    "record": "11-6",
+    "record": "11-7",
     "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 1.6,
-    "avg_margin": 1.2,
+    "last_record": "6-4",
+    "last_margin": -0.9,
+    "avg_margin": 0.4,
     "rest": 1,
-    "elo": 1563,
+    "elo": 1552,
     "b2b": false,
-    "lineup_change": -3.7,
+    "lineup_change": -3.6,
     "missing": []
    },
    "explain": {
@@ -2315,32 +1044,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.0861
+      "delta": -0.0693
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.1027
+      "delta": 0.1017
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.01
+      "delta": 0.0133
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0097
+      "delta": -0.016
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0649
+      "delta": -0.0601
      }
     ],
-    "final": 0.5202,
+    "final": 0.5379,
     "summary": [
+     "The 76ers are rated slightly stronger than the Nuggets (Elo 1568 vs 1552).",
      "The 76ers are on the second night of a back-to-back.",
+     "The 76ers have had the better season: 76ers 16\u20115 (+1.2 pts/game), Nuggets 11\u20117 (+0.4).",
      "Home court is worth about 7 points of win probability to the 76ers on its own."
     ]
    }
@@ -2351,20 +1082,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.8372,
+   "p_home": 0.8256,
    "market": null,
    "home": {
     "name": "Boston Celtics",
     "abbr": "BOS",
-    "record": "12-7",
+    "record": "12-8",
     "last_n": 10,
-    "last_record": "5-5",
-    "last_margin": 8.2,
-    "avg_margin": 8.9,
+    "last_record": "4-6",
+    "last_margin": 4.1,
+    "avg_margin": 7.4,
     "rest": 1,
-    "elo": 1639,
+    "elo": 1631,
     "b2b": false,
-    "lineup_change": 6.1,
+    "lineup_change": 5.6,
     "missing": []
    },
    "away": {
@@ -2390,22 +1121,22 @@
     ]
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2421
+      "delta": 0.2361
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0031
+      "delta": 0.0014
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0268
+      "delta": 0.0256
      },
      {
       "key": "recent",
@@ -2415,13 +1146,13 @@
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0024
+      "delta": -0.005
      }
     ],
-    "final": 0.8372,
+    "final": 0.8256,
     "summary": [
-     "The Celtics are rated much stronger than the Hornets (Elo 1639 vs 1432).",
-     "The Celtics have had the better season: Celtics 12\u20117 (+8.9 pts/game), Hornets 4\u201114 (-9.3).",
+     "The Celtics are rated much stronger than the Hornets (Elo 1631 vs 1432).",
+     "The Celtics have had the better season: Celtics 12\u20118 (+7.4 pts/game), Hornets 4\u201114 (-9.3).",
      "Home court is worth about 7 points of win probability to the Celtics on its own."
     ]
    }
@@ -2432,20 +1163,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7558,
+   "p_home": 0.758,
    "market": null,
    "home": {
     "name": "Atlanta Hawks",
     "abbr": "ATL",
-    "record": "12-6",
+    "record": "13-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 4.4,
-    "avg_margin": 3.0,
+    "last_margin": 5.3,
+    "avg_margin": 4.1,
     "rest": 0,
-    "elo": 1571,
+    "elo": 1607,
     "b2b": true,
-    "lineup_change": 3.3,
+    "lineup_change": 4.0,
     "missing": [
      {
       "new": false,
@@ -2467,50 +1198,42 @@
     "rest": 0,
     "elo": 1354,
     "b2b": true,
-    "lineup_change": -1.3,
-    "missing": [
-     {
-      "new": false,
-      "player": "Tyrese Haliburton",
-      "status": "Out",
-      "injury": "Hamstring",
-      "value": 15.1
-     }
-    ]
+    "lineup_change": 6.9,
+    "missing": []
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.1578
+      "delta": 0.1889
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0186
+      "delta": -0.0113
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.027
+      "delta": 0.0285
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0356
+      "delta": -0.0324
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0194
+      "delta": 0.0158
      }
     ],
-    "final": 0.7558,
+    "final": 0.758,
     "summary": [
-     "The Hawks are rated much stronger than the Pacers (Elo 1571 vs 1354).",
-     "The Hawks have had the better season: Hawks 12\u20116 (+3.0 pts/game), Pacers 6\u201114 (-4.2).",
+     "The Hawks are rated much stronger than the Pacers (Elo 1607 vs 1354).",
+     "The Hawks have had the better season: Hawks 13\u20116 (+4.1 pts/game), Pacers 6\u201114 (-4.2).",
      "Both teams are on the second night of a back-to-back.",
      "Home court is worth about 7 points of win probability to the Hawks on its own."
     ]
@@ -2522,7 +1245,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5688,
+   "p_home": 0.5578,
    "market": null,
    "home": {
     "name": "Dallas Mavericks",
@@ -2541,15 +1264,15 @@
    "away": {
     "name": "Orlando Magic",
     "abbr": "ORL",
-    "record": "8-10",
+    "record": "9-10",
     "last_n": 10,
-    "last_record": "6-4",
-    "last_margin": 1.7,
-    "avg_margin": -3.3,
+    "last_record": "7-3",
+    "last_margin": 3.1,
+    "avg_margin": -2.7,
     "rest": 2,
-    "elo": 1505,
+    "elo": 1522,
     "b2b": false,
-    "lineup_change": 16.7,
+    "lineup_change": 15.8,
     "missing": [
      {
       "new": false,
@@ -2566,32 +1289,33 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.0929
+      "delta": 0.0666
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0877
+      "delta": -0.0851
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0187
+      "delta": 0.0161
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0191
+      "delta": -0.0082
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0045
+      "delta": -0.0001
      }
     ],
-    "final": 0.5688,
+    "final": 0.5578,
     "summary": [
-     "The Mavericks have had the better season: Mavericks 12\u20117 (+1.2 pts/game), Magic 8\u201110 (-3.3).",
+     "The Magic are rated slightly stronger than the Mavericks (Elo 1522 vs 1495).",
+     "The Mavericks have had the better season: Mavericks 12\u20117 (+1.2 pts/game), Magic 9\u201110 (-2.7).",
      "Home court is worth about 7 points of win probability to the Mavericks on its own."
     ]
    }
@@ -2602,7 +1326,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.245,
+   "p_home": 0.2846,
    "market": null,
    "home": {
     "name": "Milwaukee Bucks",
@@ -2621,15 +1345,15 @@
    "away": {
     "name": "New York Knicks",
     "abbr": "NYK",
-    "record": "12-7",
+    "record": "12-8",
     "last_n": 10,
-    "last_record": "7-3",
-    "last_margin": 6.2,
-    "avg_margin": 5.9,
+    "last_record": "6-4",
+    "last_margin": 0.6,
+    "avg_margin": 4.5,
     "rest": 0,
-    "elo": 1696,
+    "elo": 1660,
     "b2b": true,
-    "lineup_change": 5.2,
+    "lineup_change": 5.0,
     "missing": []
    },
    "explain": {
@@ -2638,34 +1362,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.3543
+      "delta": -0.3294
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0028
+      "delta": 0.0037
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0338
+      "delta": -0.0343
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.023
+      "delta": 0.0298
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.039
+      "delta": 0.0465
      }
     ],
-    "final": 0.245,
+    "final": 0.2846,
     "summary": [
-     "The Knicks are rated much stronger than the Bucks (Elo 1696 vs 1320).",
+     "The Knicks are rated much stronger than the Bucks (Elo 1660 vs 1320).",
      "The Knicks are on the second night of a back-to-back.",
-     "The Knicks have had the better season: Knicks 12\u20117 (+5.9 pts/game), Bucks 3\u201118 (-10.4).",
+     "The Knicks have had the better season: Knicks 12\u20118 (+4.5 pts/game), Bucks 3\u201118 (-10.4).",
      "Home court is worth about 7 points of win probability to the Bucks on its own."
     ]
    }
@@ -2676,20 +1400,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.2643,
+   "p_home": 0.2786,
    "market": null,
    "home": {
     "name": "New Orleans Pelicans",
     "abbr": "NOP",
-    "record": "6-14",
+    "record": "6-15",
     "last_n": 10,
     "last_record": "2-8",
-    "last_margin": -14.8,
-    "avg_margin": -7.5,
+    "last_margin": -10.0,
+    "avg_margin": -7.3,
     "rest": 1,
-    "elo": 1351,
+    "elo": 1350,
     "b2b": false,
-    "lineup_change": 4.4,
+    "lineup_change": 6.7,
     "missing": [
      {
       "new": false,
@@ -2703,50 +1427,50 @@
    "away": {
     "name": "Los Angeles Lakers",
     "abbr": "LAL",
-    "record": "15-4",
+    "record": "16-4",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 4.6,
+    "last_margin": 4.8,
     "avg_margin": 6.2,
     "rest": 1,
-    "elo": 1605,
+    "elo": 1615,
     "b2b": false,
-    "lineup_change": 6.2,
+    "lineup_change": 5.9,
     "missing": []
    },
    "explain": {
-    "base": 0.5684,
+    "base": 0.5683,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.2687
+      "delta": -0.2791
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0079
+      "delta": 0.0034
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0407
+      "delta": -0.0424
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0167
+      "delta": 0.032
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0035
+      "delta": -0.0036
      }
     ],
-    "final": 0.2643,
+    "final": 0.2786,
     "summary": [
-     "The Lakers are rated much stronger than the Pelicans (Elo 1605 vs 1351).",
-     "The Lakers have had the better season: Lakers 15\u20114 (+6.2 pts/game), Pelicans 6\u201114 (-7.5).",
+     "The Lakers are rated much stronger than the Pelicans (Elo 1615 vs 1350).",
+     "The Lakers have had the better season: Lakers 16\u20114 (+6.2 pts/game), Pelicans 6\u201115 (-7.3).",
      "Home court is worth about 7 points of win probability to the Pelicans on its own."
     ]
    }
@@ -2757,7 +1481,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.8687,
+   "p_home": 0.8701,
    "market": null,
    "home": {
     "name": "Oklahoma City Thunder",
@@ -2806,7 +1530,7 @@
     "rest": 1,
     "elo": 1317,
     "b2b": false,
-    "lineup_change": 3.5,
+    "lineup_change": 2.9,
     "missing": [
      {
       "new": false,
@@ -2828,17 +1552,17 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0201
+      "delta": 0.0218
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0145
+      "delta": 0.0143
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0222
+      "delta": 0.022
      },
      {
       "key": "rest",
@@ -2846,7 +1570,7 @@
       "delta": -0.002
      }
     ],
-    "final": 0.8687,
+    "final": 0.8701,
     "summary": [
      "The Thunder are rated much stronger than the Nets (Elo 1598 vs 1317).",
      "The Thunder have had the better season: Thunder 10\u201110 (+2.1 pts/game), Nets 5\u201114 (-8.4).",
@@ -2860,20 +1584,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.8566,
+   "p_home": 0.8547,
    "market": null,
    "home": {
     "name": "San Antonio Spurs",
     "abbr": "SAS",
-    "record": "16-4",
+    "record": "17-4",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 11.4,
-    "avg_margin": 10.8,
+    "last_margin": 10.9,
+    "avg_margin": 11.3,
     "rest": 1,
-    "elo": 1717,
+    "elo": 1724,
     "b2b": false,
-    "lineup_change": 15.2,
+    "lineup_change": 14.1,
     "missing": [
      {
       "new": false,
@@ -2887,15 +1611,15 @@
    "away": {
     "name": "Toronto Raptors",
     "abbr": "TOR",
-    "record": "7-11",
+    "record": "8-11",
     "last_n": 10,
     "last_record": "3-7",
-    "last_margin": -1.3,
-    "avg_margin": 1.2,
+    "last_margin": -1.4,
+    "avg_margin": 1.8,
     "rest": 0,
-    "elo": 1489,
+    "elo": 1500,
     "b2b": true,
-    "lineup_change": 7.5,
+    "lineup_change": 5.7,
     "missing": [
      {
       "new": false,
@@ -2914,39 +1638,39 @@
     ]
    },
    "explain": {
-    "base": 0.5684,
+    "base": 0.5683,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2281
+      "delta": 0.2257
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0248
+      "delta": 0.0272
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0234
+      "delta": 0.0223
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0179
+      "delta": -0.0189
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0297
+      "delta": 0.0301
      }
     ],
-    "final": 0.8566,
+    "final": 0.8547,
     "summary": [
-     "The Spurs are rated much stronger than the Raptors (Elo 1717 vs 1489).",
+     "The Spurs are rated much stronger than the Raptors (Elo 1724 vs 1500).",
      "The Raptors are on the second night of a back-to-back.",
-     "The Spurs have had the better season: Spurs 16\u20114 (+10.8 pts/game), Raptors 7\u201111 (+1.2).",
+     "The Spurs have had the better season: Spurs 17\u20114 (+11.3 pts/game), Raptors 8\u201111 (+1.8).",
      "Home court is worth about 7 points of win probability to the Spurs on its own."
     ]
    }
@@ -2957,20 +1681,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6985,
+   "p_home": 0.6984,
    "market": null,
    "home": {
     "name": "Phoenix Suns",
     "abbr": "PHX",
-    "record": "9-9",
+    "record": "9-10",
     "last_n": 10,
     "last_record": "6-4",
-    "last_margin": 2.5,
-    "avg_margin": -1.4,
+    "last_margin": 4.4,
+    "avg_margin": -1.7,
     "rest": 0,
-    "elo": 1522,
+    "elo": 1511,
     "b2b": true,
-    "lineup_change": -0.4,
+    "lineup_change": -1.2,
     "missing": [
      {
       "new": false,
@@ -2984,39 +1708,39 @@
    "away": {
     "name": "Sacramento Kings",
     "abbr": "SAC",
-    "record": "2-16",
+    "record": "2-17",
     "last_n": 10,
     "last_record": "1-9",
-    "last_margin": -12.0,
-    "avg_margin": -12.9,
+    "last_margin": -12.3,
+    "avg_margin": -13.2,
     "rest": 1,
-    "elo": 1302,
+    "elo": 1296,
     "b2b": false,
-    "lineup_change": 11.2,
+    "lineup_change": 11.7,
     "missing": []
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2015
+      "delta": 0.201
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0454
+      "delta": -0.0509
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0317
+      "delta": 0.0307
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0189
+      "delta": -0.0121
      },
      {
       "key": "rest",
@@ -3024,11 +1748,11 @@
       "delta": -0.0389
      }
     ],
-    "final": 0.6985,
+    "final": 0.6984,
     "summary": [
-     "The Suns are rated much stronger than the Kings (Elo 1522 vs 1302).",
+     "The Suns are rated much stronger than the Kings (Elo 1511 vs 1296).",
      "The Suns are on the second night of a back-to-back.",
-     "The Suns have had the better season: Suns 9\u20119 (-1.4 pts/game), Kings 2\u201116 (-12.9).",
+     "The Suns have had the better season: Suns 9\u201110 (-1.7 pts/game), Kings 2\u201117 (-13.2).",
      "Home court is worth about 7 points of win probability to the Suns on its own."
     ]
    }
@@ -3039,20 +1763,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.8531,
+   "p_home": 0.8472,
    "market": null,
    "home": {
     "name": "Portland Trail Blazers",
     "abbr": "POR",
-    "record": "13-6",
+    "record": "14-6",
     "last_n": 10,
     "last_record": "7-3",
-    "last_margin": 8.7,
-    "avg_margin": 7.2,
+    "last_margin": 7.0,
+    "avg_margin": 7.0,
     "rest": 1,
-    "elo": 1611,
+    "elo": 1612,
     "b2b": false,
-    "lineup_change": 13.9,
+    "lineup_change": 14.5,
     "missing": [
      {
       "new": false,
@@ -3066,15 +1790,15 @@
    "away": {
     "name": "Utah Jazz",
     "abbr": "UTA",
-    "record": "3-17",
+    "record": "4-17",
     "last_n": 10,
-    "last_record": "2-8",
-    "last_margin": -3.9,
-    "avg_margin": -7.8,
+    "last_record": "3-7",
+    "last_margin": -2.6,
+    "avg_margin": -7.1,
     "rest": 1,
-    "elo": 1328,
+    "elo": 1339,
     "b2b": false,
-    "lineup_change": 11.0,
+    "lineup_change": 10.0,
     "missing": [
      {
       "new": false,
@@ -3093,38 +1817,38 @@
     ]
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2618
+      "delta": 0.2492
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0084
+      "delta": 0.0136
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0282
+      "delta": 0.0279
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.016
+      "delta": -0.0143
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0022
+      "delta": 0.0023
      }
     ],
-    "final": 0.8531,
+    "final": 0.8472,
     "summary": [
-     "The Trail Blazers are rated much stronger than the Jazz (Elo 1611 vs 1328).",
-     "The Trail Blazers have had the better season: Trail Blazers 13\u20116 (+7.2 pts/game), Jazz 3\u201117 (-7.8).",
+     "The Trail Blazers are rated much stronger than the Jazz (Elo 1612 vs 1339).",
+     "The Trail Blazers have had the better season: Trail Blazers 14\u20116 (+7.0 pts/game), Jazz 4\u201117 (-7.1).",
      "Home court is worth about 7 points of win probability to the Trail Blazers on its own."
     ]
    }
@@ -3135,20 +1859,20 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.79,
+   "p_home": 0.7916,
    "market": null,
    "home": {
     "name": "Miami Heat",
     "abbr": "MIA",
-    "record": "11-7",
+    "record": "12-7",
     "last_n": 10,
-    "last_record": "8-2",
-    "last_margin": 5.5,
-    "avg_margin": 0.9,
+    "last_record": "9-1",
+    "last_margin": 8.0,
+    "avg_margin": 1.1,
     "rest": 1,
-    "elo": 1562,
+    "elo": 1572,
     "b2b": false,
-    "lineup_change": 3.4,
+    "lineup_change": 3.9,
     "missing": []
    },
    "away": {
@@ -3181,38 +1905,38 @@
     ]
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.2315
+      "delta": 0.2371
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.016
+      "delta": -0.0138
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0181
+      "delta": 0.0188
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0181
+      "delta": -0.0219
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0058
+      "delta": 0.0028
      }
     ],
-    "final": 0.79,
+    "final": 0.7916,
     "summary": [
-     "The Heat are rated much stronger than the Wizards (Elo 1562 vs 1323).",
-     "The Heat have had the better season: Heat 11\u20117 (+0.9 pts/game), Wizards 7\u201113 (-6.5).",
+     "The Heat are rated much stronger than the Wizards (Elo 1572 vs 1323).",
+     "The Heat have had the better season: Heat 12\u20117 (+1.1 pts/game), Wizards 7\u201113 (-6.5).",
      "Home court is worth about 7 points of win probability to the Heat on its own."
     ]
    }
@@ -3223,7 +1947,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3744,
+   "p_home": 0.4264,
    "market": null,
    "home": {
     "name": "Chicago Bulls",
@@ -3250,16 +1974,24 @@
    "away": {
     "name": "Cleveland Cavaliers",
     "abbr": "CLE",
-    "record": "9-10",
+    "record": "9-11",
     "last_n": 10,
     "last_record": "4-6",
-    "last_margin": -3.4,
-    "avg_margin": 0.4,
+    "last_margin": -2.7,
+    "avg_margin": 0.1,
     "rest": 1,
-    "elo": 1550,
+    "elo": 1541,
     "b2b": false,
-    "lineup_change": 12.5,
-    "missing": []
+    "lineup_change": 4.6,
+    "missing": [
+     {
+      "new": false,
+      "player": "Evan Mobley",
+      "status": "Out",
+      "injury": "Toe",
+      "value": 14.1
+     }
+    ]
    },
    "explain": {
     "base": 0.5685,
@@ -3267,33 +1999,33 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.15
+      "delta": -0.1408
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0288
+      "delta": 0.0109
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0122
+      "delta": -0.0104
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0031
+      "delta": -0.0061
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0
+      "delta": 0.0043
      }
     ],
-    "final": 0.3744,
+    "final": 0.4264,
     "summary": [
-     "The Cavaliers are rated much stronger than the Bulls (Elo 1550 vs 1422).",
-     "The Cavaliers have had the better season: Cavaliers 9\u201110 (+0.4 pts/game), Bulls 7\u201112 (-5.8).",
+     "The Cavaliers are rated much stronger than the Bulls (Elo 1541 vs 1422).",
+     "The Cavaliers have had the better season: Cavaliers 9\u201111 (+0.1 pts/game), Bulls 7\u201112 (-5.8).",
      "Home court is worth about 7 points of win probability to the Bulls on its own."
     ]
    }
@@ -3304,23 +2036,23 @@
    "neutral": false,
    "playoffs": false,
    "notes": "NBA Cup",
-   "p_home": 0.4892,
+   "p_home": 0.5383,
    "market": {
-    "p_home": 0.4912,
+    "p_home": 0.4705,
     "spread": 1.5
    },
    "home": {
     "name": "Atlanta Hawks",
     "abbr": "ATL",
-    "record": "12-6",
+    "record": "13-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 4.4,
-    "avg_margin": 3.0,
+    "last_margin": 5.3,
+    "avg_margin": 4.1,
     "rest": 1,
-    "elo": 1571,
+    "elo": 1607,
     "b2b": false,
-    "lineup_change": 3.3,
+    "lineup_change": 4.3,
     "missing": [
      {
       "new": false,
@@ -3346,36 +2078,37 @@
     "missing": []
    },
    "explain": {
-    "base": 0.5686,
+    "base": 0.5685,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.0232
+      "delta": 0.0187
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0665
+      "delta": -0.0607
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0075
+      "delta": -0.0054
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0046
+      "delta": 0.0084
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0132
+      "delta": 0.0088
      }
     ],
-    "final": 0.4892,
+    "final": 0.5383,
     "summary": [
+     "The Hawks are rated slightly stronger than the 76ers (Elo 1607 vs 1568).",
      "Home court is worth about 7 points of win probability to the Hawks on its own."
     ]
    }
@@ -3386,9 +2119,9 @@
    "neutral": false,
    "playoffs": false,
    "notes": "NBA Cup",
-   "p_home": 0.2506,
+   "p_home": 0.2451,
    "market": {
-    "p_home": 0.2661,
+    "p_home": 0.2737,
     "spread": 8.5
    },
    "home": {
@@ -3408,15 +2141,15 @@
    "away": {
     "name": "San Antonio Spurs",
     "abbr": "SAS",
-    "record": "16-4",
+    "record": "17-4",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 11.4,
-    "avg_margin": 10.8,
+    "last_margin": 10.9,
+    "avg_margin": 11.3,
     "rest": 1,
-    "elo": 1717,
+    "elo": 1724,
     "b2b": false,
-    "lineup_change": 22.5,
+    "lineup_change": 21.5,
     "missing": []
    },
    "explain": {
@@ -3425,34 +2158,34 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.1751
+      "delta": -0.1921
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.1099
+      "delta": -0.1031
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0163
+      "delta": -0.0168
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0199
+      "delta": -0.0178
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0033
+      "delta": 0.0065
      }
     ],
-    "final": 0.2506,
+    "final": 0.2451,
     "summary": [
-     "The Spurs are rated much stronger than the Mavericks (Elo 1717 vs 1495).",
+     "The Spurs are rated much stronger than the Mavericks (Elo 1724 vs 1495).",
      "The Spurs have been better lately: Spurs 8\u20112, Mavericks 7\u20113 in their last 10.",
-     "The Spurs have had the better season: Spurs 16\u20114 (+10.8 pts/game), Mavericks 12\u20117 (+1.2).",
+     "The Spurs have had the better season: Spurs 17\u20114 (+11.3 pts/game), Mavericks 12\u20117 (+1.2).",
      "Home court is worth about 7 points of win probability to the Mavericks on its own."
     ]
    }
@@ -3463,23 +2196,23 @@
    "neutral": false,
    "playoffs": false,
    "notes": "NBA Cup",
-   "p_home": 0.6981,
+   "p_home": 0.7136,
    "market": {
-    "p_home": 0.6641,
+    "p_home": 0.6571,
     "spread": -5.5
    },
    "home": {
     "name": "Portland Trail Blazers",
     "abbr": "POR",
-    "record": "13-6",
+    "record": "14-6",
     "last_n": 10,
     "last_record": "7-3",
-    "last_margin": 8.7,
-    "avg_margin": 7.2,
+    "last_margin": 7.0,
+    "avg_margin": 7.0,
     "rest": 1,
-    "elo": 1611,
+    "elo": 1612,
     "b2b": false,
-    "lineup_change": 13.9,
+    "lineup_change": 14.5,
     "missing": [
      {
       "new": false,
@@ -3493,15 +2226,15 @@
    "away": {
     "name": "Memphis Grizzlies",
     "abbr": "MEM",
-    "record": "15-5",
+    "record": "15-6",
     "last_n": 10,
     "last_record": "8-2",
-    "last_margin": 11.2,
-    "avg_margin": 9.2,
+    "last_margin": 10.9,
+    "avg_margin": 8.3,
     "rest": 2,
-    "elo": 1518,
+    "elo": 1508,
     "b2b": false,
-    "lineup_change": 1.3,
+    "lineup_change": 0.3,
     "missing": [
      {
       "new": false,
@@ -3520,37 +2253,37 @@
     ]
    },
    "explain": {
-    "base": 0.5685,
+    "base": 0.5684,
     "steps": [
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": 0.0678
+      "delta": 0.0779
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0585
+      "delta": 0.0648
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0059
+      "delta": -0.0017
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0057
+      "delta": 0.0007
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0036
+      "delta": 0.0035
      }
     ],
-    "final": 0.6981,
+    "final": 0.7136,
     "summary": [
-     "The Trail Blazers are rated stronger than the Grizzlies (Elo 1611 vs 1518).",
+     "The Trail Blazers are rated much stronger than the Grizzlies (Elo 1612 vs 1508).",
      "Home court is worth about 7 points of win probability to the Trail Blazers on its own."
     ]
    }
@@ -3561,45 +2294,628 @@
    "neutral": false,
    "playoffs": false,
    "notes": "NBA Cup",
-   "p_home": 0.578,
+   "p_home": 0.5718,
    "market": {
     "p_home": 0.3903,
-    "spread": 4.5
+    "spread": 3.5
    },
    "home": {
     "name": "Detroit Pistons",
     "abbr": "DET",
-    "record": "12-6",
+    "record": "12-7",
     "last_n": 10,
     "last_record": "6-4",
-    "last_margin": 3.5,
-    "avg_margin": 6.1,
+    "last_margin": 3.3,
+    "avg_margin": 5.4,
     "rest": 2,
-    "elo": 1652,
+    "elo": 1635,
     "b2b": false,
-    "lineup_change": 16.8,
-    "missing": [
-     {
-      "new": false,
-      "player": "Taurean Prince",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 6.4
-     }
-    ]
+    "lineup_change": 17.1,
+    "missing": []
    },
    "away": {
     "name": "Boston Celtics",
     "abbr": "BOS",
-    "record": "12-7",
+    "record": "12-8",
     "last_n": 10,
-    "last_record": "5-5",
-    "last_margin": 8.2,
-    "avg_margin": 8.9,
+    "last_record": "4-6",
+    "last_margin": 4.1,
+    "avg_margin": 7.4,
     "rest": 2,
-    "elo": 1639,
+    "elo": 1631,
     "b2b": false,
-    "lineup_change": 6.1,
+    "lineup_change": 5.6,
+    "missing": []
+   },
+   "explain": {
+    "base": 0.5685,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": -0.0262
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": 0.059
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": 0.0017
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": -0.0366
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": 0.0055
+     }
+    ],
+    "final": 0.5718,
+    "summary": [
+     "Home court is worth about 7 points of win probability to the Pistons on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "3:30p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.7831,
+   "market": null,
+   "home": {
+    "name": "Houston Rockets",
+    "abbr": "HOU",
+    "record": "15-5",
+    "last_n": 10,
+    "last_record": "8-2",
+    "last_margin": 10.2,
+    "avg_margin": 9.6,
+    "rest": 4,
+    "elo": 1637,
+    "b2b": false,
+    "lineup_change": -1.4,
+    "missing": []
+   },
+   "away": {
+    "name": "Phoenix Suns",
+    "abbr": "PHX",
+    "record": "9-10",
+    "last_n": 10,
+    "last_record": "6-4",
+    "last_margin": 4.4,
+    "avg_margin": -1.7,
+    "rest": 3,
+    "elo": 1511,
+    "b2b": false,
+    "lineup_change": -1.2,
+    "missing": [
+     {
+      "new": false,
+      "player": "Mark Williams",
+      "status": "Out",
+      "injury": "Shoulder",
+      "value": 9.5
+     }
+    ]
+   },
+   "explain": {
+    "base": 0.5684,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": 0.2015
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": -0.0008
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": 0.0213
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": -0.0067
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": -0.0006
+     }
+    ],
+    "final": 0.7831,
+    "summary": [
+     "The Rockets are rated much stronger than the Suns (Elo 1637 vs 1511).",
+     "The Rockets have had the better season: Rockets 15\u20115 (+9.6 pts/game), Suns 9\u201110 (-1.7).",
+     "Home court is worth about 7 points of win probability to the Rockets on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "5:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.6031,
+   "market": null,
+   "home": {
+    "name": "Utah Jazz",
+    "abbr": "UTA",
+    "record": "4-17",
+    "last_n": 10,
+    "last_record": "3-7",
+    "last_margin": -2.6,
+    "avg_margin": -7.1,
+    "rest": 2,
+    "elo": 1339,
+    "b2b": false,
+    "lineup_change": 10.0,
+    "missing": [
+     {
+      "new": false,
+      "player": "Lauri Markkanen",
+      "status": "Out",
+      "injury": "Hand",
+      "value": 14.7
+     },
+     {
+      "new": false,
+      "player": "Jaren Jackson Jr.",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 12.4
+     }
+    ]
+   },
+   "away": {
+    "name": "Milwaukee Bucks",
+    "abbr": "MIL",
+    "record": "3-18",
+    "last_n": 10,
+    "last_record": "2-8",
+    "last_margin": -5.5,
+    "avg_margin": -10.4,
+    "rest": 3,
+    "elo": 1320,
+    "b2b": false,
+    "lineup_change": 6.0,
+    "missing": []
+   },
+   "explain": {
+    "base": 0.5683,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": 0.0125
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": 0.0203
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": 0.0059
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": -0.0048
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": 0.001
+     }
+    ],
+    "final": 0.6031,
+    "summary": [
+     "The Jazz are rated slightly stronger than the Bucks (Elo 1339 vs 1320).",
+     "Home court is worth about 7 points of win probability to the Jazz on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "6:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.5242,
+   "market": null,
+   "home": {
+    "name": "Cleveland Cavaliers",
+    "abbr": "CLE",
+    "record": "9-11",
+    "last_n": 10,
+    "last_record": "4-6",
+    "last_margin": -2.7,
+    "avg_margin": 0.1,
+    "rest": 2,
+    "elo": 1541,
+    "b2b": false,
+    "lineup_change": 4.6,
+    "missing": [
+     {
+      "new": false,
+      "player": "Evan Mobley",
+      "status": "Out",
+      "injury": "Toe",
+      "value": 14.1
+     }
+    ]
+   },
+   "away": {
+    "name": "Orlando Magic",
+    "abbr": "ORL",
+    "record": "9-10",
+    "last_n": 10,
+    "last_record": "7-3",
+    "last_margin": 3.1,
+    "avg_margin": -2.7,
+    "rest": 3,
+    "elo": 1522,
+    "b2b": false,
+    "lineup_change": 26.0,
+    "missing": []
+   },
+   "explain": {
+    "base": 0.5684,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": 0.0422
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": -0.1096
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": -0.0005
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": 0.0271
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": -0.0034
+     }
+    ],
+    "final": 0.5242,
+    "summary": [
+     "The Cavaliers are rated slightly stronger than the Magic (Elo 1541 vs 1522).",
+     "Home court is worth about 7 points of win probability to the Cavaliers on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "6:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.8064,
+   "market": null,
+   "home": {
+    "name": "New York Knicks",
+    "abbr": "NYK",
+    "record": "12-8",
+    "last_n": 10,
+    "last_record": "6-4",
+    "last_margin": 0.6,
+    "avg_margin": 4.5,
+    "rest": 3,
+    "elo": 1660,
+    "b2b": false,
+    "lineup_change": 5.0,
+    "missing": []
+   },
+   "away": {
+    "name": "Washington Wizards",
+    "abbr": "WAS",
+    "record": "7-13",
+    "last_n": 10,
+    "last_record": "3-7",
+    "last_margin": -8.4,
+    "avg_margin": -6.5,
+    "rest": 2,
+    "elo": 1323,
+    "b2b": false,
+    "lineup_change": 8.0,
+    "missing": [
+     {
+      "new": false,
+      "player": "Justin Champagnie",
+      "status": "Out",
+      "injury": "Foot",
+      "value": 9.2
+     },
+     {
+      "new": false,
+      "player": "Jamir Watkins",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 7.8
+     }
+    ]
+   },
+   "explain": {
+    "base": 0.5684,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": 0.237
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": -0.01
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": 0.0179
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": -0.0085
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": 0.0015
+     }
+    ],
+    "final": 0.8064,
+    "summary": [
+     "The Knicks are rated much stronger than the Wizards (Elo 1660 vs 1323).",
+     "The Knicks have had the better season: Knicks 12\u20118 (+4.5 pts/game), Wizards 7\u201113 (-6.5).",
+     "Home court is worth about 7 points of win probability to the Knicks on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "7:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.7884,
+   "market": null,
+   "home": {
+    "name": "Minnesota Timberwolves",
+    "abbr": "MIN",
+    "record": "15-6",
+    "last_n": 10,
+    "last_record": "7-3",
+    "last_margin": 8.9,
+    "avg_margin": 10.0,
+    "rest": 3,
+    "elo": 1616,
+    "b2b": false,
+    "lineup_change": 5.4,
+    "missing": [
+     {
+      "new": false,
+      "player": "Anthony Edwards",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 13.3
+     }
+    ]
+   },
+   "away": {
+    "name": "Los Angeles Clippers",
+    "abbr": "LAC",
+    "record": "4-15",
+    "last_n": 10,
+    "last_record": "2-8",
+    "last_margin": -9.4,
+    "avg_margin": -6.8,
+    "rest": 3,
+    "elo": 1409,
+    "b2b": false,
+    "lineup_change": 4.2,
+    "missing": [
+     {
+      "new": false,
+      "player": "Jordan Miller",
+      "status": "Out",
+      "injury": "Shoulder",
+      "value": 8.8
+     }
+    ]
+   },
+   "explain": {
+    "base": 0.5683,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": 0.1885
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": 0.0045
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": 0.0374
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": -0.0059
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": -0.0043
+     }
+    ],
+    "final": 0.7884,
+    "summary": [
+     "The Timberwolves are rated much stronger than the Clippers (Elo 1616 vs 1409).",
+     "The Timberwolves have had the better season: Timberwolves 15\u20116 (+10.0 pts/game), Clippers 4\u201115 (-6.8).",
+     "Home court is worth about 7 points of win probability to the Timberwolves on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "7:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.5491,
+   "market": null,
+   "home": {
+    "name": "Oklahoma City Thunder",
+    "abbr": "OKC",
+    "record": "10-10",
+    "last_n": 10,
+    "last_record": "2-8",
+    "last_margin": -3.8,
+    "avg_margin": 2.1,
+    "rest": 3,
+    "elo": 1598,
+    "b2b": false,
+    "lineup_change": 10.2,
+    "missing": [
+     {
+      "new": false,
+      "player": "Chet Holmgren",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 13.5
+     },
+     {
+      "new": false,
+      "player": "Jalen Williams",
+      "status": "Out",
+      "injury": "Leg",
+      "value": 11.4
+     },
+     {
+      "new": false,
+      "player": "Cason Wallace",
+      "status": "Out",
+      "injury": "Shoulder",
+      "value": 7.7
+     }
+    ]
+   },
+   "away": {
+    "name": "Los Angeles Lakers",
+    "abbr": "LAL",
+    "record": "16-4",
+    "last_n": 10,
+    "last_record": "8-2",
+    "last_margin": 4.8,
+    "avg_margin": 6.2,
+    "rest": 3,
+    "elo": 1615,
+    "b2b": false,
+    "lineup_change": 5.9,
+    "missing": []
+   },
+   "explain": {
+    "base": 0.5684,
+    "steps": [
+     {
+      "key": "strength",
+      "label": "Team strength",
+      "delta": -0.0812
+     },
+     {
+      "key": "lineup",
+      "label": "Injuries & lineups",
+      "delta": 0.022
+     },
+     {
+      "key": "season",
+      "label": "Season record",
+      "delta": -0.0292
+     },
+     {
+      "key": "recent",
+      "label": "Recent form (last 10)",
+      "delta": 0.0668
+     },
+     {
+      "key": "rest",
+      "label": "Rest & schedule",
+      "delta": 0.0023
+     }
+    ],
+    "final": 0.5491,
+    "summary": [
+     "The Lakers are rated slightly stronger than the Thunder (Elo 1615 vs 1598).",
+     "The Lakers have had the better season: Lakers 16\u20114 (+6.2 pts/game), Thunder 10\u201110 (+2.1).",
+     "Home court is worth about 7 points of win probability to the Thunder on its own."
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "9:00p",
+   "neutral": false,
+   "playoffs": false,
+   "notes": null,
+   "p_home": 0.8158,
+   "market": null,
+   "home": {
+    "name": "Denver Nuggets",
+    "abbr": "DEN",
+    "record": "11-7",
+    "last_n": 10,
+    "last_record": "6-4",
+    "last_margin": -0.9,
+    "avg_margin": 0.4,
+    "rest": 3,
+    "elo": 1552,
+    "b2b": false,
+    "lineup_change": -3.6,
+    "missing": []
+   },
+   "away": {
+    "name": "Sacramento Kings",
+    "abbr": "SAC",
+    "record": "2-17",
+    "last_n": 10,
+    "last_record": "1-9",
+    "last_margin": -12.3,
+    "avg_margin": -13.2,
+    "rest": 3,
+    "elo": 1296,
+    "b2b": false,
+    "lineup_change": 11.7,
     "missing": []
    },
    "explain": {
@@ -3608,37 +2924,195 @@
      {
       "key": "strength",
       "label": "Team strength",
-      "delta": -0.0159
+      "delta": 0.2797
      },
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.054
+      "delta": -0.0458
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0015
+      "delta": 0.0314
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0356
+      "delta": -0.0222
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0054
+      "delta": 0.0041
      }
     ],
-    "final": 0.578,
+    "final": 0.8158,
     "summary": [
-     "Home court is worth about 7 points of win probability to the Pistons on its own."
+     "The Nuggets are rated much stronger than the Kings (Elo 1552 vs 1296).",
+     "The Nuggets have had the better season: Nuggets 11\u20117 (+0.4 pts/game), Kings 2\u201117 (-13.2).",
+     "Home court is worth about 7 points of win probability to the Nuggets on its own."
     ]
    }
   }
  ],
  "recent_results": [
+  {
+   "date": "2026-11-29",
+   "away": "Phoenix Suns",
+   "home": "Utah Jazz",
+   "away_abbr": "PHX",
+   "home_abbr": "UTA",
+   "away_pts": 105,
+   "home_pts": 112,
+   "p_home": 0.3699,
+   "correct": false,
+   "p_market": 0.3695
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Orlando Magic",
+   "home": "Detroit Pistons",
+   "away_abbr": "ORL",
+   "home_abbr": "DET",
+   "away_pts": 108,
+   "home_pts": 101,
+   "p_home": 0.7483,
+   "correct": false,
+   "p_market": 0.5996
+  },
+  {
+   "date": "2026-11-29",
+   "away": "New Orleans Pelicans",
+   "home": "Portland Trail Blazers",
+   "away_abbr": "NOP",
+   "home_abbr": "POR",
+   "away_pts": 109,
+   "home_pts": 112,
+   "p_home": 0.8268,
+   "correct": true,
+   "p_market": 0.8177
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Minnesota Timberwolves",
+   "home": "Sacramento Kings",
+   "away_abbr": "MIN",
+   "home_abbr": "SAC",
+   "away_pts": 116,
+   "home_pts": 98,
+   "p_home": 0.226,
+   "correct": true,
+   "p_market": 0.2331
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Miami Heat",
+   "home": "Cleveland Cavaliers",
+   "away_abbr": "MIA",
+   "home_abbr": "CLE",
+   "away_pts": 124,
+   "home_pts": 119,
+   "p_home": 0.5428,
+   "correct": false,
+   "p_market": 0.5176
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Los Angeles Lakers",
+   "home": "Memphis Grizzlies",
+   "away_abbr": "LAL",
+   "home_abbr": "MEM",
+   "away_pts": 103,
+   "home_pts": 95,
+   "p_home": 0.4559,
+   "correct": true,
+   "p_market": 0.3569
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Los Angeles Clippers",
+   "home": "Golden State Warriors",
+   "away_abbr": "LAC",
+   "home_abbr": "GSW",
+   "away_pts": 103,
+   "home_pts": 105,
+   "p_home": 0.6004,
+   "correct": true,
+   "p_market": 0.5824
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Denver Nuggets",
+   "home": "Toronto Raptors",
+   "away_abbr": "DEN",
+   "home_abbr": "TOR",
+   "away_pts": 105,
+   "home_pts": 118,
+   "p_home": 0.4376,
+   "correct": false,
+   "p_market": 0.4347
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Boston Celtics",
+   "home": "San Antonio Spurs",
+   "away_abbr": "BOS",
+   "home_abbr": "SAS",
+   "away_pts": 105,
+   "home_pts": 126,
+   "p_home": 0.6724,
+   "correct": true,
+   "p_market": 0.6092
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Atlanta Hawks",
+   "home": "New York Knicks",
+   "away_abbr": "ATL",
+   "home_abbr": "NYK",
+   "away_pts": 132,
+   "home_pts": 108,
+   "p_home": 0.6896,
+   "correct": false,
+   "p_market": 0.6444
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Oklahoma City Thunder",
+   "home": "Milwaukee Bucks",
+   "away_abbr": "OKC",
+   "home_abbr": "MIL",
+   "away_pts": 111,
+   "home_pts": 119,
+   "p_home": 0.1394,
+   "correct": false,
+   "p_market": 0.1647
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Brooklyn Nets",
+   "home": "Charlotte Hornets",
+   "away_abbr": "BKN",
+   "home_abbr": "CHA",
+   "away_pts": 118,
+   "home_pts": 116,
+   "p_home": 0.7384,
+   "correct": false,
+   "p_market": 0.6912
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Indiana Pacers",
+   "home": "Chicago Bulls",
+   "away_abbr": "IND",
+   "home_abbr": "CHI",
+   "away_pts": 107,
+   "home_pts": 108,
+   "p_home": 0.6631,
+   "correct": true,
+   "p_market": 0.4383
+  },
   {
    "date": "2026-11-28",
    "away": "Philadelphia 76ers",
@@ -3664,40 +3138,88 @@
    "p_market": 0.3381
   },
   {
-   "date": "2026-11-28",
-   "away": "Oklahoma City Thunder",
-   "home": "Milwaukee Bucks",
-   "away_abbr": "OKC",
-   "home_abbr": "MIL",
-   "away_pts": 111,
-   "home_pts": 119,
-   "p_home": 0.1394,
-   "correct": false,
-   "p_market": 0.1647
-  },
-  {
-   "date": "2026-11-28",
-   "away": "Indiana Pacers",
-   "home": "Chicago Bulls",
-   "away_abbr": "IND",
-   "home_abbr": "CHI",
-   "away_pts": 107,
-   "home_pts": 108,
-   "p_home": 0.6631,
+   "date": "2026-11-27",
+   "away": "Denver Nuggets",
+   "home": "Utah Jazz",
+   "away_abbr": "DEN",
+   "home_abbr": "UTA",
+   "away_pts": 120,
+   "home_pts": 107,
+   "p_home": 0.2728,
    "correct": true,
-   "p_market": 0.4383
+   "p_market": 0.2277
   },
   {
-   "date": "2026-11-28",
-   "away": "Brooklyn Nets",
-   "home": "Charlotte Hornets",
-   "away_abbr": "BKN",
-   "home_abbr": "CHA",
-   "away_pts": 118,
-   "home_pts": 116,
-   "p_home": 0.7384,
+   "date": "2026-11-27",
+   "away": "Philadelphia 76ers",
+   "home": "Indiana Pacers",
+   "away_abbr": "PHI",
+   "home_abbr": "IND",
+   "away_pts": 111,
+   "home_pts": 87,
+   "p_home": 0.3575,
+   "correct": true,
+   "p_market": 0.378
+  },
+  {
+   "date": "2026-11-27",
+   "away": "New Orleans Pelicans",
+   "home": "Los Angeles Clippers",
+   "away_abbr": "NOP",
+   "home_abbr": "LAC",
+   "away_pts": 105,
+   "home_pts": 104,
+   "p_home": 0.6116,
    "correct": false,
-   "p_market": 0.6912
+   "p_market": 0.5325
+  },
+  {
+   "date": "2026-11-27",
+   "away": "Milwaukee Bucks",
+   "home": "Detroit Pistons",
+   "away_abbr": "MIL",
+   "home_abbr": "DET",
+   "away_pts": 98,
+   "home_pts": 113,
+   "p_home": 0.8277,
+   "correct": true,
+   "p_market": 0.7772
+  },
+  {
+   "date": "2026-11-27",
+   "away": "Miami Heat",
+   "home": "New York Knicks",
+   "away_abbr": "MIA",
+   "home_abbr": "NYK",
+   "away_pts": 108,
+   "home_pts": 105,
+   "p_home": 0.6074,
+   "correct": false,
+   "p_market": 0.5721
+  },
+  {
+   "date": "2026-11-27",
+   "away": "Memphis Grizzlies",
+   "home": "Minnesota Timberwolves",
+   "away_abbr": "MEM",
+   "home_abbr": "MIN",
+   "away_pts": 114,
+   "home_pts": 109,
+   "p_home": 0.6258,
+   "correct": false,
+   "p_market": 0.5721
+  },
+  {
+   "date": "2026-11-27",
+   "away": "Los Angeles Lakers",
+   "home": "San Antonio Spurs",
+   "away_abbr": "LAL",
+   "home_abbr": "SAS",
+   "away_pts": 96,
+   "home_pts": 99,
+   "p_home": 0.7042,
+   "correct": true,
+   "p_market": 0.6755
   },
   {
    "date": "2026-11-27",
@@ -3710,6 +3232,18 @@
    "p_home": 0.7264,
    "correct": true,
    "p_market": 0.7339
+  },
+  {
+   "date": "2026-11-27",
+   "away": "Dallas Mavericks",
+   "home": "Phoenix Suns",
+   "away_abbr": "DAL",
+   "home_abbr": "PHX",
+   "away_pts": 113,
+   "home_pts": 109,
+   "p_home": 0.5801,
+   "correct": false,
+   "p_market": 0.6097
   },
   {
    "date": "2026-11-27",
@@ -3736,112 +3270,16 @@
    "p_market": 0.758
   },
   {
-   "date": "2026-11-27",
-   "away": "Dallas Mavericks",
-   "home": "Phoenix Suns",
-   "away_abbr": "DAL",
-   "home_abbr": "PHX",
-   "away_pts": 113,
-   "home_pts": 109,
-   "p_home": 0.5801,
-   "correct": false,
-   "p_market": 0.6097
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Denver Nuggets",
-   "home": "Utah Jazz",
-   "away_abbr": "DEN",
-   "home_abbr": "UTA",
-   "away_pts": 120,
-   "home_pts": 107,
-   "p_home": 0.2728,
-   "correct": true,
-   "p_market": 0.2277
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Los Angeles Lakers",
-   "home": "San Antonio Spurs",
-   "away_abbr": "LAL",
-   "home_abbr": "SAS",
-   "away_pts": 96,
-   "home_pts": 99,
-   "p_home": 0.7042,
-   "correct": true,
-   "p_market": 0.6755
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Memphis Grizzlies",
-   "home": "Minnesota Timberwolves",
-   "away_abbr": "MEM",
-   "home_abbr": "MIN",
-   "away_pts": 114,
-   "home_pts": 109,
-   "p_home": 0.6258,
-   "correct": false,
-   "p_market": 0.5721
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Miami Heat",
-   "home": "New York Knicks",
-   "away_abbr": "MIA",
-   "home_abbr": "NYK",
-   "away_pts": 108,
-   "home_pts": 105,
-   "p_home": 0.6074,
-   "correct": false,
-   "p_market": 0.5721
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Milwaukee Bucks",
-   "home": "Detroit Pistons",
-   "away_abbr": "MIL",
-   "home_abbr": "DET",
-   "away_pts": 98,
-   "home_pts": 113,
-   "p_home": 0.8277,
-   "correct": true,
-   "p_market": 0.7772
-  },
-  {
-   "date": "2026-11-27",
-   "away": "New Orleans Pelicans",
-   "home": "Los Angeles Clippers",
-   "away_abbr": "NOP",
-   "home_abbr": "LAC",
-   "away_pts": 105,
-   "home_pts": 104,
-   "p_home": 0.6116,
-   "correct": false,
-   "p_market": 0.5325
-  },
-  {
-   "date": "2026-11-27",
-   "away": "Philadelphia 76ers",
-   "home": "Indiana Pacers",
-   "away_abbr": "PHI",
-   "home_abbr": "IND",
-   "away_pts": 111,
-   "home_pts": 87,
-   "p_home": 0.3575,
-   "correct": true,
-   "p_market": 0.378
-  },
-  {
    "date": "2026-11-25",
-   "away": "Los Angeles Clippers",
-   "home": "Memphis Grizzlies",
-   "away_abbr": "LAC",
-   "home_abbr": "MEM",
-   "away_pts": 97,
-   "home_pts": 115,
-   "p_home": 0.6864,
+   "away": "Cleveland Cavaliers",
+   "home": "New York Knicks",
+   "away_abbr": "CLE",
+   "home_abbr": "NYK",
+   "away_pts": 102,
+   "home_pts": 121,
+   "p_home": 0.6694,
    "correct": true,
-   "p_market": 0.7
+   "p_market": 0.6174
   },
   {
    "date": "2026-11-25",
@@ -3905,15 +3343,15 @@
   },
   {
    "date": "2026-11-25",
-   "away": "Cleveland Cavaliers",
-   "home": "New York Knicks",
-   "away_abbr": "CLE",
-   "home_abbr": "NYK",
-   "away_pts": 102,
-   "home_pts": 121,
-   "p_home": 0.6694,
+   "away": "Los Angeles Clippers",
+   "home": "Memphis Grizzlies",
+   "away_abbr": "LAC",
+   "home_abbr": "MEM",
+   "away_pts": 97,
+   "home_pts": 115,
+   "p_home": 0.6864,
    "correct": true,
-   "p_market": 0.6174
+   "p_market": 0.7
   },
   {
    "date": "2026-11-25",
@@ -3941,18 +3379,6 @@
   },
   {
    "date": "2026-11-24",
-   "away": "Detroit Pistons",
-   "home": "Orlando Magic",
-   "away_abbr": "DET",
-   "home_abbr": "ORL",
-   "away_pts": 104,
-   "home_pts": 86,
-   "p_home": 0.3877,
-   "correct": true,
-   "p_market": 0.5756
-  },
-  {
-   "date": "2026-11-24",
    "away": "Dallas Mavericks",
    "home": "Denver Nuggets",
    "away_abbr": "DAL",
@@ -3976,40 +3402,28 @@
    "p_market": 0.2131
   },
   {
-   "date": "2026-11-23",
-   "away": "Milwaukee Bucks",
-   "home": "Toronto Raptors",
-   "away_abbr": "MIL",
-   "home_abbr": "TOR",
-   "away_pts": 116,
-   "home_pts": 111,
-   "p_home": 0.7516,
-   "correct": false,
-   "p_market": 0.7765
-  },
-  {
-   "date": "2026-11-23",
-   "away": "Brooklyn Nets",
-   "home": "Minnesota Timberwolves",
-   "away_abbr": "BKN",
-   "home_abbr": "MIN",
-   "away_pts": 116,
-   "home_pts": 142,
-   "p_home": 0.8468,
+   "date": "2026-11-24",
+   "away": "Detroit Pistons",
+   "home": "Orlando Magic",
+   "away_abbr": "DET",
+   "home_abbr": "ORL",
+   "away_pts": 104,
+   "home_pts": 86,
+   "p_home": 0.3877,
    "correct": true,
-   "p_market": 0.8062
+   "p_market": 0.5756
   },
   {
    "date": "2026-11-23",
-   "away": "Cleveland Cavaliers",
-   "home": "Chicago Bulls",
-   "away_abbr": "CLE",
-   "home_abbr": "CHI",
-   "away_pts": 108,
-   "home_pts": 122,
-   "p_home": 0.3121,
+   "away": "Oklahoma City Thunder",
+   "home": "Indiana Pacers",
+   "away_abbr": "OKC",
+   "home_abbr": "IND",
+   "away_pts": 120,
+   "home_pts": 125,
+   "p_home": 0.3072,
    "correct": false,
-   "p_market": 0.2516
+   "p_market": 0.3695
   },
   {
    "date": "2026-11-23",
@@ -4037,6 +3451,30 @@
   },
   {
    "date": "2026-11-23",
+   "away": "Milwaukee Bucks",
+   "home": "Toronto Raptors",
+   "away_abbr": "MIL",
+   "home_abbr": "TOR",
+   "away_pts": 116,
+   "home_pts": 111,
+   "p_home": 0.7516,
+   "correct": false,
+   "p_market": 0.7765
+  },
+  {
+   "date": "2026-11-23",
+   "away": "Cleveland Cavaliers",
+   "home": "Chicago Bulls",
+   "away_abbr": "CLE",
+   "home_abbr": "CHI",
+   "away_pts": 108,
+   "home_pts": 122,
+   "p_home": 0.3121,
+   "correct": false,
+   "p_market": 0.2516
+  },
+  {
+   "date": "2026-11-23",
    "away": "Phoenix Suns",
    "home": "New Orleans Pelicans",
    "away_abbr": "PHX",
@@ -4046,18 +3484,6 @@
    "p_home": 0.4106,
    "correct": true,
    "p_market": 0.416
-  },
-  {
-   "date": "2026-11-23",
-   "away": "Oklahoma City Thunder",
-   "home": "Indiana Pacers",
-   "away_abbr": "OKC",
-   "home_abbr": "IND",
-   "away_pts": 120,
-   "home_pts": 125,
-   "p_home": 0.3072,
-   "correct": false,
-   "p_market": 0.3695
   },
   {
    "date": "2026-11-23",
@@ -4096,88 +3522,16 @@
    "p_market": 0.8475
   },
   {
-   "date": "2026-11-22",
-   "away": "Indiana Pacers",
-   "home": "New York Knicks",
-   "away_abbr": "IND",
-   "home_abbr": "NYK",
-   "away_pts": 106,
-   "home_pts": 113,
-   "p_home": 0.7694,
-   "correct": true,
-   "p_market": 0.6755
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Denver Nuggets",
-   "home": "Chicago Bulls",
-   "away_abbr": "DEN",
-   "home_abbr": "CHI",
-   "away_pts": 151,
-   "home_pts": 145,
-   "p_home": 0.2675,
-   "correct": true,
-   "p_market": 0.2244
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Detroit Pistons",
-   "home": "Atlanta Hawks",
-   "away_abbr": "DET",
-   "home_abbr": "ATL",
-   "away_pts": 97,
-   "home_pts": 107,
-   "p_home": 0.4045,
-   "correct": false,
-   "p_market": 0.4486
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Dallas Mavericks",
-   "home": "Utah Jazz",
-   "away_abbr": "DAL",
-   "home_abbr": "UTA",
+   "date": "2026-11-23",
+   "away": "Brooklyn Nets",
+   "home": "Minnesota Timberwolves",
+   "away_abbr": "BKN",
+   "home_abbr": "MIN",
    "away_pts": 116,
-   "home_pts": 114,
-   "p_home": 0.4396,
+   "home_pts": 142,
+   "p_home": 0.8468,
    "correct": true,
-   "p_market": 0.4486
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Oklahoma City Thunder",
-   "home": "Miami Heat",
-   "away_abbr": "OKC",
-   "home_abbr": "MIA",
-   "away_pts": 113,
-   "home_pts": 123,
-   "p_home": 0.5089,
-   "correct": true,
-   "p_market": 0.622
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Orlando Magic",
-   "home": "Washington Wizards",
-   "away_abbr": "ORL",
-   "home_abbr": "WAS",
-   "away_pts": 96,
-   "home_pts": 116,
-   "p_home": 0.3866,
-   "correct": false,
-   "p_market": 0.3639
-  },
-  {
-   "date": "2026-11-22",
-   "away": "Boston Celtics",
-   "home": "Golden State Warriors",
-   "away_abbr": "BOS",
-   "home_abbr": "GSW",
-   "away_pts": 87,
-   "home_pts": 88,
-   "p_home": 0.3203,
-   "correct": false,
-   "p_market": 0.2596
+   "p_market": 0.8062
   }
  ],
  "rankings": [
@@ -4185,141 +3539,141 @@
    "rank": 1,
    "name": "San Antonio Spurs",
    "abbr": "SAS",
-   "elo": 1717,
-   "record": "16-4"
+   "elo": 1724,
+   "record": "17-4"
   },
   {
    "rank": 2,
    "name": "New York Knicks",
    "abbr": "NYK",
-   "elo": 1696,
-   "record": "12-7"
+   "elo": 1660,
+   "record": "12-8"
   },
   {
    "rank": 3,
-   "name": "Detroit Pistons",
-   "abbr": "DET",
-   "elo": 1652,
-   "record": "12-6"
-  },
-  {
-   "rank": 4,
-   "name": "Boston Celtics",
-   "abbr": "BOS",
-   "elo": 1639,
-   "record": "12-7"
-  },
-  {
-   "rank": 5,
    "name": "Houston Rockets",
    "abbr": "HOU",
    "elo": 1637,
    "record": "15-5"
   },
   {
+   "rank": 4,
+   "name": "Detroit Pistons",
+   "abbr": "DET",
+   "elo": 1635,
+   "record": "12-7"
+  },
+  {
+   "rank": 5,
+   "name": "Boston Celtics",
+   "abbr": "BOS",
+   "elo": 1631,
+   "record": "12-8"
+  },
+  {
    "rank": 6,
-   "name": "Portland Trail Blazers",
-   "abbr": "POR",
-   "elo": 1611,
-   "record": "13-6"
+   "name": "Minnesota Timberwolves",
+   "abbr": "MIN",
+   "elo": 1616,
+   "record": "15-6"
   },
   {
    "rank": 7,
-   "name": "Minnesota Timberwolves",
-   "abbr": "MIN",
-   "elo": 1610,
-   "record": "14-6"
+   "name": "Los Angeles Lakers",
+   "abbr": "LAL",
+   "elo": 1615,
+   "record": "16-4"
   },
   {
    "rank": 8,
-   "name": "Los Angeles Lakers",
-   "abbr": "LAL",
-   "elo": 1605,
-   "record": "15-4"
+   "name": "Portland Trail Blazers",
+   "abbr": "POR",
+   "elo": 1612,
+   "record": "14-6"
   },
   {
    "rank": 9,
+   "name": "Atlanta Hawks",
+   "abbr": "ATL",
+   "elo": 1607,
+   "record": "13-6"
+  },
+  {
+   "rank": 10,
    "name": "Oklahoma City Thunder",
    "abbr": "OKC",
    "elo": 1598,
    "record": "10-10"
   },
   {
-   "rank": 10,
-   "name": "Atlanta Hawks",
-   "abbr": "ATL",
-   "elo": 1571,
-   "record": "12-6"
+   "rank": 11,
+   "name": "Miami Heat",
+   "abbr": "MIA",
+   "elo": 1572,
+   "record": "12-7"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "Philadelphia 76ers",
    "abbr": "PHI",
    "elo": 1568,
    "record": "16-5"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "Denver Nuggets",
    "abbr": "DEN",
-   "elo": 1563,
-   "record": "11-6"
-  },
-  {
-   "rank": 13,
-   "name": "Miami Heat",
-   "abbr": "MIA",
-   "elo": 1562,
+   "elo": 1552,
    "record": "11-7"
   },
   {
    "rank": 14,
    "name": "Cleveland Cavaliers",
    "abbr": "CLE",
-   "elo": 1550,
-   "record": "9-10"
+   "elo": 1541,
+   "record": "9-11"
   },
   {
    "rank": 15,
-   "name": "Phoenix Suns",
-   "abbr": "PHX",
+   "name": "Orlando Magic",
+   "abbr": "ORL",
    "elo": 1522,
-   "record": "9-9"
+   "record": "9-10"
   },
   {
    "rank": 16,
-   "name": "Memphis Grizzlies",
-   "abbr": "MEM",
-   "elo": 1518,
-   "record": "15-5"
+   "name": "Phoenix Suns",
+   "abbr": "PHX",
+   "elo": 1511,
+   "record": "9-10"
   },
   {
    "rank": 17,
-   "name": "Orlando Magic",
-   "abbr": "ORL",
-   "elo": 1505,
-   "record": "8-10"
+   "name": "Memphis Grizzlies",
+   "abbr": "MEM",
+   "elo": 1508,
+   "record": "15-6"
   },
   {
    "rank": 18,
+   "name": "Toronto Raptors",
+   "abbr": "TOR",
+   "elo": 1500,
+   "record": "8-11"
+  },
+  {
+   "rank": 19,
    "name": "Dallas Mavericks",
    "abbr": "DAL",
    "elo": 1495,
    "record": "12-7"
   },
   {
-   "rank": 19,
-   "name": "Toronto Raptors",
-   "abbr": "TOR",
-   "elo": 1489,
-   "record": "7-11"
-  },
-  {
    "rank": 20,
    "name": "Golden State Warriors",
    "abbr": "GSW",
-   "elo": 1474,
-   "record": "10-9"
+   "elo": 1477,
+   "record": "11-9"
   },
   {
    "rank": 21,
@@ -4339,8 +3693,8 @@
    "rank": 23,
    "name": "Los Angeles Clippers",
    "abbr": "LAC",
-   "elo": 1412,
-   "record": "4-14"
+   "elo": 1409,
+   "record": "4-15"
   },
   {
    "rank": 24,
@@ -4353,15 +3707,15 @@
    "rank": 25,
    "name": "New Orleans Pelicans",
    "abbr": "NOP",
-   "elo": 1351,
-   "record": "6-14"
+   "elo": 1350,
+   "record": "6-15"
   },
   {
    "rank": 26,
    "name": "Utah Jazz",
    "abbr": "UTA",
-   "elo": 1328,
-   "record": "3-17"
+   "elo": 1339,
+   "record": "4-17"
   },
   {
    "rank": 27,
@@ -4388,8 +3742,8 @@
    "rank": 30,
    "name": "Sacramento Kings",
    "abbr": "SAC",
-   "elo": 1302,
-   "record": "2-16"
+   "elo": 1296,
+   "record": "2-17"
   }
  ]
 }
