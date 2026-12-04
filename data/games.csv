@@ -15800,9 +15800,9 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-02,8:00p,Brooklyn Nets,119.0,Oklahoma City Thunder,111.0,,,False
 2027,2026-12-02,8:00p,Toronto Raptors,109.0,San Antonio Spurs,120.0,,,False
 2027,2026-12-02,9:00p,Sacramento Kings,101.0,Phoenix Suns,116.0,,,False
-2027,2026-12-03,10:00p,Utah Jazz,,Portland Trail Blazers,,,,False
-2027,2026-12-03,7:30p,Washington Wizards,,Miami Heat,,,,False
-2027,2026-12-03,8:00p,Cleveland Cavaliers,,Chicago Bulls,,,,False
+2027,2026-12-03,10:00p,Utah Jazz,109.0,Portland Trail Blazers,118.0,,,False
+2027,2026-12-03,7:30p,Washington Wizards,121.0,Miami Heat,125.0,,,False
+2027,2026-12-03,8:00p,Cleveland Cavaliers,116.0,Chicago Bulls,104.0,,,False
 2027,2026-12-04,7:00p,Philadelphia 76ers,,Atlanta Hawks,,,NBA Cup,False
 2027,2026-12-04,9:30p,San Antonio Spurs,,Dallas Mavericks,,,NBA Cup,False
 2027,2026-12-05,10:00p,Memphis Grizzlies,,Portland Trail Blazers,,,NBA Cup,False
