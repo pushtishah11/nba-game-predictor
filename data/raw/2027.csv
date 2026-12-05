@@ -324,8 +324,8 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-03,7:30p,Washington Wizards,121.0,Miami Heat,125.0,,,False
 2027,2026-12-03,8:00p,Cleveland Cavaliers,116.0,Chicago Bulls,104.0,,,False
 2027,2026-12-03,10:00p,Utah Jazz,109.0,Portland Trail Blazers,118.0,,,False
-2027,2026-12-04,7:00p,Philadelphia 76ers,,Atlanta Hawks,,,NBA Cup,False
-2027,2026-12-04,9:30p,San Antonio Spurs,,Dallas Mavericks,,,NBA Cup,False
+2027,2026-12-04,7:00p,Philadelphia 76ers,98.0,Atlanta Hawks,107.0,,NBA Cup,False
+2027,2026-12-04,9:30p,San Antonio Spurs,129.0,Dallas Mavericks,122.0,,NBA Cup,False
 2027,2026-12-05,7:30p,Boston Celtics,,Detroit Pistons,,,NBA Cup,False
 2027,2026-12-05,10:00p,Memphis Grizzlies,,Portland Trail Blazers,,,NBA Cup,False
 2027,2026-12-06,3:30p,Phoenix Suns,,Houston Rockets,,,,False
