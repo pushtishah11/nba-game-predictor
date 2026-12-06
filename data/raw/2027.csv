@@ -326,8 +326,8 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-03,10:00p,Utah Jazz,109.0,Portland Trail Blazers,118.0,,,False
 2027,2026-12-04,7:00p,Philadelphia 76ers,98.0,Atlanta Hawks,107.0,,NBA Cup,False
 2027,2026-12-04,9:30p,San Antonio Spurs,129.0,Dallas Mavericks,122.0,,NBA Cup,False
-2027,2026-12-05,7:30p,Boston Celtics,,Detroit Pistons,,,NBA Cup,False
-2027,2026-12-05,10:00p,Memphis Grizzlies,,Portland Trail Blazers,,,NBA Cup,False
+2027,2026-12-05,7:30p,Boston Celtics,117.0,Detroit Pistons,103.0,,NBA Cup,False
+2027,2026-12-05,10:00p,Memphis Grizzlies,102.0,Portland Trail Blazers,88.0,,NBA Cup,False
 2027,2026-12-06,3:30p,Phoenix Suns,,Houston Rockets,,,,False
 2027,2026-12-06,5:00p,Milwaukee Bucks,,Utah Jazz,,,,False
 2027,2026-12-06,6:00p,Orlando Magic,,Cleveland Cavaliers,,,,False
@@ -339,11 +339,15 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-07,7:30p,Charlotte Hornets,,Toronto Raptors,,,,False
 2027,2026-12-07,8:00p,Brooklyn Nets,,Chicago Bulls,,,,False
 2027,2026-12-07,8:00p,Golden State Warriors,,New Orleans Pelicans,,,,False
+2027,2026-12-08,7:00p,Boston Celtics,,Atlanta Hawks,,,NBA Cup,False
+2027,2026-12-08,9:30p,San Antonio Spurs,,Memphis Grizzlies,,,NBA Cup,False
 2027,2026-12-10,7:00p,New York Knicks,,Charlotte Hornets,,,,False
 2027,2026-12-10,7:00p,Chicago Bulls,,Orlando Magic,,,,False
+2027,2026-12-10,7:00p,Detroit Pistons,,Philadelphia 76ers,,,,False
 2027,2026-12-10,7:00p,Indiana Pacers,,Washington Wizards,,,,False
 2027,2026-12-10,7:30p,New Orleans Pelicans,,Brooklyn Nets,,,,False
 2027,2026-12-10,7:30p,Cleveland Cavaliers,,Miami Heat,,,,False
+2027,2026-12-10,8:00p,Portland Trail Blazers,,Dallas Mavericks,,,,False
 2027,2026-12-10,8:00p,Toronto Raptors,,Milwaukee Bucks,,,,False
 2027,2026-12-10,9:00p,Oklahoma City Thunder,,Phoenix Suns,,,,False
 2027,2026-12-10,10:00p,Denver Nuggets,,Golden State Warriors,,,,False
