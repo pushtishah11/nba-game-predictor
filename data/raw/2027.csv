@@ -328,13 +328,13 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-04,9:30p,San Antonio Spurs,129.0,Dallas Mavericks,122.0,,NBA Cup,False
 2027,2026-12-05,7:30p,Boston Celtics,117.0,Detroit Pistons,103.0,,NBA Cup,False
 2027,2026-12-05,10:00p,Memphis Grizzlies,102.0,Portland Trail Blazers,88.0,,NBA Cup,False
-2027,2026-12-06,3:30p,Phoenix Suns,,Houston Rockets,,,,False
-2027,2026-12-06,5:00p,Milwaukee Bucks,,Utah Jazz,,,,False
-2027,2026-12-06,6:00p,Orlando Magic,,Cleveland Cavaliers,,,,False
-2027,2026-12-06,6:00p,Washington Wizards,,New York Knicks,,,,False
-2027,2026-12-06,7:00p,Los Angeles Clippers,,Minnesota Timberwolves,,,,False
-2027,2026-12-06,7:00p,Los Angeles Lakers,,Oklahoma City Thunder,,,,False
-2027,2026-12-06,9:00p,Sacramento Kings,,Denver Nuggets,,,,False
+2027,2026-12-06,3:30p,Phoenix Suns,110.0,Houston Rockets,121.0,,,False
+2027,2026-12-06,5:00p,Milwaukee Bucks,109.0,Utah Jazz,136.0,,,False
+2027,2026-12-06,6:00p,Orlando Magic,118.0,Cleveland Cavaliers,105.0,,,False
+2027,2026-12-06,6:00p,Washington Wizards,115.0,New York Knicks,112.0,,,False
+2027,2026-12-06,7:00p,Los Angeles Clippers,104.0,Minnesota Timberwolves,105.0,,,False
+2027,2026-12-06,7:00p,Los Angeles Lakers,117.0,Oklahoma City Thunder,113.0,,,False
+2027,2026-12-06,9:00p,Sacramento Kings,102.0,Denver Nuggets,115.0,,,False
 2027,2026-12-07,7:00p,Miami Heat,,Indiana Pacers,,,,False
 2027,2026-12-07,7:30p,Charlotte Hornets,,Toronto Raptors,,,,False
 2027,2026-12-07,8:00p,Brooklyn Nets,,Chicago Bulls,,,,False
