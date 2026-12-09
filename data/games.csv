@@ -15814,10 +15814,10 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-06,7:00p,Los Angeles Clippers,104.0,Minnesota Timberwolves,105.0,,,False
 2027,2026-12-06,7:00p,Los Angeles Lakers,117.0,Oklahoma City Thunder,113.0,,,False
 2027,2026-12-06,9:00p,Sacramento Kings,102.0,Denver Nuggets,115.0,,,False
-2027,2026-12-07,7:00p,Miami Heat,,Indiana Pacers,,,,False
-2027,2026-12-07,7:30p,Charlotte Hornets,,Toronto Raptors,,,,False
-2027,2026-12-07,8:00p,Brooklyn Nets,,Chicago Bulls,,,,False
-2027,2026-12-07,8:00p,Golden State Warriors,,New Orleans Pelicans,,,,False
+2027,2026-12-07,7:00p,Miami Heat,110.0,Indiana Pacers,138.0,,,False
+2027,2026-12-07,7:30p,Charlotte Hornets,111.0,Toronto Raptors,117.0,,,False
+2027,2026-12-07,8:00p,Brooklyn Nets,118.0,Chicago Bulls,91.0,,,False
+2027,2026-12-07,8:00p,Golden State Warriors,120.0,New Orleans Pelicans,119.0,,,False
 2027,2026-12-08,7:00p,Boston Celtics,,Atlanta Hawks,,,NBA Cup,False
 2027,2026-12-08,9:30p,San Antonio Spurs,,Memphis Grizzlies,,,NBA Cup,False
 2027,2026-12-10,10:00p,Denver Nuggets,,Golden State Warriors,,,,False
