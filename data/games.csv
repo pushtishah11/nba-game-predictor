@@ -15818,8 +15818,8 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-07,7:30p,Charlotte Hornets,111.0,Toronto Raptors,117.0,,,False
 2027,2026-12-07,8:00p,Brooklyn Nets,118.0,Chicago Bulls,91.0,,,False
 2027,2026-12-07,8:00p,Golden State Warriors,120.0,New Orleans Pelicans,119.0,,,False
-2027,2026-12-08,7:00p,Boston Celtics,,Atlanta Hawks,,,NBA Cup,False
-2027,2026-12-08,9:30p,San Antonio Spurs,,Memphis Grizzlies,,,NBA Cup,False
+2027,2026-12-08,7:00p,Boston Celtics,111.0,Atlanta Hawks,97.0,,NBA Cup,False
+2027,2026-12-08,9:30p,San Antonio Spurs,109.0,Memphis Grizzlies,91.0,,NBA Cup,False
 2027,2026-12-10,10:00p,Denver Nuggets,,Golden State Warriors,,,,False
 2027,2026-12-10,10:00p,Utah Jazz,,Los Angeles Lakers,,,,False
 2027,2026-12-10,10:00p,Minnesota Timberwolves,,Sacramento Kings,,,,False
