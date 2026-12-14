@@ -15833,14 +15833,14 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-10,8:00p,Portland Trail Blazers,95.0,Dallas Mavericks,129.0,,,False
 2027,2026-12-10,8:00p,Toronto Raptors,130.0,Milwaukee Bucks,119.0,,,False
 2027,2026-12-10,9:00p,Oklahoma City Thunder,123.0,Phoenix Suns,104.0,,,False
-2027,2026-12-12,10:00p,Atlanta Hawks,,Portland Trail Blazers,,,,False
-2027,2026-12-12,5:00p,Milwaukee Bucks,,Memphis Grizzlies,,,,False
-2027,2026-12-12,7:00p,Charlotte Hornets,,Washington Wizards,,,,False
-2027,2026-12-12,7:30p,Orlando Magic,,Philadelphia 76ers,,,,False
-2027,2026-12-12,8:00p,Golden State Warriors,,Cleveland Cavaliers,,,,False
-2027,2026-12-12,8:30p,New York Knicks,,Miami Heat,,,,False
-2027,2026-12-12,9:00p,Minnesota Timberwolves,,Phoenix Suns,,,,False
-2027,2026-12-12,9:30p,Denver Nuggets,,Utah Jazz,,,,False
+2027,2026-12-12,10:00p,Atlanta Hawks,121.0,Portland Trail Blazers,114.0,,,False
+2027,2026-12-12,5:00p,Milwaukee Bucks,103.0,Memphis Grizzlies,136.0,,,False
+2027,2026-12-12,7:00p,Charlotte Hornets,96.0,Washington Wizards,90.0,,,False
+2027,2026-12-12,7:30p,Orlando Magic,118.0,Philadelphia 76ers,100.0,,,False
+2027,2026-12-12,8:00p,Golden State Warriors,116.0,Cleveland Cavaliers,106.0,,,False
+2027,2026-12-12,8:30p,New York Knicks,98.0,Miami Heat,104.0,,,False
+2027,2026-12-12,9:00p,Minnesota Timberwolves,131.0,Phoenix Suns,119.0,,,False
+2027,2026-12-12,9:30p,Denver Nuggets,137.0,Utah Jazz,123.0,,,False
 2027,2026-12-13,3:00p,Boston Celtics,,Brooklyn Nets,,,,False
 2027,2026-12-13,3:30p,Toronto Raptors,,Oklahoma City Thunder,,,,False
 2027,2026-12-13,5:00p,Detroit Pistons,,Indiana Pacers,,,,False
