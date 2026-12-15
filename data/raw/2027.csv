@@ -362,23 +362,23 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-12,9:00p,Minnesota Timberwolves,131.0,Phoenix Suns,119.0,,,False
 2027,2026-12-12,9:30p,Denver Nuggets,137.0,Utah Jazz,123.0,,,False
 2027,2026-12-12,10:00p,Atlanta Hawks,121.0,Portland Trail Blazers,114.0,,,False
-2027,2026-12-13,3:00p,Boston Celtics,,Brooklyn Nets,,,,False
-2027,2026-12-13,3:30p,Toronto Raptors,,Oklahoma City Thunder,,,,False
-2027,2026-12-13,5:00p,Detroit Pistons,,Indiana Pacers,,,,False
-2027,2026-12-13,6:00p,Houston Rockets,,Chicago Bulls,,,,False
-2027,2026-12-13,7:00p,Los Angeles Clippers,,San Antonio Spurs,,,,False
-2027,2026-12-13,9:00p,New Orleans Pelicans,,Sacramento Kings,,,,False
-2027,2026-12-14,7:00p,Toronto Raptors,,Charlotte Hornets,,,,False
-2027,2026-12-14,7:00p,Brooklyn Nets,,Detroit Pistons,,,,False
-2027,2026-12-14,7:00p,Philadelphia 76ers,,Orlando Magic,,,,False
-2027,2026-12-14,7:30p,Washington Wizards,,Boston Celtics,,,,False
-2027,2026-12-14,8:00p,Miami Heat,,Chicago Bulls,,,,False
-2027,2026-12-14,8:00p,Milwaukee Bucks,,Dallas Mavericks,,,,False
-2027,2026-12-14,8:00p,Golden State Warriors,,Memphis Grizzlies,,,,False
-2027,2026-12-14,8:30p,New York Knicks,,Houston Rockets,,,,False
-2027,2026-12-14,9:00p,Atlanta Hawks,,Phoenix Suns,,,,False
-2027,2026-12-14,9:00p,Minnesota Timberwolves,,Utah Jazz,,,,False
-2027,2026-12-14,10:00p,New Orleans Pelicans,,Los Angeles Lakers,,,,False
+2027,2026-12-13,3:00p,Boston Celtics,115.0,Brooklyn Nets,105.0,,,False
+2027,2026-12-13,3:30p,Toronto Raptors,110.0,Oklahoma City Thunder,116.0,,,False
+2027,2026-12-13,5:00p,Detroit Pistons,108.0,Indiana Pacers,122.0,,,False
+2027,2026-12-13,6:00p,Houston Rockets,107.0,Chicago Bulls,115.0,,,False
+2027,2026-12-13,7:00p,Los Angeles Clippers,106.0,San Antonio Spurs,111.0,OT,,False
+2027,2026-12-13,9:00p,New Orleans Pelicans,122.0,Sacramento Kings,110.0,,,False
+2027,2026-12-14,7:00p,Toronto Raptors,99.0,Charlotte Hornets,110.0,,,False
+2027,2026-12-14,7:00p,Brooklyn Nets,108.0,Detroit Pistons,106.0,,,False
+2027,2026-12-14,7:00p,Philadelphia 76ers,101.0,Orlando Magic,133.0,,,False
+2027,2026-12-14,7:30p,Washington Wizards,103.0,Boston Celtics,134.0,,,False
+2027,2026-12-14,8:00p,Miami Heat,125.0,Chicago Bulls,120.0,,,False
+2027,2026-12-14,8:00p,Milwaukee Bucks,104.0,Dallas Mavericks,119.0,,,False
+2027,2026-12-14,8:00p,Golden State Warriors,129.0,Memphis Grizzlies,135.0,,,False
+2027,2026-12-14,8:30p,New York Knicks,113.0,Houston Rockets,107.0,,,False
+2027,2026-12-14,9:00p,Atlanta Hawks,106.0,Phoenix Suns,124.0,,,False
+2027,2026-12-14,9:00p,Minnesota Timberwolves,119.0,Utah Jazz,115.0,,,False
+2027,2026-12-14,10:00p,New Orleans Pelicans,103.0,Los Angeles Lakers,111.0,,,False
 2027,2026-12-15,8:00p,San Antonio Spurs,,Cleveland Cavaliers,,,,False
 2027,2026-12-15,11:00p,Denver Nuggets,,Portland Trail Blazers,,,,False
 2027,2026-12-16,7:00p,Washington Wizards,,Boston Celtics,,,,False
