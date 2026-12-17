@@ -2,7 +2,9 @@ name: Daily predictions
 
 on:
   schedule:
-    - cron: "0 14 * * *"   # 14:00 UTC = 9-10am ET, before the earliest tip-offs
+    # Several runs a day. GitHub often starts scheduled jobs hours late, so one
+    # daily run can miss game-day injury news. Off the hour, when it's less busy.
+    - cron: "17 8,13,16,19,21,23 * * *"   # UTC; the last four are 11am to 6pm ET in winter
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:
@@ -35,6 +37,9 @@ jobs:
       - name: Download betting lines for finished games
         run: python src/odds.py
 
+      - name: Retrain the model if it's over a week old
+        run: python src/retrain.py --max-age 7
+
       - name: Predict upcoming games
         run: python src/export.py
 
@@ -42,10 +47,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/data.json
+          git add data/ docs/data.json models/model.json
           if git diff --cached --quiet; then
             echo "No changes"
           else
             git commit -m "Update predictions for $(date -u +%Y-%m-%d)"
+            git pull --rebase   # in case something else was pushed during the run
             git push
           fi
