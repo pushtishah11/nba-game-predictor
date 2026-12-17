@@ -245,7 +245,7 @@ function marketNote(g) {
   const gap = Math.abs(m.p_home - g.p_home) * 100;
   const verdict = agree ? (gap < 5 ? "The model and the market see it about the same."
       : `Same winner, but the model is ${(g.p_home >= 0.5) === (g.p_home > m.p_home) ? "more" : "less"} confident by ${gap.toFixed(0)} points.`)
-    : "The model and the market disagree. Historically the market wins those about 57% of the time.";
+    : "The model and the market disagree. Historically the market wins those about 56% of the time.";
   return `<p class="note"><b>Betting market:</b> ${esc(marketPick(m.p_home, g.home.abbr, g.away.abbr))}${esc(fav)}. ${esc(verdict)}</p>`;
 }
 

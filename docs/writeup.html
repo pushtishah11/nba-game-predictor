@@ -46,16 +46,17 @@
 <div class="wrap">
   <a class="back" href="./">← Back to today's picks</a>
   <h1>What predicts an NBA game?</h1>
-  <p class="dek">I built a model that picks NBA winners and tested it on about 11,750 games it had never seen.
+  <p class="dek">I built a model that picks NBA winners and tested it on about 11,900 games it had never seen.
     Here's what mattered, what didn't, and where it still falls short.</p>
 
   <div class="tldr"><b>Short version</b>
     <ul>
-      <li>One rating per team (Elo) gets you most of the way: <b>64.6%</b> correct.</li>
-      <li>Adding who is actually playing was the biggest single upgrade: <b>65.3% → 66.3%</b>.</li>
+      <li>One rating per team (Elo) gets you most of the way: <b>64.5%</b> correct.</li>
+      <li>Adding who is actually playing was the biggest single upgrade: <b>65.2% → 66.5%</b>.</li>
       <li>Home court is worth less than it used to be: home teams won 58% of games before 2020 and 55% since.</li>
       <li>Back-to-backs are real: playing the second night costs a team about 5-6 points of win %.</li>
-      <li>Vegas still wins: the betting market picked <b>67.8%</b>, and betting on my model would have lost money.</li>
+      <li>Vegas still wins: the betting market picked <b>67.7%</b>, and betting on my model would have lost money.</li>
+      <li>Predicting the margin works too, but Vegas's point spread is still closer.</li>
     </ul>
   </div>
 
@@ -73,30 +74,30 @@
   <table>
     <thead><tr><th>Model</th><th class="num">Accuracy</th><th class="num">Log loss</th></tr></thead>
     <tbody>
-      <tr><td>Always pick the home team</td><td class="num">56.0%</td><td class="num">0.686</td></tr>
-      <tr><td>Elo rating only</td><td class="num">64.6%</td><td class="num">0.634</td></tr>
-      <tr><td>Logistic regression, team stats only</td><td class="num">65.3%</td><td class="num">0.622</td></tr>
-      <tr><td>Gradient boosting, with lineups</td><td class="num">65.6%</td><td class="num">0.618</td></tr>
-      <tr class="hl"><td>Logistic regression, with lineups</td><td class="num">66.3%</td><td class="num">0.613</td></tr>
-      <tr><td>Betting market (for comparison)</td><td class="num">67.8%</td><td class="num">0.598</td></tr>
+      <tr><td>Always pick the home team</td><td class="num">56.0%</td><td class="num">0.687</td></tr>
+      <tr><td>Elo rating only</td><td class="num">64.5%</td><td class="num">0.635</td></tr>
+      <tr><td>Logistic regression, team stats only</td><td class="num">65.2%</td><td class="num">0.623</td></tr>
+      <tr><td>Gradient boosting, with lineups</td><td class="num">66.2%</td><td class="num">0.617</td></tr>
+      <tr class="hl"><td>Logistic regression, with lineups</td><td class="num">66.5%</td><td class="num">0.611</td></tr>
+      <tr><td>Betting market (for comparison)</td><td class="num">67.7%</td><td class="num">0.599</td></tr>
     </tbody>
   </table>
   </div>
-  <p style="font-size:14px;color:var(--muted)">Walk-forward results, 2017-18 through November 2026 (11,753 games).
+  <p style="font-size:14px;color:var(--muted)">Walk-forward results, 2017-18 through mid-December 2026 (11,926 games).
     Log loss scores the probabilities, not just the picks; lower is better. The betting market row covers
-    the 11,741 of those games with a betting line.</p>
+    the 11,916 of those games with a betting line.</p>
 
   <h2>1. Elo does most of the work</h2>
   <p>Elo, the rating system from chess, gives every team one number. Beat a good team and your number goes up a lot;
     lose to a bad one and it drops. With a home-court bonus, a boost for blowout wins, and some regression toward
-    average each summer, that one number picks <b>64.6%</b> of games correctly.</p>
+    average each summer, that one number picks <b>64.5%</b> of games correctly.</p>
   <p>Everything else I added (season record, last-10 form, rest) only bought another 0.7 points. That says
     something about basketball: a team's level is fairly stable, and most of what's left is noise. Even the best
     public models top out at roughly 68-70%.</p>
 
   <h2>2. Injuries were the biggest missing piece</h2>
   <p>A model that only sees scores has no idea when a star sits out. So I rated every player by his average
-    <a href="https://www.basketball-reference.com/about/glossary.html#gmsc">Game Score</a> over his last 20 games
+    <a href="https://www.basketball-reference.com/about/glossary.html#gmsc">Game Score</a> over his last 60 games
     and added up each team's best eight available players. The key feature compares <b>tonight's lineup with the
     team's usual lineup</b> over its last 10 games. Losing your best player is a big negative, getting him back
     is a big positive, and a player out for a month stops counting as news.</p>
@@ -108,13 +109,19 @@
   </figure>
 
   <p>The chart shows why this matters. When the home team is missing a lot more talent than usual, it wins only
-    48% of the time, yet the model without lineups still expects about 58%. When the visitors are the depleted
-    ones, home teams win 63%. Adding lineups raised accuracy from <b>65.3% to 66.3%</b> and improved log loss
-    nearly as much as all the other team stats on top of Elo combined.</p>
+    49% of the time, yet the model without lineups still expects about 60%. When the visitors are the depleted
+    ones, home teams win 64%. Adding lineups raised accuracy from <b>65.2% to 66.5%</b> and improved log loss
+    slightly more than all the other team stats on top of Elo combined.</p>
+  <p><b>How long a memory should a player rating have?</b> I first used each player's last 20 games. Trying
+    windows from 20 to 160 games on the early seasons only (2017-18 to 2021-22), anything from 60 to 120
+    games did better, and the later seasons agreed. A season-long view of a player beats his recent hot or cold
+    streak, much like recent team form added little on top of Elo. I also tried adding plus-minus (the score
+    while a player is on the floor). It made every version worse. Plus-minus mostly measures who a player
+    shares the floor with, and over a few dozen games that noise swamps the signal.</p>
 
   <figure>
     <img src="img/accuracy.png" alt="Line chart of accuracy by season for four models; the lineup model is on top in most seasons.">
-    <figcaption>The gain is biggest from 2020-21 to 2024-25 (+1.4 to +2.0 points per season), the peak of "load management".</figcaption>
+    <figcaption>The gain is biggest from 2020-21 to 2024-25 (+1.0 to +2.1 points per season), the peak of "load management".</figcaption>
   </figure>
 
   <p><b>One honest caveat.</b> For past games I know who actually played, but the live site only knows the injury
@@ -126,7 +133,7 @@
     <img src="img/home_court.png" alt="Bar chart of home win percentage by season, about 58-59% before 2019-20 and about 55% since.">
     <figcaption>Regular-season games at the home team's arena (neutral-site games excluded).</figcaption>
   </figure>
-  <p>Home teams won <b>58.4%</b> of games in the five seasons before 2019-20 and <b>55.1%</b> since 2020-21. The 2020
+  <p>Home teams won <b>58.4%</b> of games in the five seasons before 2019-20 and <b>55.0%</b> since 2020-21. The 2020
     bubble, with no crowds and no travel, made home court basically disappear. It never fully came back.
     Possible reasons include less travel fatigue, better sleep and recovery science, and the three-point era
     making games more random. My data can't tell those apart, but the drop is clear. It also means a model
@@ -147,30 +154,38 @@
     every sportsbook's final pre-game moneyline from ESPN for each game, removed the bookmaker's cut, and took
     the median. That gives the market's probability that the home team wins.</p>
   <figure>
-    <img src="img/market.png" alt="Line chart of accuracy by season: the betting market is above my model in 9 of 10 seasons.">
+    <img src="img/market.png" alt="Line chart of accuracy by season: the betting market is above my model in 8 of 10 seasons.">
     <figcaption>Same games, same seasons. My model's numbers are walk-forward, so it never saw the season it's predicting.</figcaption>
   </figure>
-  <p>The market picked <b>67.8%</b> of winners against my <b>66.3%</b>, and its probabilities are better too (log loss
-    0.598 vs 0.613). My model and the market pick different winners in about 1 game in 9, and in those games
-    the market is right <b>57%</b> of the time. I also tried blending the two, training on earlier seasons
-    to find the best mix. It put essentially no weight on my model, which means the market already knows
+  <p>The market picked <b>67.7%</b> of winners against my <b>66.5%</b>, and its probabilities are better too (log loss
+    0.599 vs 0.611). My model and the market pick different winners in about 1 game in 10, and in those games
+    the market is right <b>56%</b> of the time. I also tried blending the two, training on earlier seasons
+    to find the best mix. It gave my model no positive weight, which means the market already knows
     everything my model knows.</p>
-  <p>The silver lining is that adding lineups closed about <b>40% of the gap</b> between my original model and the
-    market (log loss 0.622 → 0.613, vs the market's 0.598). The market's remaining edge probably comes from what
+  <p>The silver lining is that better lineups closed about <b>half the gap</b> between my original model and the
+    market (log loss 0.623 → 0.611, vs the market's 0.599). The market's remaining edge probably comes from what
     a box-score model can't see: exact minutes restrictions, matchups, and news that breaks an hour before tip-off.</p>
   <p><b>A bug worth admitting.</b> My first betting simulation said the model made a 5% profit. A model that adds nothing
     to the market can't beat it, so I went looking. The culprit was how I averaged odds across sportsbooks. I
     took the median of American odds directly, but that scale jumps from +100 to −100, so a game listed at
     −116 by some books and +100 by others "averaged" to −1, which pays out 101 to 1. After fixing it (averaging
-    in probability space), betting on my model's edges <b>loses about 6.5%</b>. It also loses more the bigger the
-    supposed edge, the classic sign that when you disagree strongly with the market, you're usually the one
-    who's wrong.</p>
+    in probability space), betting on my model's edges <b>loses 3-6%</b> at every threshold I tried, and the
+    biggest supposed edges lose the most. That's the classic sign that when you disagree strongly with the
+    market, you're usually the one who's wrong.</p>
+
+  <h2>6. Point spreads</h2>
+  <p>The site also predicts the winning margin. I tried a separate regression for it, but simply scaling the win
+    model's log-odds (about 7 points per unit) scored the same, 10.6 points of average error either way. The scaled
+    version can never say "Lakers 55%, but Celtics by 2", so I kept it. Vegas's spread misses by 10.3 points on
+    average. Betting the model's margin against the spread would have won <b>48.9%</b> of bets, short of the
+    52.4% needed to break even at standard odds.</p>
 
   <h2>What didn't help</h2>
   <ul>
-    <li><b>A fancier model.</b> Gradient boosting (65.6%) did slightly worse than plain logistic regression (66.3%).
+    <li><b>A fancier model.</b> Gradient boosting (66.2%) did slightly worse than plain logistic regression (66.5%).
       With about 16 features that are mostly linear, there isn't much non-linear signal to find, and the simpler
       model can explain every pick exactly.</li>
+    <li><b>Plus-minus</b>, as described above. Neither on its own nor mixed with Game Score.</li>
     <li><b>Reading too much into single features.</b> Elo, win %, and point margin all measure the same thing, so
       the model splits credit between them in odd ways. Last-10 record even gets a negative weight once
       everything else is included. The site's explanations group related features together for that reason.</li>
@@ -179,18 +194,22 @@
   <h2>Where it falls short</h2>
   <ul>
     <li><b>It doesn't beat the market</b>, as shown above. It's a tool for understanding games, not for betting.</li>
-    <li><b>Game Score is a crude player rating.</b> It rewards scoring and ignores most defense. A plus-minus based
-      rating would probably value role players better.</li>
-    <li><b>Small live sample.</b> The site has been logging picks before tip-off since mid-November 2026. A few dozen
-      games say very little; it needs a full season.</li>
+    <li><b>Game Score is a crude player rating.</b> It rewards scoring and ignores most defense. Raw plus-minus
+      didn't fix that. A lineup-adjusted rating (RAPM) would need play-by-play data.</li>
+    <li><b>The live record so far.</b> From mid-November to mid-December the live picks went 109-79 (58.0%) and
+      Vegas went 112-76 (59.6%) on the same games. Both are well below their backtests, and home teams won only
+      49% of those games, so it was an upset-heavy month. The model was also overconfident: its picks averaged
+      about 68% but won 58%. One month is too little to retune on, so the site now charts this as it goes.</li>
+    <li><b>Timing.</b> GitHub often started the daily job hours late, so about a third of the first month's picks
+      were made the night before and missed game-day injury news. It now runs six times a day.</li>
   </ul>
 
   <h2>Try it</h2>
-  <p>The <a href="./">live site</a> posts a pick for every game each morning, with a breakdown of why, including
-    who's injured and what Vegas thinks. Its live record is tracked against the market's on the same games. All the code is on <a href="https://github.com/pushtishah11/nba-game-predictor">GitHub</a>, and
+  <p>The <a href="./">live site</a> updates its picks several times a day, with a breakdown of why, including
+    who's injured, the predicted margin, and what Vegas thinks. Its live record is charted against the market's on the same games. All the code is on <a href="https://github.com/pushtishah11/nba-game-predictor">GitHub</a>, and
     one command rebuilds every number in this post.</p>
 
-  <footer>By Pushti Shah · November 2026 · Data: Basketball-Reference and ESPN.
+  <footer>By Pushti Shah · December 2026 · Data: Basketball-Reference and ESPN.
     Not affiliated with the NBA. Not betting advice.</footer>
 </div>
 </body>
