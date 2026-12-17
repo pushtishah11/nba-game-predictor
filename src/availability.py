@@ -4,7 +4,7 @@ The game-level features only know a team's results, so they can't tell
 when a star is hurt. This module rates every player from his recent box
 scores and measures each team's available talent for a game.
 
-  player value   average Game Score over his last 20 games, shrunk toward 0
+  player value   average Game Score over his last 60 games, shrunk toward 0
                  when he has only played a few (computed before the game)
   lineup         sum of the 8 best available players' values
   lineup change  tonight's lineup minus the team's average over its last
@@ -27,8 +27,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 BOX_DIR = ROOT / "data" / "raw" / "box"
 
-PLAYER_WINDOW = 20   # games used to rate a player
-SHRINK = 2           # pseudo-games at value 0, so a 1-game sample counts for little
+# A long window works best: tried 20 to 160 games, picked on 2017-18 to 2021-22
+# only. Plus-minus, alone or added to Game Score, did worse.
+PLAYER_WINDOW = 60   # games used to rate a player (across seasons)
+SHRINK = 5           # pseudo-games at value 0, so a few-game sample counts for little
 TOP_N = 8            # rotation size
 TEAM_WINDOW = 10     # games used for a team's "usual" lineup
 
