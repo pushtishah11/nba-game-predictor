@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:06:17Z",
+ "generated_at": "2026-12-17T20:35:39Z",
  "model_trained_through": "2026-12-15",
  "backtest": {
   "games": 11926,
@@ -230,10 +230,10 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4952,
-   "margin": -0.1,
+   "p_home": 0.437,
+   "margin": -1.8,
    "market": {
-    "p_home": 0.4593,
+    "p_home": 0.4505,
     "spread": 2.5
    },
    "home": {
@@ -247,8 +247,16 @@
     "rest": 0,
     "elo": 1463,
     "b2b": true,
-    "lineup_change": 6.1,
-    "missing": []
+    "lineup_change": -3.6,
+    "missing": [
+     {
+      "new": true,
+      "player": "Tyrese Haliburton",
+      "status": "Out",
+      "injury": "Leg",
+      "value": 17.6
+     }
+    ]
    },
    "away": {
     "name": "Portland Trail Blazers",
@@ -290,29 +298,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0125
+      "delta": -0.0459
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0143
+      "delta": -0.0144
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0163
+      "delta": 0.0164
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.046
+      "delta": -0.0458
      }
     ],
-    "final": 0.4952,
+    "final": 0.437,
     "summary": [
+     "The Pacers are without Tyrese Haliburton.",
      "The Pacers are on the second night of a back-to-back.",
      "The Trail Blazers are rated stronger than the Pacers (Elo 1527 vs 1463).",
-     "The Pacers have been better lately: Pacers 6\u20114, Trail Blazers 5\u20115 in their last 10.",
      "Home court is worth about 7 points of win probability to the Pacers on its own."
     ]
    }
@@ -323,11 +331,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7233,
-   "margin": 7.0,
+   "p_home": 0.7716,
+   "margin": 8.9,
    "market": {
-    "p_home": 0.7199,
-    "spread": -7.5
+    "p_home": 0.7333,
+    "spread": -8.5
    },
    "home": {
     "name": "Philadelphia 76ers",
@@ -354,8 +362,15 @@
     "rest": 0,
     "elo": 1500,
     "b2b": true,
-    "lineup_change": -0.7,
+    "lineup_change": -11.3,
     "missing": [
+     {
+      "new": true,
+      "player": "Kyrie Irving",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 15.5
+     },
      {
       "new": true,
       "player": "P.J. Washington",
@@ -383,27 +398,27 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.1005
+      "delta": 0.1536
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0016
+      "delta": 0.0015
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0047
+      "delta": -0.0043
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0463
+      "delta": 0.0412
      }
     ],
-    "final": 0.7233,
+    "final": 0.7716,
     "summary": [
-     "The Mavericks are without P.J. Washington.",
+     "The Mavericks are without Kyrie Irving and P.J. Washington.",
      "The Mavericks are on the second night of a back-to-back.",
      "The 76ers are rated slightly stronger than the Mavericks (Elo 1520 vs 1500).",
      "Home court is worth about 7 points of win probability to the 76ers on its own."
@@ -416,8 +431,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7082,
-   "margin": 6.4,
+   "p_home": 0.6736,
+   "margin": 5.3,
    "market": {
     "p_home": 0.6145,
     "spread": -4.5
@@ -433,8 +448,23 @@
     "rest": 1,
     "elo": 1547,
     "b2b": false,
-    "lineup_change": 3.0,
-    "missing": []
+    "lineup_change": -3.7,
+    "missing": [
+     {
+      "new": false,
+      "player": "Rui Hachimura",
+      "status": "Out",
+      "injury": "Not Injury Related",
+      "value": 9.0
+     },
+     {
+      "new": false,
+      "player": "Derrick Jones Jr.",
+      "status": "Out",
+      "injury": "Not Injury Related",
+      "value": 8.4
+     }
+    ]
    },
    "away": {
     "name": "Atlanta Hawks",
@@ -476,25 +506,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0523
+      "delta": 0.018
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0033
+      "delta": -0.0035
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0042
+      "delta": -0.0045
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0028
+      "delta": 0.0029
      }
     ],
-    "final": 0.7082,
+    "final": 0.6736,
     "summary": [
      "The Hawks are rated slightly stronger than the Nuggets (Elo 1568 vs 1547).",
      "The Hawks are without Jalen Johnson.",
@@ -510,7 +540,10 @@
    "notes": null,
    "p_home": 0.3777,
    "margin": -3.6,
-   "market": null,
+   "market": {
+    "p_home": 0.4227,
+    "spread": 3.5
+   },
    "home": {
     "name": "Charlotte Hornets",
     "abbr": "CHA",
@@ -717,7 +750,10 @@
    "notes": null,
    "p_home": 0.288,
    "margin": -6.6,
-   "market": null,
+   "market": {
+    "p_home": 0.3099,
+    "spread": 7.5
+   },
    "home": {
     "name": "Washington Wizards",
     "abbr": "WAS",
@@ -1329,7 +1365,10 @@
    "notes": null,
    "p_home": 0.471,
    "margin": -0.8,
-   "market": null,
+   "market": {
+    "p_home": 0.5022,
+    "spread": -1.5
+   },
    "home": {
     "name": "Minnesota Timberwolves",
     "abbr": "MIN",
@@ -3823,8 +3862,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3298,
-   "margin": -5.2,
+   "p_home": 0.4158,
+   "margin": -2.5,
    "market": null,
    "home": {
     "name": "Washington Wizards",
@@ -3859,8 +3898,16 @@
     "rest": 1,
     "elo": 1487,
     "b2b": false,
-    "lineup_change": 27.3,
-    "missing": []
+    "lineup_change": 12.1,
+    "missing": [
+     {
+      "new": false,
+      "player": "Kawhi Leonard",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 20.8
+     }
+    ]
    },
    "explain": {
     "base": 0.5664,
@@ -3873,25 +3920,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.1562
+      "delta": -0.0677
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0109
+      "delta": -0.0118
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.014
+      "delta": -0.0153
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0037
+      "delta": -0.0041
      }
     ],
-    "final": 0.3298,
+    "final": 0.4158,
     "summary": [
      "The Raptors are rated much stronger than the Wizards (Elo 1487 vs 1325).",
      "The Raptors have been better lately: Raptors 4\u20116, Wizards 3\u20117 in their last 10.",
@@ -4940,8 +4987,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5497,
-   "margin": 1.5,
+   "p_home": 0.6384,
+   "margin": 4.1,
    "market": null,
    "home": {
     "name": "Memphis Grizzlies",
@@ -4983,8 +5030,16 @@
     "rest": 0,
     "elo": 1487,
     "b2b": true,
-    "lineup_change": 27.3,
-    "missing": []
+    "lineup_change": 12.1,
+    "missing": [
+     {
+      "new": false,
+      "player": "Kawhi Leonard",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 20.8
+     }
+    ]
    },
    "explain": {
     "base": 0.5663,
@@ -4997,25 +5052,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.1344
+      "delta": -0.0427
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0295
+      "delta": 0.0286
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.015
+      "delta": -0.0145
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0535
+      "delta": 0.0509
      }
     ],
-    "final": 0.5497,
+    "final": 0.6384,
     "summary": [
      "The Raptors are on the second night of a back-to-back.",
      "The Grizzlies are rated stronger than the Raptors (Elo 1532 vs 1487).",
