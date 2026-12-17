@@ -17,17 +17,17 @@ import json
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-import joblib
 import pandas as pd
 
 import injuries
 from availability import current_values, load_box, player_values
 from explain import explain
 from features import build
+from model import LinearModel
 from odds import load_odds, upcoming_odds
+from performance import summarize
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_FILE = ROOT / "models" / "model.joblib"
 LOG_FILE = ROOT / "data" / "prediction_log.csv"
 METRICS_FILE = ROOT / "results" / "metrics.csv"
 OUT_FILE = ROOT / "docs" / "data.json"
@@ -47,7 +47,7 @@ ABBR = {
     "Portland Trail Blazers": "POR", "Sacramento Kings": "SAC", "San Antonio Spurs": "SAS",
     "Toronto Raptors": "TOR", "Utah Jazz": "UTA", "Washington Wizards": "WAS",
 }
-LOG_COLS = ["key", "date", "away", "home", "p_home", "p_market", "predicted_at"]
+LOG_COLS = ["key", "date", "away", "home", "p_home", "p_market", "margin", "predicted_at"]
 
 
 def game_key(df: pd.DataFrame) -> pd.Series:
@@ -71,7 +71,7 @@ def update_log(upcoming: pd.DataFrame, played_keys: set[str], now: str) -> pd.Da
     # Never touch a prediction once its game has a final score.
     new = new[~new["key"].isin(played_keys)]
     if LOG_FILE.exists():
-        log = pd.read_csv(LOG_FILE, parse_dates=["date"]).reindex(columns=LOG_COLS)  # older logs lack p_market
+        log = pd.read_csv(LOG_FILE, parse_dates=["date"]).reindex(columns=LOG_COLS)  # older logs lack newer columns
         # Lines get posted about a day before tip-off; keep one once we've seen it.
         seen = log.dropna(subset=["p_market"]).set_index("key")["p_market"]
         new["p_market"] = new["p_market"].fillna(new["key"].map(seen))
@@ -147,7 +147,7 @@ def main() -> None:
     # NBA schedules are in US Eastern time; servers usually run on UTC.
     today = pd.Timestamp(args.today or pd.Timestamp.now(tz="America/New_York").date())
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    bundle = joblib.load(MODEL_FILE)
+    model = LinearModel.load()
     df = build()
     df["key"] = game_key(df)
 
@@ -159,16 +159,19 @@ def main() -> None:
         upcoming = upcoming[tipoff_utc(upcoming) > pd.Timestamp.now(tz="UTC")]
     missing = apply_injuries(upcoming, today) if args.today is None else {}
     upcoming["p_market"], upcoming["spread"] = market_lines(upcoming) if args.today is None else (float("nan"),) * 2
-    upcoming["p_home"] = bundle["model"].predict_proba(upcoming[bundle["features"]])[:, 1]
+    upcoming["p_home"] = model.p_home(upcoming)
+    upcoming["margin"] = model.margin(upcoming)
     played = df[df["played"]]
     log = update_log(upcoming, set(played["key"]), now)
 
     # Score logged predictions against final results
     scored = log.merge(played[["key", "game_id", "home_pts", "away_pts"]], on="key")
     # Grade the market on its final pre-game line (from odds.py), falling back to the logged one.
+    scored["spread"] = float("nan")
     try:
-        closing = load_odds().set_index("game_id")["p_market"]
-        scored["p_market"] = scored["game_id"].map(closing).fillna(scored["p_market"])
+        closing = load_odds().set_index("game_id")
+        scored["p_market"] = scored["game_id"].map(closing["p_market"]).fillna(scored["p_market"])
+        scored["spread"] = scored["game_id"].map(closing["spread"])
     except (FileNotFoundError, ValueError):
         pass
     scored["home_won"] = scored["home_pts"] > scored["away_pts"]
@@ -208,7 +211,7 @@ def main() -> None:
 
     data = {
         "generated_at": now,
-        "model_trained_through": bundle["trained_through"],
+        "model_trained_through": model.trained_through,
         "backtest": backtest_summary(),
         "track_record": {"games": int(len(scored)), "correct": int(scored["correct"].sum()),
                          "since": str(log["date"].min().date()) if len(log) else None,
@@ -216,18 +219,19 @@ def main() -> None:
                          "vs_market": {"games": int(len(with_market)),
                                        "model_correct": int(with_market["correct"].sum()),
                                        "market_correct": int(with_market["market_correct"].sum())}},
+        "performance": summarize(scored),
         "market_backtest": market_backtest(),
         "upcoming": [
             {"date": str(r["date"].date()), "time": r["start_et"] if isinstance(r["start_et"], str) else None,
              "neutral": bool(r["neutral"]), "playoffs": bool(r["playoffs"]),
              "notes": r["notes"] if isinstance(r["notes"], str) else None,
              "p_home": round(float(r["p_home"]), 4),
+             "margin": round(float(r["margin"]), 1),
              "market": ({"p_home": round(float(r["p_market"]), 4),
                          "spread": None if pd.isna(r["spread"]) else float(r["spread"])}
                         if pd.notna(r["p_market"]) else None),
              "home": team_info(i, r, "home"), "away": team_info(i, r, "away"),
-             "explain": explain(r, bundle["model"], bundle["features"],
-                                {s: missing.get((i, s), []) for s in ("home", "away")})}
+             "explain": explain(r, model, {s: missing.get((i, s), []) for s in ("home", "away")})}
             for i, r in upcoming.iterrows()
         ],
         "recent_results": [

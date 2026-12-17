@@ -6,7 +6,7 @@ scored on S - the same situation as predicting a season you haven't seen.
 Usage:
     python src/train.py
 Outputs:
-    results/metrics.csv, results/metrics.md, results/*.png, models/model.joblib
+    results/metrics.csv, results/metrics.md, results/predictions.csv, results/*.png, models/model.json
 """
 
 from __future__ import annotations
@@ -15,7 +15,6 @@ from pathlib import Path
 
 import warnings
 
-import joblib
 import matplotlib
 import numpy as np
 import pandas as pd
@@ -26,8 +25,8 @@ from sklearn.metrics import accuracy_score, brier_score_loss, log_loss
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-
 from features import BASE_FEATURES, FEATURES, OUT_FILE as FEATURES_FILE
+from model import MODEL_FILE, LinearModel, points_per_logit
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -38,7 +37,6 @@ warnings.filterwarnings("ignore", message=".*encountered in matmul", category=Ru
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
-MODEL_FILE = ROOT / "models" / "model.joblib"
 
 FIRST_TRAIN_SEASON = 2016  # 2015 is only used to warm up the Elo ratings
 FIRST_TEST_SEASON = 2018   # always at least two seasons of training data
@@ -80,10 +78,13 @@ def walk_forward(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
         for name, (model, cols) in make_models().items():
             model.fit(train[cols], train["home_win"])
             probs[name] = model.predict_proba(test[cols])[:, 1]
+            if name == "Logistic regression":
+                scale = points_per_logit(model.decision_function(train[cols]), train["home_pts"] - train["away_pts"])
+                margin = scale * model.decision_function(test[cols])
 
         for name, p in probs.items():
             rows.append({"season": season, "model": name, "games": len(test), **score(y, p)})
-        preds.append(test[["game_id", "season", "home_win"]].assign(**{n: p for n, p in probs.items()}))
+        preds.append(test[["game_id", "season", "home_win"]].assign(margin=margin, **probs))
     return pd.DataFrame(rows), pd.concat(preds)
 
 
@@ -162,9 +163,9 @@ def main() -> None:
     RESULTS.mkdir(exist_ok=True)
     metrics.to_csv(RESULTS / "metrics.csv", index=False)
     write_markdown(overall, metrics)
-    # Out-of-sample predictions, used by analysis.py for the write-up
-    preds[["game_id", "Logistic regression", "Logistic regression (no lineups)"]].set_axis(
-        ["game_id", "p_lineups", "p_no_lineups"], axis=1).to_csv(
+    # Out-of-sample predictions, used by analysis.py and compare.py
+    preds[["game_id", "Logistic regression", "Logistic regression (no lineups)", "margin"]].set_axis(
+        ["game_id", "p_lineups", "p_no_lineups", "margin"], axis=1).to_csv(
         RESULTS / "predictions.csv", index=False, float_format="%.4f")
     plot_accuracy(metrics)
 
@@ -179,9 +180,7 @@ def main() -> None:
     plot_calibration(preds, "Logistic regression")
     plot_coefficients(final)
 
-    MODEL_FILE.parent.mkdir(exist_ok=True)
-    joblib.dump({"model": final, "features": FEATURES,
-                 "trained_through": str(train["date"].max().date())}, MODEL_FILE)
+    LinearModel.from_pipeline(final, FEATURES, train).save()
     print(f"Saved final model to {MODEL_FILE.relative_to(ROOT)}")
 
 

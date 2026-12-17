@@ -11,10 +11,10 @@ from __future__ import annotations
 
 import math
 
-import numpy as np
 import pandas as pd
 
 from features import ELO_HOME, elo_expected
+from model import LinearModel
 
 GROUPS = [
     ("strength", "Team strength", ["elo_diff", "elo_prob", "lineup_diff"]),
@@ -27,14 +27,6 @@ GROUPS = [
 
 def sigmoid(z: float) -> float:
     return 1.0 / (1.0 + math.exp(-z))
-
-
-def linear_parts(model, features: list[str]) -> tuple[pd.Series, float]:
-    """Per-feature weights on raw (unscaled) values, plus the intercept."""
-    scaler, lr = model[0], model[-1]
-    w = lr.coef_[0] / scaler.scale_
-    intercept = lr.intercept_[0] - float(np.dot(w, scaler.mean_))
-    return pd.Series(w, index=features), intercept
 
 
 def reference(row: pd.Series) -> pd.Series:
@@ -153,9 +145,9 @@ def summary(row: pd.Series, deltas: dict[str, float], base: float,
     return out
 
 
-def explain(row: pd.Series, model, features: list[str],
-            missing: dict[str, list[dict]] | None = None) -> dict:
-    w, b = linear_parts(model, features)
+def explain(row: pd.Series, model: LinearModel, missing: dict[str, list[dict]] | None = None) -> dict:
+    features = model.features
+    w, b = pd.Series(model.weights, index=features), model.intercept
     x = row[features].astype(float)
     ref = reference(row)[features].astype(float)
 

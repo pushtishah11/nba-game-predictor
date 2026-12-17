@@ -13,15 +13,11 @@ from __future__ import annotations
 
 import argparse
 from datetime import date, timedelta
-from pathlib import Path
 
-import joblib
 import pandas as pd
 
 from features import build
-
-ROOT = Path(__file__).resolve().parents[1]
-MODEL_FILE = ROOT / "models" / "model.joblib"
+from model import LinearModel
 
 
 def main() -> None:
@@ -30,7 +26,7 @@ def main() -> None:
     ap.add_argument("--days", type=int, default=3, help="how many days to cover")
     args = ap.parse_args()
 
-    bundle = joblib.load(MODEL_FILE)
+    model = LinearModel.load()
     df = build()  # recompute so predictions use the latest results
     start = pd.Timestamp(args.date or date.today())
     end = start + timedelta(days=args.days - 1)
@@ -41,13 +37,14 @@ def main() -> None:
         print("Run `python src/scrape.py` to refresh the schedule.")
         return
 
-    games["p_home"] = bundle["model"].predict_proba(games[bundle["features"]])[:, 1]
-    print(f"Model trained through {bundle['trained_through']}\n")
+    games["p_home"] = model.p_home(games)
+    games["margin"] = model.margin(games)
+    print(f"Model trained through {model.trained_through}\n")
     for day, grp in games.groupby("date"):
         print(day.strftime("%a %b %d, %Y"))
         for r in grp.itertuples():
             fav, p = (r.home, r.p_home) if r.p_home >= 0.5 else (r.away, 1 - r.p_home)
-            print(f"  {r.away:>24} @ {r.home:<24}  pick: {fav} ({p:.0%})")
+            print(f"  {r.away:>24} @ {r.home:<24}  pick: {fav} by {abs(r.margin):.0f} ({p:.0%})")
         print()
 
 
