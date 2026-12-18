@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:01:37Z",
+ "generated_at": "2026-12-18T20:32:41Z",
  "model_trained_through": "2026-12-15",
  "backtest": {
   "games": 11926,
@@ -243,7 +243,7 @@
    "p_home": 0.3566,
    "margin": -4.3,
    "market": {
-    "p_home": 0.3923,
+    "p_home": 0.4014,
     "spread": 4.5
    },
    "home": {
@@ -355,11 +355,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5079,
+   "p_home": 0.508,
    "margin": 0.2,
    "market": {
-    "p_home": 0.5077,
-    "spread": -1.5
+    "p_home": 0.4402,
+    "spread": 2.5
    },
    "home": {
     "name": "Toronto Raptors",
@@ -437,7 +437,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0523
+      "delta": -0.0522
      },
      {
       "key": "season",
@@ -455,7 +455,7 @@
       "delta": 0.0
      }
     ],
-    "final": 0.5079,
+    "final": 0.508,
     "summary": [
      "The Raptors are without Scottie Barnes.",
      "The Warriors have had the better season: Warriors 14\u201112 (-0.5 pts/game), Raptors 10\u201116 (+0.2).",
@@ -469,10 +469,10 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.288,
-   "margin": -6.6,
+   "p_home": 0.2898,
+   "margin": -6.5,
    "market": {
-    "p_home": 0.304,
+    "p_home": 0.3088,
     "spread": 7.5
    },
    "home": {
@@ -508,8 +508,16 @@
     "rest": 1,
     "elo": 1628,
     "b2b": false,
-    "lineup_change": 7.0,
-    "missing": []
+    "lineup_change": 6.6,
+    "missing": [
+     {
+      "new": false,
+      "player": "Miles McBride",
+      "status": "Out",
+      "injury": "Groin",
+      "value": 5.3
+     }
+    ]
    },
    "explain": {
     "base": 0.5664,
@@ -522,12 +530,12 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.033
+      "delta": -0.0311
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0234
+      "delta": -0.0235
      },
      {
       "key": "recent",
@@ -540,7 +548,7 @@
       "delta": 0.0
      }
     ],
-    "final": 0.288,
+    "final": 0.2898,
     "summary": [
      "The Knicks are rated much stronger than the Wizards (Elo 1628 vs 1325).",
      "The Knicks have had the better season: Knicks 15\u201112 (+3.0 pts/game), Wizards 9\u201118 (-6.9).",
@@ -643,7 +651,7 @@
    "p_home": 0.3532,
    "margin": -4.4,
    "market": {
-    "p_home": 0.378,
+    "p_home": 0.3869,
     "spread": 4.5
    },
    "home": {
@@ -733,8 +741,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6136,
-   "margin": 3.4,
+   "p_home": 0.5861,
+   "margin": 2.5,
    "market": {
     "p_home": 0.5033,
     "spread": -1.5
@@ -750,7 +758,7 @@
     "rest": 1,
     "elo": 1590,
     "b2b": false,
-    "lineup_change": 15.7,
+    "lineup_change": 11.0,
     "missing": [
      {
       "new": false,
@@ -758,6 +766,13 @@
       "status": "Out",
       "injury": "Knee",
       "value": 17.1
+     },
+     {
+      "new": false,
+      "player": "Paul Reed",
+      "status": "Out",
+      "injury": "Ankle",
+      "value": 9.4
      }
     ]
    },
@@ -786,12 +801,12 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0582
+      "delta": 0.0302
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0187
+      "delta": 0.019
      },
      {
       "key": "recent",
@@ -801,10 +816,10 @@
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.004
+      "delta": 0.0041
      }
     ],
-    "final": 0.6136,
+    "final": 0.5861,
     "summary": [
      "The Pistons are rated stronger than the Cavaliers (Elo 1590 vs 1497).",
      "The Pistons have had the better season: Pistons 15\u201111 (+3.8 pts/game), Cavaliers 11\u201116 (-2.3).",
@@ -821,8 +836,8 @@
    "p_home": 0.336,
    "margin": -5.0,
    "market": {
-    "p_home": 0.3652,
-    "spread": 4.5
+    "p_home": 0.3466,
+    "spread": 5.5
    },
    "home": {
     "name": "Memphis Grizzlies",
@@ -916,11 +931,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.8198,
-   "margin": 11.0,
+   "p_home": 0.8047,
+   "margin": 10.3,
    "market": {
-    "p_home": 0.7912,
-    "spread": -11.5
+    "p_home": 0.776,
+    "spread": -10.5
    },
    "home": {
     "name": "Miami Heat",
@@ -933,8 +948,16 @@
     "rest": 1,
     "elo": 1574,
     "b2b": false,
-    "lineup_change": 2.5,
-    "missing": []
+    "lineup_change": -1.6,
+    "missing": [
+     {
+      "new": true,
+      "player": "Andrew Wiggins",
+      "status": "Out",
+      "injury": "Personal",
+      "value": 9.1
+     }
+    ]
    },
    "away": {
     "name": "Los Angeles Clippers",
@@ -983,27 +1006,28 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0414
+      "delta": 0.0267
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0233
+      "delta": 0.0249
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0281
+      "delta": -0.03
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0025
+      "delta": -0.0026
      }
     ],
-    "final": 0.8198,
+    "final": 0.8047,
     "summary": [
      "The Heat are rated much stronger than the Clippers (Elo 1574 vs 1405).",
+     "The Heat are without Andrew Wiggins.",
      "The Heat have had the better season: Heat 17\u20119 (+2.2 pts/game), Clippers 5\u201120 (-6.6).",
      "Home court is worth about 7 points of win probability to the Heat on its own."
     ]
@@ -1015,8 +1039,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3136,
-   "margin": -5.7,
+   "p_home": 0.3047,
+   "margin": -6.0,
    "market": {
     "p_home": 0.3242,
     "spread": 6.5
@@ -1061,7 +1085,7 @@
     "rest": 1,
     "elo": 1504,
     "b2b": false,
-    "lineup_change": -1.9,
+    "lineup_change": -0.1,
     "missing": [
      {
       "new": false,
@@ -1090,29 +1114,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0208
+      "delta": 0.0111
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0287
+      "delta": -0.0283
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0226
+      "delta": -0.0223
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0073
+      "delta": -0.0071
      }
     ],
-    "final": 0.3136,
+    "final": 0.3047,
     "summary": [
      "The Suns are rated much stronger than the Bucks (Elo 1504 vs 1324).",
-     "The Bucks are without Jaime Jaquez Jr.",
-     "The Suns are without Collin Gillespie.",
+     "The Suns have had the better season: Suns 12\u201114 (-1.5 pts/game), Bucks 5\u201123 (-10.6).",
+     "The Suns have been better lately: Suns 3\u20117, Bucks 3\u20117 in their last 10.",
      "Home court is worth about 7 points of win probability to the Bucks on its own."
     ]
    }
@@ -1126,7 +1150,7 @@
    "p_home": 0.471,
    "margin": -0.8,
    "market": {
-    "p_home": 0.5617,
+    "p_home": 0.5635,
     "spread": -2.5
    },
    "home": {
@@ -1310,7 +1334,7 @@
    "p_home": 0.8384,
    "margin": 12.0,
    "market": {
-    "p_home": 0.823,
+    "p_home": 0.818,
     "spread": -12.5
    },
    "home": {
@@ -1783,8 +1807,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4127,
-   "margin": -2.6,
+   "p_home": 0.4708,
+   "margin": -0.8,
    "market": null,
    "home": {
     "name": "Los Angeles Clippers",
@@ -1826,8 +1850,16 @@
     "rest": 2,
     "elo": 1453,
     "b2b": false,
-    "lineup_change": 5.9,
-    "missing": []
+    "lineup_change": -3.9,
+    "missing": [
+     {
+      "new": true,
+      "player": "Tyrese Haliburton",
+      "status": "Out",
+      "injury": "Leg",
+      "value": 17.6
+     }
+    ]
    },
    "explain": {
     "base": 0.5666,
@@ -1840,27 +1872,28 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0491
+      "delta": 0.0086
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0215
+      "delta": -0.0223
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0246
+      "delta": 0.0255
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0073
+      "delta": 0.0075
      }
     ],
-    "final": 0.4127,
+    "final": 0.4708,
     "summary": [
      "The Pacers are rated stronger than the Clippers (Elo 1453 vs 1405).",
+     "The Pacers are without Tyrese Haliburton.",
      "The Pacers have had the better season: Pacers 11\u201116 (-0.1 pts/game), Clippers 5\u201120 (-6.6).",
      "Home court is worth about 7 points of win probability to the Clippers on its own."
     ]
@@ -2690,8 +2723,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7659,
-   "margin": 8.6,
+   "p_home": 0.8055,
+   "margin": 10.3,
    "market": null,
    "home": {
     "name": "Los Angeles Lakers",
@@ -2718,8 +2751,16 @@
     "rest": 0,
     "elo": 1453,
     "b2b": true,
-    "lineup_change": 5.9,
-    "missing": []
+    "lineup_change": -3.9,
+    "missing": [
+     {
+      "new": true,
+      "player": "Tyrese Haliburton",
+      "status": "Out",
+      "injury": "Leg",
+      "value": 17.6
+     }
+    ]
    },
    "explain": {
     "base": 0.5665,
@@ -2732,29 +2773,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0056
+      "delta": 0.0406
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0263
+      "delta": 0.0234
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0202
+      "delta": -0.018
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0508
+      "delta": 0.0449
      }
     ],
-    "final": 0.7659,
+    "final": 0.8055,
     "summary": [
      "The Lakers are rated much stronger than the Pacers (Elo 1622 vs 1453).",
+     "The Pacers are without Tyrese Haliburton.",
      "The Pacers are on the second night of a back-to-back.",
-     "The Lakers have had the better season: Lakers 20\u20116 (+5.4 pts/game), Pacers 11\u201116 (-0.1).",
      "Home court is worth about 7 points of win probability to the Lakers on its own."
     ]
    }
@@ -5078,8 +5119,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5691,
-   "margin": 2.0,
+   "p_home": 0.6257,
+   "margin": 3.7,
    "market": null,
    "home": {
     "name": "Phoenix Suns",
@@ -5114,8 +5155,16 @@
     "rest": 1,
     "elo": 1453,
     "b2b": false,
-    "lineup_change": 5.9,
-    "missing": []
+    "lineup_change": -3.9,
+    "missing": [
+     {
+      "new": true,
+      "player": "Tyrese Haliburton",
+      "status": "Out",
+      "injury": "Leg",
+      "value": 17.6
+     }
+    ]
    },
    "explain": {
     "base": 0.5665,
@@ -5128,26 +5177,27 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0174
+      "delta": 0.0399
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0023
+      "delta": 0.0022
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0098
+      "delta": 0.0094
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0041
+      "delta": 0.0039
      }
     ],
-    "final": 0.5691,
+    "final": 0.6257,
     "summary": [
+     "The Pacers are without Tyrese Haliburton.",
      "The Suns are rated stronger than the Pacers (Elo 1504 vs 1453).",
      "Home court is worth about 7 points of win probability to the Suns on its own."
     ]
