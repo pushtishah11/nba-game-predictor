@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:11:28Z",
+ "generated_at": "2026-12-19T19:51:12Z",
  "model_trained_through": "2026-12-15",
  "backtest": {
   "games": 11926,
@@ -249,8 +249,8 @@
    "p_home": 0.3636,
    "margin": -4.1,
    "market": {
-    "p_home": 0.384,
-    "spread": 4.5
+    "p_home": 0.4066,
+    "spread": 3.5
    },
    "home": {
     "name": "Charlotte Hornets",
@@ -350,7 +350,7 @@
    "p_home": 0.5927,
    "margin": 2.7,
    "market": {
-    "p_home": 0.622,
+    "p_home": 0.6082,
     "spread": -4.5
    },
    "home": {
@@ -458,8 +458,8 @@
    "p_home": 0.6706,
    "margin": 5.2,
    "market": {
-    "p_home": 0.6616,
-    "spread": -5.5
+    "p_home": 0.6758,
+    "spread": -6.5
    },
    "home": {
     "name": "Dallas Mavericks",
@@ -566,7 +566,7 @@
    "p_home": 0.5664,
    "margin": 1.9,
    "market": {
-    "p_home": 0.6431,
+    "p_home": 0.6557,
     "spread": -5.5
    },
    "home": {
@@ -1005,7 +1005,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7115,
+   "p_home": 0.7114,
    "margin": 6.6,
    "market": null,
    "home": {
@@ -1055,7 +1055,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0024
+      "delta": -0.0025
      },
      {
       "key": "season",
@@ -1073,7 +1073,7 @@
       "delta": 0.0035
      }
     ],
-    "final": 0.7115,
+    "final": 0.7114,
     "summary": [
      "The Cavaliers are rated much stronger than the Jazz (Elo 1493 vs 1346).",
      "The Cavaliers have had the better season: Cavaliers 11\u201117 (-2.5 pts/game), Jazz 7\u201122 (-6.7).",
@@ -1162,8 +1162,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4551,
-   "margin": -1.3,
+   "p_home": 0.486,
+   "margin": -0.4,
    "market": null,
    "home": {
     "name": "Atlanta Hawks",
@@ -1205,7 +1205,7 @@
     "rest": 1,
     "elo": 1579,
     "b2b": false,
-    "lineup_change": 3.4,
+    "lineup_change": -1.7,
     "missing": [
      {
       "new": false,
@@ -1220,6 +1220,13 @@
       "status": "Out",
       "injury": "Leg",
       "value": 13.2
+     },
+     {
+      "new": true,
+      "player": "Ajay Mitchell",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 10.8
      },
      {
       "new": false,
@@ -1241,28 +1248,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0576
+      "delta": -0.0267
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0069
+      "delta": 0.0068
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0259
+      "delta": -0.0258
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0418
+      "delta": -0.0419
      }
     ],
-    "final": 0.4551,
+    "final": 0.486,
     "summary": [
      "The Hawks are without Jalen Johnson.",
      "The Hawks are on the second night of a back-to-back.",
+     "The Thunder are without Ajay Mitchell.",
      "Home court is worth about 7 points of win probability to the Hawks on its own."
     ]
    }
@@ -1524,7 +1532,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0113
+      "delta": 0.0114
      },
      {
       "key": "season",
@@ -1539,7 +1547,7 @@
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0074
+      "delta": -0.0075
      }
     ],
     "final": 0.3301,
@@ -1804,7 +1812,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4161,
+   "p_home": 0.416,
    "margin": -2.5,
    "market": null,
    "home": {
@@ -1846,7 +1854,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0096
+      "delta": -0.0097
      },
      {
       "key": "season",
@@ -1864,7 +1872,7 @@
       "delta": -0.0463
      }
     ],
-    "final": 0.4161,
+    "final": 0.416,
     "summary": [
      "The Knicks are rated much stronger than the Cavaliers (Elo 1617 vs 1493).",
      "The Cavaliers are on the second night of a back-to-back.",
@@ -2429,7 +2437,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5266,
+   "p_home": 0.5265,
    "margin": 0.8,
    "market": null,
    "home": {
@@ -2501,7 +2509,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0229
+      "delta": 0.0228
      },
      {
       "key": "season",
@@ -2519,7 +2527,7 @@
       "delta": -0.005
      }
     ],
-    "final": 0.5266,
+    "final": 0.5265,
     "summary": [
      "The Mavericks are rated slightly stronger than the Warriors (Elo 1497 vs 1477).",
      "The Mavericks are without P.J. Washington.",
@@ -2623,8 +2631,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.538,
-   "margin": 1.1,
+   "p_home": 0.507,
+   "margin": 0.2,
    "market": null,
    "home": {
     "name": "Oklahoma City Thunder",
@@ -2637,7 +2645,7 @@
     "rest": 1,
     "elo": 1579,
     "b2b": false,
-    "lineup_change": 3.4,
+    "lineup_change": -1.7,
     "missing": [
      {
       "new": false,
@@ -2652,6 +2660,13 @@
       "status": "Out",
       "injury": "Leg",
       "value": 13.2
+     },
+     {
+      "new": true,
+      "player": "Ajay Mitchell",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 10.8
      },
      {
       "new": false,
@@ -2695,12 +2710,12 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0737
+      "delta": -0.1047
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0073
+      "delta": -0.0074
      },
      {
       "key": "recent",
@@ -2713,8 +2728,9 @@
       "delta": 0.0
      }
     ],
-    "final": 0.538,
+    "final": 0.507,
     "summary": [
+     "The Thunder are without Ajay Mitchell.",
      "The Pistons are rated slightly stronger than the Thunder (Elo 1594 vs 1579).",
      "Home court is worth about 7 points of win probability to the Thunder on its own."
     ]
@@ -2883,7 +2899,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.486,
+   "p_home": 0.4861,
    "margin": -0.4,
    "market": null,
    "home": {
@@ -2962,7 +2978,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0518
+      "delta": -0.0517
      },
      {
       "key": "season",
@@ -2980,7 +2996,7 @@
       "delta": 0.0656
      }
     ],
-    "final": 0.486,
+    "final": 0.4861,
     "summary": [
      "The Warriors are rated stronger than the Clippers (Elo 1477 vs 1401).",
      "The Warriors are on the second night of a back-to-back.",
@@ -3167,7 +3183,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3423,
+   "p_home": 0.3424,
    "margin": -4.7,
    "market": null,
    "home": {
@@ -3217,7 +3233,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0187
+      "delta": -0.0186
      },
      {
       "key": "season",
@@ -3235,7 +3251,7 @@
       "delta": -0.0427
      }
     ],
-    "final": 0.3423,
+    "final": 0.3424,
     "summary": [
      "The Cavaliers are rated much stronger than the Wizards (Elo 1493 vs 1335).",
      "The Wizards are on the second night of a back-to-back.",
@@ -3846,8 +3862,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.433,
-   "margin": -2.0,
+   "p_home": 0.4637,
+   "margin": -1.1,
    "market": null,
    "home": {
     "name": "New Orleans Pelicans",
@@ -3882,7 +3898,7 @@
     "rest": 0,
     "elo": 1579,
     "b2b": true,
-    "lineup_change": 3.4,
+    "lineup_change": -1.7,
     "missing": [
      {
       "new": false,
@@ -3897,6 +3913,13 @@
       "status": "Out",
       "injury": "Leg",
       "value": 13.2
+     },
+     {
+      "new": true,
+      "player": "Ajay Mitchell",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 10.8
      },
      {
       "new": false,
@@ -3918,29 +3941,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0088
+      "delta": 0.0213
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0255
+      "delta": -0.0262
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0093
+      "delta": 0.0096
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0518
+      "delta": 0.0528
      }
     ],
-    "final": 0.433,
+    "final": 0.4637,
     "summary": [
      "The Thunder are rated much stronger than the Pelicans (Elo 1579 vs 1339).",
      "The Thunder are on the second night of a back-to-back.",
-     "The Thunder have had the better season: Thunder 14\u201113 (+2.3 pts/game), Pelicans 8\u201121 (-5.7).",
+     "The Thunder are without Ajay Mitchell.",
      "Home court is worth about 7 points of win probability to the Pelicans on its own."
     ]
    }
@@ -4041,7 +4064,7 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4237,
+   "p_home": 0.4236,
    "margin": -2.2,
    "market": null,
    "home": {
@@ -4105,7 +4128,7 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0219
+      "delta": 0.0218
      },
      {
       "key": "season",
@@ -4123,7 +4146,7 @@
       "delta": -0.0082
      }
     ],
-    "final": 0.4237,
+    "final": 0.4236,
     "summary": [
      "The Nuggets are rated stronger than the Warriors (Elo 1536 vs 1477).",
      "Home court is worth about 7 points of win probability to the Warriors on its own."
@@ -4374,8 +4397,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6439,
-   "margin": 4.3,
+   "p_home": 0.6718,
+   "margin": 5.2,
    "market": null,
    "home": {
     "name": "Minnesota Timberwolves",
@@ -4410,7 +4433,7 @@
     "rest": 1,
     "elo": 1579,
     "b2b": false,
-    "lineup_change": 3.4,
+    "lineup_change": -1.7,
     "missing": [
      {
       "new": false,
@@ -4425,6 +4448,13 @@
       "status": "Out",
       "injury": "Leg",
       "value": 13.2
+     },
+     {
+      "new": true,
+      "player": "Ajay Mitchell",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 10.8
      },
      {
       "new": false,
@@ -4446,26 +4476,27 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.1038
+      "delta": 0.1312
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0165
+      "delta": 0.0158
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0207
+      "delta": -0.0198
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0076
+      "delta": -0.0073
      }
     ],
-    "final": 0.6439,
+    "final": 0.6718,
     "summary": [
+     "The Thunder are without Ajay Mitchell.",
      "The Timberwolves have had the better season: Timberwolves 20\u20119 (+7.5 pts/game), Thunder 14\u201113 (+2.3).",
      "The Timberwolves are rated slightly stronger than the Thunder (Elo 1608 vs 1579).",
      "Home court is worth about 7 points of win probability to the Timberwolves on its own."
