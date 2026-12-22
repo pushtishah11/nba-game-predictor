@@ -424,16 +424,16 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-20,8:00p,Detroit Pistons,115.0,Boston Celtics,118.0,,,False
 2027,2026-12-20,8:00p,Golden State Warriors,116.0,Milwaukee Bucks,101.0,,,False
 2027,2026-12-20,10:00p,Indiana Pacers,132.0,Los Angeles Clippers,124.0,,,False
-2027,2026-12-21,7:00p,Philadelphia 76ers,,Charlotte Hornets,,,,False
-2027,2026-12-21,7:00p,New York Knicks,,Cleveland Cavaliers,,,,False
-2027,2026-12-21,7:00p,Sacramento Kings,,Orlando Magic,,,,False
-2027,2026-12-21,7:30p,Portland Trail Blazers,,Brooklyn Nets,,,,False
-2027,2026-12-21,7:30p,Chicago Bulls,,Miami Heat,,,,False
-2027,2026-12-21,8:00p,Phoenix Suns,,Minnesota Timberwolves,,,,False
-2027,2026-12-21,8:00p,Memphis Grizzlies,,New Orleans Pelicans,,,,False
-2027,2026-12-21,8:00p,Milwaukee Bucks,,San Antonio Spurs,,,,False
-2027,2026-12-21,10:00p,Indiana Pacers,,Los Angeles Lakers,,,,False
-2027,2026-12-21,10:30p,Denver Nuggets,,Los Angeles Clippers,,,,False
+2027,2026-12-21,7:00p,Philadelphia 76ers,96.0,Charlotte Hornets,107.0,,,False
+2027,2026-12-21,7:00p,New York Knicks,100.0,Cleveland Cavaliers,107.0,,,False
+2027,2026-12-21,7:00p,Sacramento Kings,103.0,Orlando Magic,136.0,,,False
+2027,2026-12-21,7:30p,Portland Trail Blazers,95.0,Brooklyn Nets,112.0,,,False
+2027,2026-12-21,7:30p,Chicago Bulls,122.0,Miami Heat,128.0,,,False
+2027,2026-12-21,8:00p,Phoenix Suns,119.0,Minnesota Timberwolves,113.0,,,False
+2027,2026-12-21,8:00p,Memphis Grizzlies,102.0,New Orleans Pelicans,90.0,,,False
+2027,2026-12-21,8:00p,Milwaukee Bucks,103.0,San Antonio Spurs,118.0,,,False
+2027,2026-12-21,10:00p,Indiana Pacers,108.0,Los Angeles Lakers,109.0,,,False
+2027,2026-12-21,10:30p,Denver Nuggets,126.0,Los Angeles Clippers,88.0,,,False
 2027,2026-12-22,7:00p,Toronto Raptors,,Washington Wizards,,,,False
 2027,2026-12-22,8:00p,Detroit Pistons,,Oklahoma City Thunder,,,,False
 2027,2026-12-22,10:30p,Dallas Mavericks,,Golden State Warriors,,,,False
@@ -595,8 +595,8 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2027-01-12,8:00p,Denver Nuggets,,Milwaukee Bucks,,,,False
 2027,2027-01-12,8:00p,Washington Wizards,,Philadelphia 76ers,,,,False
 2027,2027-01-12,9:00p,Chicago Bulls,,Utah Jazz,,,,False
-2027,2027-01-12,10:00p,Orlando Magic,,Portland Trail Blazers,,,,False
-2027,2027-01-12,11:00p,Sacramento Kings,,Golden State Warriors,,,,False
+2027,2027-01-12,10:00p,Sacramento Kings,,Golden State Warriors,,,,False
+2027,2027-01-12,11:00p,Orlando Magic,,Portland Trail Blazers,,,,False
 2027,2027-01-13,7:00p,Cleveland Cavaliers,,Atlanta Hawks,,,,False
 2027,2027-01-13,7:00p,New York Knicks,,Boston Celtics,,,,False
 2027,2027-01-13,7:00p,Milwaukee Bucks,,Indiana Pacers,,,,False
