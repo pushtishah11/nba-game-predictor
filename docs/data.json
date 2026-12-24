@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:44:01Z",
+ "generated_at": "2026-12-24T21:20:01Z",
  "model_trained_through": "2026-12-22",
  "backtest": {
   "games": 11926,
@@ -279,7 +279,7 @@
    "p_home": 0.3806,
    "margin": -3.5,
    "market": {
-    "p_home": 0.4459,
+    "p_home": 0.4304,
     "spread": 2.5
    },
    "home": {
@@ -377,8 +377,8 @@
    "p_home": 0.4432,
    "margin": -1.7,
    "market": {
-    "p_home": 0.3869,
-    "spread": 4.5
+    "p_home": 0.3569,
+    "spread": 5.5
    },
    "home": {
     "name": "New York Knicks",
@@ -469,7 +469,7 @@
    "p_home": 0.6555,
    "margin": 4.7,
    "market": {
-    "p_home": 0.6701,
+    "p_home": 0.6687,
     "spread": -6.5
    },
    "home": {
@@ -546,7 +546,7 @@
    "p_home": 0.7085,
    "margin": 6.5,
    "market": {
-    "p_home": 0.5738,
+    "p_home": 0.5749,
     "spread": -3.5
    },
    "home": {
@@ -629,10 +629,10 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.5999,
-   "margin": 2.9,
+   "p_home": 0.6241,
+   "margin": 3.7,
    "market": {
-    "p_home": 0.6545,
+    "p_home": 0.6605,
     "spread": -5.5
    },
    "home": {
@@ -646,7 +646,7 @@
     "rest": 1,
     "elo": 1599,
     "b2b": false,
-    "lineup_change": 8.4,
+    "lineup_change": 11.1,
     "missing": [
      {
       "new": false,
@@ -654,13 +654,6 @@
       "status": "Out",
       "injury": "Knee",
       "value": 18.0
-     },
-     {
-      "new": false,
-      "player": "Donte DiVincenzo",
-      "status": "Out",
-      "injury": "Achilles",
-      "value": 8.7
      }
     ]
    },
@@ -675,7 +668,7 @@
     "rest": 1,
     "elo": 1585,
     "b2b": false,
-    "lineup_change": 1.2,
+    "lineup_change": -0.3,
     "missing": [
      {
       "new": false,
@@ -718,25 +711,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0422
+      "delta": 0.0664
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0151
+      "delta": 0.0148
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0084
+      "delta": -0.0082
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.004
+      "delta": -0.0039
      }
     ],
-    "final": 0.5999,
+    "final": 0.6241,
     "summary": [
      "The Timberwolves have had the better season: Timberwolves 21\u201110 (+7.1 pts/game), Thunder 16\u201114 (+2.4).",
      "Home court is worth about 7 points of win probability to the Timberwolves on its own."
@@ -2344,8 +2337,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.505,
-   "margin": 0.1,
+   "p_home": 0.489,
+   "margin": -0.3,
    "market": null,
    "home": {
     "name": "Golden State Warriors",
@@ -2394,7 +2387,7 @@
     "rest": 1,
     "elo": 1599,
     "b2b": false,
-    "lineup_change": 8.4,
+    "lineup_change": 11.1,
     "missing": [
      {
       "new": false,
@@ -2402,13 +2395,6 @@
       "status": "Out",
       "injury": "Knee",
       "value": 18.0
-     },
-     {
-      "new": false,
-      "player": "Donte DiVincenzo",
-      "status": "Out",
-      "injury": "Achilles",
-      "value": 8.7
      }
     ]
    },
@@ -2423,12 +2409,12 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0147
+      "delta": -0.0308
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0212
+      "delta": -0.0211
      },
      {
       "key": "recent",
@@ -2441,7 +2427,7 @@
       "delta": 0.0042
      }
     ],
-    "final": 0.505,
+    "final": 0.489,
     "summary": [
      "The Timberwolves are rated much stronger than the Warriors (Elo 1599 vs 1467).",
      "The Timberwolves have had the better season: Timberwolves 21\u201110 (+7.1 pts/game), Warriors 15\u201115 (-0.5).",
@@ -2642,8 +2628,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6339,
-   "margin": 4.0,
+   "p_home": 0.6837,
+   "margin": 5.6,
    "market": null,
    "home": {
     "name": "Denver Nuggets",
@@ -2670,14 +2656,14 @@
     "rest": 0,
     "elo": 1599,
     "b2b": true,
-    "lineup_change": 20.4,
+    "lineup_change": 11.1,
     "missing": [
      {
       "new": false,
-      "player": "Donte DiVincenzo",
+      "player": "Anthony Edwards",
       "status": "Out",
-      "injury": "Achilles",
-      "value": 8.7
+      "injury": "Knee",
+      "value": 18.0
      }
     ]
    },
@@ -2692,25 +2678,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.0929
+      "delta": -0.041
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0134
+      "delta": -0.0127
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0225
+      "delta": 0.0213
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0259
+      "delta": 0.0243
      }
     ],
-    "final": 0.6339,
+    "final": 0.6837,
     "summary": [
      "The Timberwolves are rated slightly stronger than the Nuggets (Elo 1599 vs 1582).",
      "Both teams are on the second night of a back-to-back.",
