@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:20:01Z",
+ "generated_at": "2026-12-25T03:07:52Z",
  "model_trained_through": "2026-12-22",
  "backtest": {
   "games": 11926,
@@ -276,11 +276,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.3806,
-   "margin": -3.5,
+   "p_home": 0.3853,
+   "margin": -3.4,
    "market": {
-    "p_home": 0.4304,
-    "spread": 2.5
+    "p_home": 0.3695,
+    "spread": 4.5
    },
    "home": {
     "name": "Golden State Warriors",
@@ -293,7 +293,7 @@
     "rest": 1,
     "elo": 1467,
     "b2b": false,
-    "lineup_change": 6.0,
+    "lineup_change": 4.1,
     "missing": [
      {
       "new": false,
@@ -329,8 +329,16 @@
     "rest": 1,
     "elo": 1582,
     "b2b": false,
-    "lineup_change": 3.4,
-    "missing": []
+    "lineup_change": 0.6,
+    "missing": [
+     {
+      "new": true,
+      "player": "DeMar DeRozan",
+      "status": "Out",
+      "injury": "Personal",
+      "value": 9.9
+     }
+    ]
    },
    "explain": {
     "base": 0.5663,
@@ -343,12 +351,12 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0148
+      "delta": 0.0197
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0069
+      "delta": -0.007
      },
      {
       "key": "recent",
@@ -361,9 +369,10 @@
       "delta": -0.0079
      }
     ],
-    "final": 0.3806,
+    "final": 0.3853,
     "summary": [
      "The Nuggets are rated much stronger than the Warriors (Elo 1582 vs 1467).",
+     "The Nuggets are without DeMar DeRozan.",
      "Home court is worth about 7 points of win probability to the Warriors on its own."
     ]
    }
@@ -374,10 +383,10 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.4432,
-   "margin": -1.7,
+   "p_home": 0.4282,
+   "margin": -2.1,
    "market": {
-    "p_home": 0.3569,
+    "p_home": 0.3432,
     "spread": 5.5
    },
    "home": {
@@ -391,8 +400,23 @@
     "rest": 1,
     "elo": 1578,
     "b2b": false,
-    "lineup_change": 7.5,
-    "missing": []
+    "lineup_change": 4.9,
+    "missing": [
+     {
+      "new": false,
+      "player": "Landry Shamet",
+      "status": "Out",
+      "injury": "Calf",
+      "value": 5.8
+     },
+     {
+      "new": false,
+      "player": "Miles McBride",
+      "status": "Out",
+      "injury": "Groin",
+      "value": 5.3
+     }
+    ]
    },
    "away": {
     "name": "San Antonio Spurs",
@@ -434,25 +458,25 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0119
+      "delta": -0.0029
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0287
+      "delta": -0.0284
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0377
+      "delta": 0.0373
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0123
+      "delta": 0.0122
      }
     ],
-    "final": 0.4432,
+    "final": 0.4282,
     "summary": [
      "The Spurs are rated much stronger than the Knicks (Elo 1717 vs 1578).",
      "The Spurs have had the better season: Spurs 26\u20117 (+9.3 pts/game), Knicks 15\u201115 (+1.9).",
@@ -543,11 +567,11 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7085,
-   "margin": 6.5,
+   "p_home": 0.6044,
+   "margin": 3.1,
    "market": {
-    "p_home": 0.5749,
-    "spread": -3.5
+    "p_home": 0.489,
+    "spread": 1.5
    },
    "home": {
     "name": "Los Angeles Lakers",
@@ -560,8 +584,16 @@
     "rest": 1,
     "elo": 1620,
     "b2b": false,
-    "lineup_change": 5.2,
-    "missing": []
+    "lineup_change": -14.2,
+    "missing": [
+     {
+      "new": true,
+      "player": "Luka Doncic",
+      "status": "Out",
+      "injury": "Quadriceps",
+      "value": 24.4
+     }
+    ]
    },
    "away": {
     "name": "Philadelphia 76ers",
@@ -596,17 +628,17 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0095
+      "delta": -0.0964
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0142
+      "delta": 0.0163
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0025
+      "delta": -0.0029
      },
      {
       "key": "rest",
@@ -614,11 +646,11 @@
       "delta": 0.0
      }
     ],
-    "final": 0.7085,
+    "final": 0.6044,
     "summary": [
      "The Lakers are rated much stronger than the 76ers (Elo 1620 vs 1496).",
+     "The Lakers are without Luka Doncic.",
      "The 76ers are without Joel Embiid.",
-     "The Lakers have had the better season: Lakers 23\u20117 (+4.7 pts/game), 76ers 19\u201111 (-2.1).",
      "Home court is worth about 7 points of win probability to the Lakers on its own."
     ]
    }
@@ -629,10 +661,10 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6241,
-   "margin": 3.7,
+   "p_home": 0.6073,
+   "margin": 3.2,
    "market": {
-    "p_home": 0.6605,
+    "p_home": 0.6534,
     "spread": -5.5
    },
    "home": {
@@ -646,7 +678,7 @@
     "rest": 1,
     "elo": 1599,
     "b2b": false,
-    "lineup_change": 11.1,
+    "lineup_change": 9.3,
     "missing": [
      {
       "new": false,
@@ -654,6 +686,13 @@
       "status": "Out",
       "injury": "Knee",
       "value": 18.0
+     },
+     {
+      "new": true,
+      "player": "Bones Hyland",
+      "status": "Out",
+      "injury": "Ankle",
+      "value": 7.8
      }
     ]
    },
@@ -668,7 +707,7 @@
     "rest": 1,
     "elo": 1585,
     "b2b": false,
-    "lineup_change": -0.3,
+    "lineup_change": 0.7,
     "missing": [
      {
       "new": false,
@@ -711,26 +750,27 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0664
+      "delta": 0.0497
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0148
+      "delta": 0.015
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0082
+      "delta": -0.0083
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": -0.0039
+      "delta": -0.004
      }
     ],
-    "final": 0.6241,
+    "final": 0.6073,
     "summary": [
+     "The Timberwolves are without Bones Hyland.",
      "The Timberwolves have had the better season: Timberwolves 21\u201110 (+7.1 pts/game), Thunder 16\u201114 (+2.4).",
      "Home court is worth about 7 points of win probability to the Timberwolves on its own."
     ]
@@ -2255,8 +2295,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.775,
-   "margin": 9.0,
+   "p_home": 0.7633,
+   "margin": 8.5,
    "market": null,
    "home": {
     "name": "Denver Nuggets",
@@ -2269,8 +2309,16 @@
     "rest": 1,
     "elo": 1582,
     "b2b": false,
-    "lineup_change": 3.4,
-    "missing": []
+    "lineup_change": 0.6,
+    "missing": [
+     {
+      "new": true,
+      "player": "DeMar DeRozan",
+      "status": "Out",
+      "injury": "Personal",
+      "value": 9.9
+     }
+    ]
    },
    "away": {
     "name": "Indiana Pacers",
@@ -2305,28 +2353,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0322
+      "delta": 0.0188
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0089
+      "delta": 0.0092
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0048
+      "delta": -0.0049
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0524
+      "delta": 0.0541
      }
     ],
-    "final": 0.775,
+    "final": 0.7633,
     "summary": [
      "The Nuggets are rated stronger than the Pacers (Elo 1582 vs 1499).",
      "The Pacers are on the second night of a back-to-back.",
+     "The Nuggets are without DeMar DeRozan.",
      "Home court is worth about 7 points of win probability to the Nuggets on its own."
     ]
    }
@@ -2628,8 +2677,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.6837,
-   "margin": 5.6,
+   "p_home": 0.6694,
+   "margin": 5.1,
    "market": null,
    "home": {
     "name": "Denver Nuggets",
@@ -2642,8 +2691,16 @@
     "rest": 0,
     "elo": 1582,
     "b2b": true,
-    "lineup_change": 3.4,
-    "missing": []
+    "lineup_change": 0.6,
+    "missing": [
+     {
+      "new": true,
+      "player": "DeMar DeRozan",
+      "status": "Out",
+      "injury": "Personal",
+      "value": 9.9
+     }
+    ]
    },
    "away": {
     "name": "Minnesota Timberwolves",
@@ -2678,29 +2735,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": -0.041
+      "delta": -0.056
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": -0.0127
+      "delta": -0.013
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": 0.0213
+      "delta": 0.0217
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0243
+      "delta": 0.0248
      }
     ],
-    "final": 0.6837,
+    "final": 0.6694,
     "summary": [
      "The Timberwolves are rated slightly stronger than the Nuggets (Elo 1599 vs 1582).",
+     "The Nuggets are without DeMar DeRozan.",
      "Both teams are on the second night of a back-to-back.",
-     "The Timberwolves have had the better season: Timberwolves 21\u201110 (+7.1 pts/game), Nuggets 16\u201112 (+1.2).",
      "Home court is worth about 7 points of win probability to the Nuggets on its own."
     ]
    }
