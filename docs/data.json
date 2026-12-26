@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:56:26Z",
+ "generated_at": "2026-12-26T20:09:34Z",
  "model_trained_through": "2026-12-22",
  "backtest": {
   "games": 11926,
@@ -285,8 +285,8 @@
    "p_home": 0.308,
    "margin": -5.9,
    "market": {
-    "p_home": 0.2488,
-    "spread": 8.5
+    "p_home": 0.2431,
+    "spread": 9.5
    },
    "home": {
     "name": "Los Angeles Clippers",
@@ -393,114 +393,14 @@
   },
   {
    "date": "2026-12-26",
-   "time": "1:00p",
-   "neutral": false,
-   "playoffs": false,
-   "notes": null,
-   "p_home": 0.3621,
-   "margin": -4.1,
-   "market": {
-    "p_home": 0.3245,
-    "spread": 6.5
-   },
-   "home": {
-    "name": "Washington Wizards",
-    "abbr": "WAS",
-    "record": "11-20",
-    "last_n": 10,
-    "last_record": "4-6",
-    "last_margin": -4.8,
-    "avg_margin": -6.2,
-    "rest": 2,
-    "elo": 1333,
-    "b2b": false,
-    "lineup_change": 2.3,
-    "missing": [
-     {
-      "new": false,
-      "player": "Justin Champagnie",
-      "status": "Out",
-      "injury": "Foot",
-      "value": 8.9
-     }
-    ]
-   },
-   "away": {
-    "name": "Portland Trail Blazers",
-    "abbr": "POR",
-    "record": "17-13",
-    "last_n": 10,
-    "last_record": "3-7",
-    "last_margin": -6.5,
-    "avg_margin": 2.5,
-    "rest": 2,
-    "elo": 1529,
-    "b2b": false,
-    "lineup_change": 4.4,
-    "missing": [
-     {
-      "new": false,
-      "player": "Damian Lillard",
-      "status": "Out",
-      "injury": "Calf",
-      "value": 16.3
-     },
-     {
-      "new": false,
-      "player": "Shaedon Sharpe",
-      "status": "Out",
-      "injury": "Knee",
-      "value": 11.5
-     }
-    ]
-   },
-   "explain": {
-    "base": 0.5662,
-    "steps": [
-     {
-      "key": "strength",
-      "label": "Team strength",
-      "delta": -0.1567
-     },
-     {
-      "key": "lineup",
-      "label": "Injuries & lineups",
-      "delta": -0.0125
-     },
-     {
-      "key": "season",
-      "label": "Season record",
-      "delta": -0.0236
-     },
-     {
-      "key": "recent",
-      "label": "Recent form (last 10)",
-      "delta": -0.0081
-     },
-     {
-      "key": "rest",
-      "label": "Rest & schedule",
-      "delta": -0.0032
-     }
-    ],
-    "final": 0.3621,
-    "summary": [
-     "The Trail Blazers are rated much stronger than the Wizards (Elo 1529 vs 1333).",
-     "The Trail Blazers have had the better season: Trail Blazers 17\u201113 (+2.5 pts/game), Wizards 11\u201120 (-6.2).",
-     "Home court is worth about 7 points of win probability to the Wizards on its own."
-    ]
-   }
-  },
-  {
-   "date": "2026-12-26",
    "time": "3:30p",
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7214,
-   "margin": 6.9,
+   "p_home": 0.7492,
+   "margin": 8.0,
    "market": {
-    "p_home": 0.656,
+    "p_home": 0.6568,
     "spread": -5.5
    },
    "home": {
@@ -543,7 +443,7 @@
     "rest": 2,
     "elo": 1487,
     "b2b": false,
-    "lineup_change": -9.1,
+    "lineup_change": -15.1,
     "missing": [
      {
       "new": false,
@@ -558,6 +458,13 @@
       "status": "Out",
       "injury": "Concussion",
       "value": 10.6
+     },
+     {
+      "new": true,
+      "player": "Grayson Allen",
+      "status": "Out",
+      "injury": "Knee",
+      "value": 10.5
      },
      {
       "new": true,
@@ -579,17 +486,17 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0313
+      "delta": 0.0604
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0208
+      "delta": 0.0195
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0011
+      "delta": -0.001
      },
      {
       "key": "rest",
@@ -597,10 +504,10 @@
       "delta": 0.0006
      }
     ],
-    "final": 0.7214,
+    "final": 0.7492,
     "summary": [
      "The Hawks are rated stronger than the Hornets (Elo 1585 vs 1487).",
-     "The Hornets are without Moussa Diabate and Coby White.",
+     "The Hornets are without Moussa Diabate, Grayson Allen and Coby White.",
      "The Hawks have had the better season: Hawks 18\u201111 (+2.8 pts/game), Hornets 11\u201118 (-3.9).",
      "Home court is worth about 7 points of win probability to the Hawks on its own."
     ]
@@ -709,7 +616,7 @@
    "p_home": 0.5241,
    "margin": 0.7,
    "market": {
-    "p_home": 0.5514,
+    "p_home": 0.5427,
     "spread": -2.5
    },
    "home": {
@@ -794,7 +701,7 @@
    "p_home": 0.6789,
    "margin": 5.4,
    "market": {
-    "p_home": 0.6002,
+    "p_home": 0.5928,
     "spread": -3.5
    },
    "home": {
@@ -901,7 +808,7 @@
    "p_home": 0.5002,
    "margin": 0.0,
    "market": {
-    "p_home": 0.4004,
+    "p_home": 0.384,
     "spread": 4.5
    },
    "home": {
@@ -1001,8 +908,8 @@
    "p_home": 0.6165,
    "margin": 3.5,
    "market": {
-    "p_home": 0.584,
-    "spread": -3.5
+    "p_home": 0.5609,
+    "spread": -2.5
    },
    "home": {
     "name": "Dallas Mavericks",
@@ -1307,8 +1214,8 @@
    "neutral": false,
    "playoffs": false,
    "notes": null,
-   "p_home": 0.7477,
-   "margin": 7.9,
+   "p_home": 0.7684,
+   "margin": 8.7,
    "market": null,
    "home": {
     "name": "Miami Heat",
@@ -1335,7 +1242,7 @@
     "rest": 0,
     "elo": 1487,
     "b2b": true,
-    "lineup_change": 1.7,
+    "lineup_change": -3.1,
     "missing": [
      {
       "new": false,
@@ -1343,6 +1250,13 @@
       "status": "Out",
       "injury": "Hamstring",
       "value": 12.8
+     },
+     {
+      "new": true,
+      "player": "Coby White",
+      "status": "Out",
+      "injury": "Groin",
+      "value": 10.0
      }
     ]
    },
@@ -1357,29 +1271,29 @@
      {
       "key": "lineup",
       "label": "Injuries & lineups",
-      "delta": 0.0037
+      "delta": 0.0265
      },
      {
       "key": "season",
       "label": "Season record",
-      "delta": 0.0201
+      "delta": 0.0191
      },
      {
       "key": "recent",
       "label": "Recent form (last 10)",
-      "delta": -0.0231
+      "delta": -0.0219
      },
      {
       "key": "rest",
       "label": "Rest & schedule",
-      "delta": 0.0422
+      "delta": 0.04
      }
     ],
-    "final": 0.7477,
+    "final": 0.7684,
     "summary": [
      "The Heat are rated slightly stronger than the Hornets (Elo 1525 vs 1487).",
      "The Hornets are on the second night of a back-to-back.",
-     "The Hornets have been better lately: Hornets 6\u20114, Heat 6\u20114 in their last 10.",
+     "The Hornets are without Coby White.",
      "Home court is worth about 7 points of win probability to the Heat on its own."
     ]
    }
