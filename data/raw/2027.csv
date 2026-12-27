@@ -457,14 +457,14 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-25,5:00p,Philadelphia 76ers,126.0,Los Angeles Lakers,104.0,,,False
 2027,2026-12-25,8:00p,Oklahoma City Thunder,114.0,Minnesota Timberwolves,107.0,,,False
 2027,2026-12-25,10:30p,Denver Nuggets,116.0,Golden State Warriors,108.0,,,False
-2027,2026-12-26,1:00p,Portland Trail Blazers,,Washington Wizards,,,,False
-2027,2026-12-26,3:30p,Charlotte Hornets,,Atlanta Hawks,,,,False
-2027,2026-12-26,5:00p,Indiana Pacers,,Utah Jazz,,,,False
-2027,2026-12-26,6:00p,New Orleans Pelicans,,Brooklyn Nets,,,,False
-2027,2026-12-26,7:00p,Toronto Raptors,,Orlando Magic,,,,False
-2027,2026-12-26,8:00p,Detroit Pistons,,Chicago Bulls,,,,False
-2027,2026-12-26,8:00p,Phoenix Suns,,Dallas Mavericks,,,,False
-2027,2026-12-26,10:30p,Memphis Grizzlies,,Los Angeles Clippers,,,,False
+2027,2026-12-26,1:00p,Portland Trail Blazers,113.0,Washington Wizards,123.0,,,False
+2027,2026-12-26,3:30p,Charlotte Hornets,111.0,Atlanta Hawks,107.0,,,False
+2027,2026-12-26,5:00p,Indiana Pacers,118.0,Utah Jazz,114.0,,,False
+2027,2026-12-26,6:00p,New Orleans Pelicans,110.0,Brooklyn Nets,113.0,,,False
+2027,2026-12-26,7:00p,Toronto Raptors,84.0,Orlando Magic,94.0,,,False
+2027,2026-12-26,8:00p,Detroit Pistons,115.0,Chicago Bulls,106.0,,,False
+2027,2026-12-26,8:00p,Phoenix Suns,109.0,Dallas Mavericks,117.0,,,False
+2027,2026-12-26,10:30p,Memphis Grizzlies,122.0,Los Angeles Clippers,100.0,,,False
 2027,2026-12-27,3:30p,Oklahoma City Thunder,,Houston Rockets,,,,False
 2027,2026-12-27,6:00p,Washington Wizards,,Cleveland Cavaliers,,,,False
 2027,2026-12-27,6:00p,Charlotte Hornets,,Miami Heat,,,,False
