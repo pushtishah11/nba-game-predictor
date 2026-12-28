@@ -284,47 +284,55 @@ key,date,away,home,p_home,p_market,margin,predicted_at
 2026-12-27|Portland Trail Blazers|Detroit Pistons,2026-12-27,Portland Trail Blazers,Detroit Pistons,0.5718,0.5316,2.1021,2026-12-27T20:41:16Z
 2026-12-27|Utah Jazz|Sacramento Kings,2026-12-27,Utah Jazz,Sacramento Kings,0.4885,0.4286,-0.3356,2026-12-27T20:41:16Z
 2026-12-27|Washington Wizards|Cleveland Cavaliers,2026-12-27,Washington Wizards,Cleveland Cavaliers,0.7959,0.7674,9.8941,2026-12-27T20:41:16Z
-2026-12-28|Cleveland Cavaliers|Boston Celtics,2026-12-28,Cleveland Cavaliers,Boston Celtics,0.7677,,8.6919,2026-12-28T01:06:18Z
-2026-12-28|Golden State Warriors|Phoenix Suns,2026-12-28,Golden State Warriors,Phoenix Suns,0.5803,,2.3555,2026-12-28T01:06:18Z
-2026-12-28|Minnesota Timberwolves|Denver Nuggets,2026-12-28,Minnesota Timberwolves,Denver Nuggets,0.6769,,5.3774,2026-12-28T01:06:18Z
-2026-12-28|New Orleans Pelicans|Toronto Raptors,2026-12-28,New Orleans Pelicans,Toronto Raptors,0.5702,,2.0554,2026-12-28T01:06:18Z
-2026-12-29|Brooklyn Nets|Portland Trail Blazers,2026-12-29,Brooklyn Nets,Portland Trail Blazers,0.7453,,7.8087,2026-12-28T01:06:18Z
-2026-12-29|Chicago Bulls|Atlanta Hawks,2026-12-29,Chicago Bulls,Atlanta Hawks,0.7199,,6.8656,2026-12-28T01:06:18Z
-2026-12-29|Houston Rockets|Los Angeles Lakers,2026-12-29,Houston Rockets,Los Angeles Lakers,0.4137,,-2.5344,2026-12-28T01:06:18Z
-2026-12-29|Los Angeles Clippers|Indiana Pacers,2026-12-29,Los Angeles Clippers,Indiana Pacers,0.7614,,8.4362,2026-12-28T01:06:18Z
-2026-12-29|Miami Heat|Dallas Mavericks,2026-12-29,Miami Heat,Dallas Mavericks,0.6059,,3.1282,2026-12-28T01:06:18Z
-2026-12-29|Milwaukee Bucks|Oklahoma City Thunder,2026-12-29,Milwaukee Bucks,Oklahoma City Thunder,0.7997,,10.0667,2026-12-28T01:06:18Z
-2026-12-29|Orlando Magic|Charlotte Hornets,2026-12-29,Orlando Magic,Charlotte Hornets,0.3921,,-3.1888,2026-12-28T01:06:18Z
-2026-12-29|Philadelphia 76ers|Sacramento Kings,2026-12-29,Philadelphia 76ers,Sacramento Kings,0.2343,,-8.6126,2026-12-28T01:06:18Z
-2026-12-29|San Antonio Spurs|Memphis Grizzlies,2026-12-29,San Antonio Spurs,Memphis Grizzlies,0.3527,,-4.4141,2026-12-28T01:06:18Z
-2026-12-30|Boston Celtics|Chicago Bulls,2026-12-30,Boston Celtics,Chicago Bulls,0.2733,,-7.1104,2026-12-28T01:06:18Z
-2026-12-30|Houston Rockets|Golden State Warriors,2026-12-30,Houston Rockets,Golden State Warriors,0.3446,,-4.6731,2026-12-28T01:06:18Z
-2026-12-30|New Orleans Pelicans|Detroit Pistons,2026-12-30,New Orleans Pelicans,Detroit Pistons,0.7555,,8.2041,2026-12-28T01:06:18Z
-2026-12-30|New York Knicks|Utah Jazz,2026-12-30,New York Knicks,Utah Jazz,0.3883,,-3.3031,2026-12-28T01:06:18Z
-2026-12-30|Philadelphia 76ers|Phoenix Suns,2026-12-30,Philadelphia 76ers,Phoenix Suns,0.4702,,-0.8667,2026-12-28T01:06:18Z
-2026-12-30|Washington Wizards|Toronto Raptors,2026-12-30,Washington Wizards,Toronto Raptors,0.6561,,4.6963,2026-12-28T01:06:18Z
-2026-12-31|Brooklyn Nets|Sacramento Kings,2026-12-31,Brooklyn Nets,Sacramento Kings,0.5140,,0.4072,2026-12-28T01:06:18Z
-2026-12-31|Denver Nuggets|Minnesota Timberwolves,2026-12-31,Denver Nuggets,Minnesota Timberwolves,0.4643,,-1.0408,2026-12-28T01:06:18Z
-2026-12-31|Los Angeles Clippers|Cleveland Cavaliers,2026-12-31,Los Angeles Clippers,Cleveland Cavaliers,0.7563,,8.2335,2026-12-28T01:06:18Z
-2026-12-31|Los Angeles Lakers|New Orleans Pelicans,2026-12-31,Los Angeles Lakers,New Orleans Pelicans,0.2829,,-6.7642,2026-12-28T01:06:18Z
-2026-12-31|Miami Heat|Oklahoma City Thunder,2026-12-31,Miami Heat,Oklahoma City Thunder,0.5465,,1.3561,2026-12-28T01:06:18Z
-2026-12-31|Milwaukee Bucks|Atlanta Hawks,2026-12-31,Milwaukee Bucks,Atlanta Hawks,0.8429,,12.2141,2026-12-28T01:06:18Z
-2026-12-31|New York Knicks|Phoenix Suns,2026-12-31,New York Knicks,Phoenix Suns,0.4538,,-1.3474,2026-12-28T01:06:18Z
-2026-12-31|Orlando Magic|Indiana Pacers,2026-12-31,Orlando Magic,Indiana Pacers,0.4427,,-1.6731,2026-12-28T01:06:18Z
-2026-12-31|San Antonio Spurs|Charlotte Hornets,2026-12-31,San Antonio Spurs,Charlotte Hornets,0.3065,,-5.9363,2026-12-28T01:06:18Z
-2027-01-01|Boston Celtics|Utah Jazz,2027-01-01,Boston Celtics,Utah Jazz,0.2917,,-6.4501,2026-12-28T01:06:18Z
-2027-01-01|Dallas Mavericks|Houston Rockets,2027-01-01,Dallas Mavericks,Houston Rockets,0.7238,,7.0060,2026-12-28T01:06:18Z
-2027-01-01|Los Angeles Clippers|Toronto Raptors,2027-01-01,Los Angeles Clippers,Toronto Raptors,0.7382,,7.5380,2026-12-28T01:06:18Z
-2027-01-01|Orlando Magic|Detroit Pistons,2027-01-01,Orlando Magic,Detroit Pistons,0.5855,,2.5106,2026-12-28T01:06:18Z
-2027-01-01|Philadelphia 76ers|Milwaukee Bucks,2027-01-01,Philadelphia 76ers,Milwaukee Bucks,0.1950,,-10.3086,2026-12-28T01:06:18Z
-2027-01-01|San Antonio Spurs|Washington Wizards,2027-01-01,San Antonio Spurs,Washington Wizards,0.2577,,-7.6930,2026-12-28T01:06:18Z
-2027-01-02|Boston Celtics|Portland Trail Blazers,2027-01-02,Boston Celtics,Portland Trail Blazers,0.5219,,0.6382,2026-12-28T01:06:18Z
-2027-01-02|Brooklyn Nets|Golden State Warriors,2027-01-02,Brooklyn Nets,Golden State Warriors,0.7321,,7.3091,2026-12-28T01:06:18Z
-2027-01-02|Cleveland Cavaliers|Charlotte Hornets,2027-01-02,Cleveland Cavaliers,Charlotte Hornets,0.4886,,-0.3314,2026-12-28T01:06:18Z
-2027-01-02|Dallas Mavericks|Atlanta Hawks,2027-01-02,Dallas Mavericks,Atlanta Hawks,0.6380,,4.1215,2026-12-28T01:06:18Z
-2027-01-02|Los Angeles Lakers|Chicago Bulls,2027-01-02,Los Angeles Lakers,Chicago Bulls,0.3890,,-3.2820,2026-12-28T01:06:18Z
-2027-01-02|Miami Heat|New Orleans Pelicans,2027-01-02,Miami Heat,New Orleans Pelicans,0.3784,,-3.6097,2026-12-28T01:06:18Z
-2027-01-02|Minnesota Timberwolves|Indiana Pacers,2027-01-02,Minnesota Timberwolves,Indiana Pacers,0.5035,,0.1020,2026-12-28T01:06:18Z
-2027-01-02|New York Knicks|Denver Nuggets,2027-01-02,New York Knicks,Denver Nuggets,0.6563,,4.7041,2026-12-28T01:06:18Z
-2027-01-02|Sacramento Kings|Phoenix Suns,2027-01-02,Sacramento Kings,Phoenix Suns,0.7315,,7.2871,2026-12-28T01:06:18Z
-2027-01-02|Utah Jazz|Oklahoma City Thunder,2027-01-02,Utah Jazz,Oklahoma City Thunder,0.7668,,8.6541,2026-12-28T01:06:18Z
+2026-12-28|Cleveland Cavaliers|Boston Celtics,2026-12-28,Cleveland Cavaliers,Boston Celtics,0.7652,0.7707,8.5904,2026-12-28T19:01:48Z
+2026-12-28|Golden State Warriors|Phoenix Suns,2026-12-28,Golden State Warriors,Phoenix Suns,0.6753,0.7573,5.3231,2026-12-28T19:01:48Z
+2026-12-28|Minnesota Timberwolves|Denver Nuggets,2026-12-28,Minnesota Timberwolves,Denver Nuggets,0.6766,0.6568,5.3682,2026-12-28T19:01:48Z
+2026-12-28|New Orleans Pelicans|Toronto Raptors,2026-12-28,New Orleans Pelicans,Toronto Raptors,0.5702,0.6082,2.0554,2026-12-28T19:01:48Z
+2026-12-29|Brooklyn Nets|Portland Trail Blazers,2026-12-29,Brooklyn Nets,Portland Trail Blazers,0.7507,,8.0152,2026-12-28T19:01:48Z
+2026-12-29|Chicago Bulls|Atlanta Hawks,2026-12-29,Chicago Bulls,Atlanta Hawks,0.6983,,6.1034,2026-12-28T19:01:48Z
+2026-12-29|Houston Rockets|Los Angeles Lakers,2026-12-29,Houston Rockets,Los Angeles Lakers,0.4443,,-1.6272,2026-12-28T19:01:48Z
+2026-12-29|Los Angeles Clippers|Indiana Pacers,2026-12-29,Los Angeles Clippers,Indiana Pacers,0.7587,,8.3312,2026-12-28T19:01:48Z
+2026-12-29|Miami Heat|Dallas Mavericks,2026-12-29,Miami Heat,Dallas Mavericks,0.6143,,3.3849,2026-12-28T19:01:48Z
+2026-12-29|Milwaukee Bucks|Oklahoma City Thunder,2026-12-29,Milwaukee Bucks,Oklahoma City Thunder,0.8154,,10.8030,2026-12-28T19:01:48Z
+2026-12-29|Orlando Magic|Charlotte Hornets,2026-12-29,Orlando Magic,Charlotte Hornets,0.3855,,-3.3905,2026-12-28T19:01:48Z
+2026-12-29|Philadelphia 76ers|Sacramento Kings,2026-12-29,Philadelphia 76ers,Sacramento Kings,0.2291,,-8.8224,2026-12-28T19:01:48Z
+2026-12-29|San Antonio Spurs|Memphis Grizzlies,2026-12-29,San Antonio Spurs,Memphis Grizzlies,0.3317,,-5.0939,2026-12-28T19:01:48Z
+2026-12-30|Boston Celtics|Chicago Bulls,2026-12-30,Boston Celtics,Chicago Bulls,0.2733,,-7.1104,2026-12-28T19:01:48Z
+2026-12-30|Houston Rockets|Golden State Warriors,2026-12-30,Houston Rockets,Golden State Warriors,0.3698,,-3.8747,2026-12-28T19:01:48Z
+2026-12-30|New Orleans Pelicans|Detroit Pistons,2026-12-30,New Orleans Pelicans,Detroit Pistons,0.7531,,8.1087,2026-12-28T19:01:48Z
+2026-12-30|New York Knicks|Utah Jazz,2026-12-30,New York Knicks,Utah Jazz,0.3877,,-3.3226,2026-12-28T19:01:48Z
+2026-12-30|Philadelphia 76ers|Phoenix Suns,2026-12-30,Philadelphia 76ers,Phoenix Suns,0.4722,,-0.8106,2026-12-28T19:01:48Z
+2026-12-30|Washington Wizards|Toronto Raptors,2026-12-30,Washington Wizards,Toronto Raptors,0.6623,,4.8981,2026-12-28T19:01:48Z
+2026-12-31|Brooklyn Nets|Sacramento Kings,2026-12-31,Brooklyn Nets,Sacramento Kings,0.5144,,0.4199,2026-12-28T19:01:48Z
+2026-12-31|Denver Nuggets|Minnesota Timberwolves,2026-12-31,Denver Nuggets,Minnesota Timberwolves,0.4644,,-1.0374,2026-12-28T19:01:48Z
+2026-12-31|Los Angeles Clippers|Cleveland Cavaliers,2026-12-31,Los Angeles Clippers,Cleveland Cavaliers,0.7641,,8.5445,2026-12-28T19:01:48Z
+2026-12-31|Los Angeles Lakers|New Orleans Pelicans,2026-12-31,Los Angeles Lakers,New Orleans Pelicans,0.2773,,-6.9659,2026-12-28T19:01:48Z
+2026-12-31|Miami Heat|Oklahoma City Thunder,2026-12-31,Miami Heat,Oklahoma City Thunder,0.5722,,2.1137,2026-12-28T19:01:48Z
+2026-12-31|Milwaukee Bucks|Atlanta Hawks,2026-12-31,Milwaukee Bucks,Atlanta Hawks,0.8336,,11.7178,2026-12-28T19:01:48Z
+2026-12-31|New York Knicks|Phoenix Suns,2026-12-31,New York Knicks,Phoenix Suns,0.4600,,-1.1671,2026-12-28T19:01:48Z
+2026-12-31|Orlando Magic|Indiana Pacers,2026-12-31,Orlando Magic,Indiana Pacers,0.4259,,-2.1717,2026-12-28T19:01:48Z
+2026-12-31|San Antonio Spurs|Charlotte Hornets,2026-12-31,San Antonio Spurs,Charlotte Hornets,0.2934,,-6.3900,2026-12-28T19:01:48Z
+2027-01-01|Boston Celtics|Utah Jazz,2027-01-01,Boston Celtics,Utah Jazz,0.2859,,-6.6556,2026-12-28T19:01:48Z
+2027-01-01|Dallas Mavericks|Houston Rockets,2027-01-01,Dallas Mavericks,Houston Rockets,0.7045,,6.3180,2026-12-28T19:01:48Z
+2027-01-01|Los Angeles Clippers|Toronto Raptors,2027-01-01,Los Angeles Clippers,Toronto Raptors,0.7438,,7.7514,2026-12-28T19:01:48Z
+2027-01-01|Orlando Magic|Detroit Pistons,2027-01-01,Orlando Magic,Detroit Pistons,0.5764,,2.2384,2026-12-28T19:01:48Z
+2027-01-01|Philadelphia 76ers|Milwaukee Bucks,2027-01-01,Philadelphia 76ers,Milwaukee Bucks,0.1906,,-10.5171,2026-12-28T19:01:48Z
+2027-01-01|San Antonio Spurs|Washington Wizards,2027-01-01,San Antonio Spurs,Washington Wizards,0.2423,,-8.2883,2026-12-28T19:01:48Z
+2027-01-02|Boston Celtics|Portland Trail Blazers,2027-01-02,Boston Celtics,Portland Trail Blazers,0.5208,,0.6066,2026-12-28T19:01:48Z
+2027-01-02|Brooklyn Nets|Golden State Warriors,2027-01-02,Brooklyn Nets,Golden State Warriors,0.7184,,6.8113,2026-12-28T19:01:48Z
+2027-01-02|Cleveland Cavaliers|Charlotte Hornets,2027-01-02,Cleveland Cavaliers,Charlotte Hornets,0.4843,,-0.4562,2026-12-28T19:01:48Z
+2027-01-02|Dallas Mavericks|Atlanta Hawks,2027-01-02,Dallas Mavericks,Atlanta Hawks,0.6134,,3.3566,2026-12-28T19:01:48Z
+2027-01-02|Los Angeles Lakers|Chicago Bulls,2027-01-02,Los Angeles Lakers,Chicago Bulls,0.3824,,-3.4870,2026-12-28T19:01:48Z
+2027-01-02|Miami Heat|New Orleans Pelicans,2027-01-02,Miami Heat,New Orleans Pelicans,0.3867,,-3.3525,2026-12-28T19:01:48Z
+2027-01-02|Minnesota Timberwolves|Indiana Pacers,2027-01-02,Minnesota Timberwolves,Indiana Pacers,0.4860,,-0.4062,2026-12-28T19:01:48Z
+2027-01-02|New York Knicks|Denver Nuggets,2027-01-02,New York Knicks,Denver Nuggets,0.6678,,5.0783,2026-12-28T19:01:48Z
+2027-01-02|Sacramento Kings|Phoenix Suns,2027-01-02,Sacramento Kings,Phoenix Suns,0.7376,,7.5159,2026-12-28T19:01:48Z
+2027-01-02|Utah Jazz|Oklahoma City Thunder,2027-01-02,Utah Jazz,Oklahoma City Thunder,0.7834,,9.3472,2026-12-28T19:01:48Z
+2027-01-03|Charlotte Hornets|Milwaukee Bucks,2027-01-03,Charlotte Hornets,Milwaukee Bucks,0.4162,,-2.4617,2026-12-28T19:01:48Z
+2027-01-03|Cleveland Cavaliers|Houston Rockets,2027-01-03,Cleveland Cavaliers,Houston Rockets,0.7961,,9.9027,2026-12-28T19:01:48Z
+2027-01-03|Detroit Pistons|Denver Nuggets,2027-01-03,Detroit Pistons,Denver Nuggets,0.6274,,3.7905,2026-12-28T19:01:48Z
+2027-01-03|Los Angeles Clippers|Washington Wizards,2027-01-03,Los Angeles Clippers,Washington Wizards,0.6006,,2.9663,2026-12-28T19:01:48Z
+2027-01-03|Los Angeles Lakers|Toronto Raptors,2027-01-03,Los Angeles Lakers,Toronto Raptors,0.4478,,-1.5224,2026-12-28T19:01:48Z
+2027-01-03|Memphis Grizzlies|Orlando Magic,2027-01-03,Memphis Grizzlies,Orlando Magic,0.6923,,5.8946,2026-12-28T19:01:48Z
+2027-01-03|Sacramento Kings|Oklahoma City Thunder,2027-01-03,Sacramento Kings,Oklahoma City Thunder,0.8357,,11.8284,2026-12-28T19:01:48Z
+2027-01-03|San Antonio Spurs|Minnesota Timberwolves,2027-01-03,San Antonio Spurs,Minnesota Timberwolves,0.3421,,-4.7551,2026-12-28T19:01:48Z
