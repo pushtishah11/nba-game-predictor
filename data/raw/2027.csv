@@ -481,15 +481,15 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-28,8:00p,Cleveland Cavaliers,120.0,Boston Celtics,134.0,,,False
 2027,2026-12-28,9:00p,Golden State Warriors,107.0,Phoenix Suns,110.0,,,False
 2027,2026-12-28,10:30p,Minnesota Timberwolves,113.0,Denver Nuggets,101.0,,,False
-2027,2026-12-29,7:00p,Chicago Bulls,,Atlanta Hawks,,,,False
-2027,2026-12-29,7:00p,Orlando Magic,,Charlotte Hornets,,,,False
-2027,2026-12-29,7:00p,Los Angeles Clippers,,Indiana Pacers,,,,False
-2027,2026-12-29,8:00p,Miami Heat,,Dallas Mavericks,,,,False
-2027,2026-12-29,8:00p,San Antonio Spurs,,Memphis Grizzlies,,,,False
-2027,2026-12-29,8:00p,Milwaukee Bucks,,Oklahoma City Thunder,,,,False
-2027,2026-12-29,10:00p,Brooklyn Nets,,Portland Trail Blazers,,,,False
-2027,2026-12-29,10:00p,Philadelphia 76ers,,Sacramento Kings,,,,False
-2027,2026-12-29,10:30p,Houston Rockets,,Los Angeles Lakers,,,,False
+2027,2026-12-29,7:00p,Chicago Bulls,111.0,Atlanta Hawks,112.0,,,False
+2027,2026-12-29,7:00p,Orlando Magic,79.0,Charlotte Hornets,102.0,,,False
+2027,2026-12-29,7:00p,Los Angeles Clippers,118.0,Indiana Pacers,120.0,,,False
+2027,2026-12-29,8:00p,Miami Heat,99.0,Dallas Mavericks,115.0,,,False
+2027,2026-12-29,8:00p,San Antonio Spurs,123.0,Memphis Grizzlies,104.0,,,False
+2027,2026-12-29,8:00p,Milwaukee Bucks,104.0,Oklahoma City Thunder,116.0,,,False
+2027,2026-12-29,10:00p,Brooklyn Nets,118.0,Portland Trail Blazers,132.0,,,False
+2027,2026-12-29,10:00p,Philadelphia 76ers,128.0,Sacramento Kings,85.0,,,False
+2027,2026-12-29,10:30p,Houston Rockets,113.0,Los Angeles Lakers,131.0,,,False
 2027,2026-12-30,7:00p,New Orleans Pelicans,,Detroit Pistons,,,,False
 2027,2026-12-30,7:30p,Washington Wizards,,Toronto Raptors,,,,False
 2027,2026-12-30,8:00p,Boston Celtics,,Chicago Bulls,,,,False
