@@ -496,15 +496,15 @@ season,date,start_et,away,away_pts,home,home_pts,ot,notes,playoffs
 2027,2026-12-30,9:00p,Philadelphia 76ers,117.0,Phoenix Suns,123.0,,,False
 2027,2026-12-30,9:00p,New York Knicks,115.0,Utah Jazz,111.0,,,False
 2027,2026-12-30,10:00p,Houston Rockets,105.0,Golden State Warriors,106.0,,,False
-2027,2026-12-31,1:00p,San Antonio Spurs,,Charlotte Hornets,,,,False
-2027,2026-12-31,3:00p,Milwaukee Bucks,,Atlanta Hawks,,,,False
-2027,2026-12-31,3:00p,Los Angeles Clippers,,Cleveland Cavaliers,,,,False
-2027,2026-12-31,3:00p,Orlando Magic,,Indiana Pacers,,,,False
-2027,2026-12-31,4:00p,Denver Nuggets,,Minnesota Timberwolves,,,,False
-2027,2026-12-31,6:00p,Brooklyn Nets,,Sacramento Kings,,,,False
-2027,2026-12-31,8:00p,Los Angeles Lakers,,New Orleans Pelicans,,,,False
-2027,2026-12-31,8:00p,Miami Heat,,Oklahoma City Thunder,,,,False
-2027,2026-12-31,9:00p,New York Knicks,,Phoenix Suns,,,,False
+2027,2026-12-31,1:00p,San Antonio Spurs,115.0,Charlotte Hornets,93.0,,,False
+2027,2026-12-31,3:00p,Milwaukee Bucks,111.0,Atlanta Hawks,128.0,,,False
+2027,2026-12-31,3:00p,Los Angeles Clippers,123.0,Cleveland Cavaliers,135.0,,,False
+2027,2026-12-31,3:00p,Orlando Magic,135.0,Indiana Pacers,110.0,,,False
+2027,2026-12-31,4:00p,Denver Nuggets,123.0,Minnesota Timberwolves,114.0,,,False
+2027,2026-12-31,6:00p,Brooklyn Nets,129.0,Sacramento Kings,105.0,,,False
+2027,2026-12-31,8:00p,Los Angeles Lakers,116.0,New Orleans Pelicans,111.0,,,False
+2027,2026-12-31,8:00p,Miami Heat,109.0,Oklahoma City Thunder,114.0,,,False
+2027,2026-12-31,9:00p,New York Knicks,102.0,Phoenix Suns,121.0,,,False
 2027,2027-01-01,5:00p,San Antonio Spurs,,Washington Wizards,,,,False
 2027,2027-01-01,7:30p,Orlando Magic,,Detroit Pistons,,,,False
 2027,2027-01-01,7:30p,Los Angeles Clippers,,Toronto Raptors,,,,False
